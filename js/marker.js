@@ -649,7 +649,8 @@ class Marker {
 
         if (this.#row.OuterType.includes("Hub_C") || this.#row.OuterType.includes("Chateau_C")) {
             if (this.#row.OuterType.includes("Door") || this.#row.OuterType.includes("Window")
-                || this.#row.OuterType.includes("BP_MX") || this.#row.OuterType.startsWith("PG_")) {
+                || this.#row.OuterType.includes("BP_MX") || this.#row.OuterType.startsWith("PG_")
+                || this.#row.OuterType.startsWith("Light")) {
                 this.#class = "other";
             } else {
                 this.#class = "npc";

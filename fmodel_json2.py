@@ -18,6 +18,7 @@ LOOT_TABLES_JSON = content_path("Data", "Loot", "DT_LootTables.json")
 SMART_BRUSHES = content_path("Data", "UI", "Styling", "Brushes")
 INVENTORY_DEFS = content_path("Data", "Inventory", "Definitions")
 RESOURCE_NODES = content_path("Data", "Resources", "Nodes")
+PROFESSIONS = content_path("Data", "Professions")
 
 BP_FOLDERS = [
     content_path("Data"),
@@ -401,6 +402,7 @@ def export_inventory_items_recipes():
             items_csv.append([type, name, brush, icon, icon_src, display_name, value, rarity, capacity, max_stack_size, loot_gen_min, loot_gen_max])
 
     recipes = []
+    recipe_materials = []
     for obj in item_index.by_type["InventoryDefinition_CraftingRecipe"]:
         props = obj.get("Properties")
         result_item = None
@@ -418,6 +420,7 @@ def export_inventory_items_recipes():
                 material_cost += int(amount or 0) * int(m_item.get("Value") or 0)
             else:
                 print(f"Unknown material {material_name}")
+            recipe_materials.append([obj.get("Name"), item_name, material_name, amount])
 
         if result_item:
             prof = (props.get("UsableByProfessions") or [""])[0]
@@ -431,6 +434,13 @@ def export_inventory_items_recipes():
         recipes.sort(key=lambda r: (r[0], r[1], r[2]), reverse=True)
         writer.writerows(recipes)
         print(f"Wrote {len(recipes)} rows to output/recipe_items.csv")
+
+    with open("output/recipe_materials.csv", "w", newline="", encoding="utf-8") as csvfile:
+        writer = csv.writer(csvfile)
+        writer.writerow(["RecipeName", "ItemName", "Material", "Amount"])
+        recipe_materials.sort()
+        writer.writerows(recipe_materials)
+        print(f"Wrote {len(recipe_materials)} rows to output/recipe_materials.csv")
 
     with open("output/inventory_items.csv", "w", newline="", encoding="utf-8") as csvfile:
         writer = csv.writer(csvfile)
@@ -569,6 +579,24 @@ def export_resource_nodes():
         nodes_csv_rows.reverse()
         writer.writerows(nodes_csv_rows)
         print(f"Wrote {len(nodes_csv_rows)} rows to output/resource_nodes.csv")
+
+def export_profession_rewards():
+    """Recipes granted for reaching each profession level band."""
+    rewards_csv = []
+    for full_path, objects in load_exports([PROFESSIONS], skip_prefix=None):
+        for obj in objects:
+            props = obj.get("Properties", {})
+            profession = props.get("ID", {}).get("TagName")
+            for band in props.get("Levels", []):
+                for asset in (band.get("Rewards") or {}).get("Assets", []):
+                    rewards_csv.append([profession, band.get("MinLevel"), band.get("MaxLevel"), band.get("LearnPrice"), ref_name(asset.get("ObjectName"))])
+
+    with open("output/profession_rewards.csv", "w", newline="", encoding="utf-8") as csvfile:
+        writer = csv.writer(csvfile)
+        writer.writerow(["Profession", "MinLevel", "MaxLevel", "LearnPrice", "RecipeName"])
+        rewards_csv.sort()
+        writer.writerows(rewards_csv)
+        print(f"Wrote {len(rewards_csv)} rows to output/profession_rewards.csv")
 
 def export_vendor_tables(bp_index):
     vendor_csv = []
@@ -906,6 +934,7 @@ def main():
     export_loot_tables()
     export_ai_tables()
     export_inventory_items_recipes()
+    export_profession_rewards()
     export_resource_nodes()
 
     bp_index = get_bp_index()

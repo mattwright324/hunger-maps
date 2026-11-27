@@ -1,7 +1,15 @@
 ItemType,ItemName,BrushID,Icon,IconSrc,DisplayName,Value,Rarity,Capacity,MaxStackSize,LootGenMin,LootGenMax
+InventoryDefinition_Map,ID_Map_M03_Dungeon_04a,Map.Epic,T_UI_Map_Epic,Smart Brush,The Pit IV,142,Rarity.Epic,,,,
+InventoryDefinition_Map,ID_Map_M03_Dungeon_03a,Map.Epic,T_UI_Map_Epic,Smart Brush,The Pit III,142,Rarity.Epic,,,,
+InventoryDefinition_Map,ID_Map_M03_Dungeon_02a,Map.Epic,T_UI_Map_Epic,Smart Brush,The Pit II,142,Rarity.Epic,,,,
+InventoryDefinition_Map,ID_Map_M03_Dungeon_01a,Map.Epic,T_UI_Map_Epic,Smart Brush,The Pit I,142,Rarity.Epic,,,,
 InventoryDefinition_Map,ID_Map_M03_Cave03a,Map.Epic,T_UI_Map_Epic,Smart Brush,Third Cave Location,142,Rarity.Uncommon,,,,
 InventoryDefinition_Map,ID_Map_M03_Cave02a,Map.Epic,T_UI_Map_Epic,Smart Brush,Second Cave Location,142,Rarity.Uncommon,,,,
 InventoryDefinition_Map,ID_Map_M03_Cave01a,Map.Epic,T_UI_Map_Epic,Smart Brush,First Cave Location,142,Rarity.Uncommon,,,,
+InventoryDefinition_Map,ID_Map_M02_Dungeon_04a,Map.Epic,T_UI_Map_Epic,Smart Brush,Jacques Folly IV,142,Rarity.Epic,,,,
+InventoryDefinition_Map,ID_Map_M02_Dungeon_03a,Map.Epic,T_UI_Map_Epic,Smart Brush,Jacques Folly III,142,Rarity.Epic,,,,
+InventoryDefinition_Map,ID_Map_M02_Dungeon_02a,Map.Epic,T_UI_Map_Epic,Smart Brush,Jacques Folly II,142,Rarity.Epic,,,,
+InventoryDefinition_Map,ID_Map_M02_Dungeon_01a,Map.Epic,T_UI_Map_Epic,Smart Brush,Jacques Folly I,142,Rarity.Epic,,,,
 InventoryDefinition_Map,ID_Map_M01_Dungeon_04a,Map.Epic,T_UI_Map_Epic,Smart Brush,Undercroft IV,142,Rarity.Epic,,,,
 InventoryDefinition_Map,ID_Map_M01_Dungeon_03a,Map.Epic,T_UI_Map_Epic,Smart Brush,Undercroft III,142,Rarity.Epic,,,,
 InventoryDefinition_Map,ID_Map_M01_Dungeon_02a,Map.Epic,T_UI_Map_Epic,Smart Brush,Undercroft II,142,Rarity.Epic,,,,
@@ -26,6 +34,8 @@ InventoryDefinition_LoreItem,ID_Lore_Uncommon_Note04,Lore.Epic,T_UI_Lore_Epic,Sm
 InventoryDefinition_LoreItem,ID_Lore_Uncommon_Note03_U,Lore.Epic,T_UI_Lore_Epic,Smart Brush,The Stone Shield,72,Rarity.Uncommon,,,,
 InventoryDefinition_LoreItem,ID_Lore_Uncommon_Note02,Lore.Epic,T_UI_Lore_Epic,Smart Brush,The Torturer's Apology,59,Rarity.Uncommon,,,,
 InventoryDefinition_LoreItem,ID_Lore_Uncommon_Note01,Lore.Epic,T_UI_Lore_Epic,Smart Brush,"Verily, Shake It",67,Rarity.Uncommon,,,,
+InventoryDefinition_LoreItem,ID_Lore_Rare_Note_PaterNoster,Lore.Epic,T_UI_Lore_Epic,Smart Brush,Pater Noster,555,Rarity.Rare,,,,
+InventoryDefinition_LoreItem,ID_Lore_Rare_Note14,Lore.Epic,T_UI_Lore_Epic,Smart Brush,The Precepts of the Chateau,8,Rarity.Rare,,,,
 InventoryDefinition_LoreItem,ID_Lore_Rare_Note13,Lore.Epic,T_UI_Lore_Epic,Smart Brush,Annette's Letter,8,Rarity.Rare,,,,
 InventoryDefinition_LoreItem,ID_Lore_Rare_Note12,Lore.Epic,T_UI_Lore_Epic,Smart Brush,Sarlat's Whale,161,Rarity.Rare,,,,
 InventoryDefinition_LoreItem,ID_Lore_Rare_Note11,Lore.Epic,T_UI_Lore_Epic,Smart Brush,The Company of One Dutchman,255,Rarity.Rare,,,,
@@ -48,7 +58,7 @@ InventoryDefinition_LoreItem,ID_Lore_Epic_Note13,Lore.Epic,T_UI_Lore_Epic,Smart 
 InventoryDefinition_LoreItem,ID_Lore_Epic_Note12,Lore.Epic,T_UI_Lore_Epic,Smart Brush,The Bacterium Takes Hold,7412,Rarity.Epic,,,,
 InventoryDefinition_LoreItem,ID_Lore_Epic_Note11,Lore.Epic,T_UI_Lore_Epic,Smart Brush,Origins and Spread of the Bacterium,5955,Rarity.Epic,,,,
 InventoryDefinition_LoreItem,ID_Lore_Epic_Note10,Lore.Epic,T_UI_Lore_Epic,Smart Brush,The Green Ghost,9151,Rarity.Epic,,,,
-InventoryDefinition_LoreItem,ID_Lore_Epic_Note09_JacquesBridgeTowerArmoury,Lore.Epic,T_UI_Lore_Epic,Smart Brush,Recovered Note - Jacques Bridge Tower Armoury,8884,Rarity.Epic,,,,
+InventoryDefinition_LoreItem,ID_Lore_Epic_Note09_JacquesBridgeTowerArmoury,Lore.Epic,T_UI_Lore_Epic,Smart Brush,Recovered Note - Jacques Bridge Tower Armoury,353,Rarity.Epic,,,,
 InventoryDefinition_LoreItem,ID_Lore_Epic_Note08_U,Lore.Epic,T_UI_Lore_Epic,Smart Brush,My Dearest Marion,3184,Rarity.Epic,,,,
 InventoryDefinition_LoreItem,ID_Lore_Epic_Note07_U,Lore.Epic,T_UI_Lore_Epic,Smart Brush,Marion's Final Note,6495,Rarity.Epic,,,,
 InventoryDefinition_LoreItem,ID_Lore_Epic_Note06_U,Lore.Epic,T_UI_Lore_Epic,Smart Brush,Pitchskin,7439,Rarity.Epic,,,,
@@ -83,7 +93,7 @@ InventoryDefinition_Key,ID_Key_U_Undercroft,Key.Unique.Gold,T_UI_Item_Key_Unique
 InventoryDefinition_Key,ID_Key_U_ThePit,Key.Unique.Gold,T_UI_Item_Key_Unique_Gold,Smart Brush,The Pit Key,8152,Rarity.Epic,,,,
 InventoryDefinition_Key,ID_Key_U_JacquesKey,Key.Unique.Gold,T_UI_Item_Key_Unique_Gold,Smart Brush,Bloodrooms Key,10199,Rarity.Legendary,,,,
 InventoryDefinition_Key,ID_Key_U_JacquesFolly,Key.Unique.Gold,T_UI_Item_Key_Unique_Gold,Smart Brush,Jacques Folly Key,8212,Rarity.Epic,,,,
-InventoryDefinition_Key,ID_Key_U_FerrousKey,Key.Unique.Gold,T_UI_Item_Key_Unique_Gold,Smart Brush,Fury’s Mountain Key,10208,Rarity.Legendary,,,,
+InventoryDefinition_Key,ID_Key_U_FerrousKey,Key.Unique.Gold,T_UI_Item_Key_Unique_Gold,Smart Brush,Mount Fury Key,10208,Rarity.Legendary,,,,
 InventoryDefinition_Key,ID_Key_U_CellarChevalierRemise,Key.Unique.Bronze,T_UI_Item_Key_Unique_Bronze,Smart Brush,Cellar Key of Chevalier's Remise,18,Rarity.Uncommon,,,,
 InventoryDefinition_Key,ID_Key_U_Bloodbox,Key.Bloodbox,T_UI_Item_Key_Unique_Bloodbox,Smart Brush,Bloodbox Key,8335,Rarity.Legendary,,,,
 InventoryDefinition_Key,ID_Key_U_BishopsCrypt,Key.BishopsCrypt,T_UI_Item_Key_Unique_BishopsCrypt,Smart Brush,Bishop's Crypt Key,8335,Rarity.Legendary,,,,
@@ -128,15 +138,15 @@ InventoryDefinition_DataItem,ID_Uncommon_WalnutHusk,Resource.WalnutHusk,T_UI_Ite
 InventoryDefinition_DataItem,ID_Uncommon_VotiveCandle,Resource.VotiveCandle,T_UI_Item_VotiveCandle,Smart Brush,Votive Candle,1,Rarity.Uncommon,,1,,
 InventoryDefinition_DataItem,ID_Uncommon_ToyDoll,Resource.ToyDoll,T_UI_Item_ToyDoll,Smart Brush,Toy Doll,172,Rarity.Uncommon,,5,,
 InventoryDefinition_DataItem,ID_Uncommon_TitheLedgerofProvisions,Resource.TitheLedger,T_UI_Item_TitheLedger,Smart Brush,"Natural History, General and Particular - Buffon",1,Rarity.Uncommon,,1,,
-InventoryDefinition_DataItem,ID_Uncommon_TentPeg,Resource.TentPeg,T_UI_Item_TentPeg,Smart Brush,Tent Peg,38,Rarity.Uncommon,,5,,
+InventoryDefinition_DataItem,ID_Uncommon_TentPeg,Resource.TentPeg,T_UI_Item_TentPeg,Smart Brush,Tent Peg,38,Rarity.Uncommon,,10,,2
 InventoryDefinition_DataItem,ID_Uncommon_TarnishedSpoon,Resource.TarnishedSpoon,T_UI_Item_TarnishedSpoon,Smart Brush,Tarnished Spoon,33,Rarity.Uncommon,,5,,
-InventoryDefinition_DataItem,ID_Uncommon_TannedHide,Resource.TannedHide,T_UI_Item_TannedHide,Smart Brush,Tanned Hide,26,Rarity.Uncommon,,5,,5
-InventoryDefinition_DataItem,ID_Uncommon_SturdyAxeHandle,Resource.SturdyAxeHandle,T_UI_Item_SturdyAxeHandle,Smart Brush,Sturdy Axe Handle,48,Rarity.Rare,,5,,3
-InventoryDefinition_DataItem,ID_Uncommon_SilverCandleHolder,Resource.CandleHandle,T_UI_Item_CandleHandle,Smart Brush,Silver Candleholder,30,Rarity.Uncommon,,5,,
+InventoryDefinition_DataItem,ID_Uncommon_TannedHide,Resource.TannedHide,T_UI_Item_TannedHide,Smart Brush,Tanned Hide,26,Rarity.Uncommon,,20,,5
+InventoryDefinition_DataItem,ID_Uncommon_SturdyAxeHandle,Resource.SturdyAxeHandle,T_UI_Item_SturdyAxeHandle,Smart Brush,Sturdy Axe Handle,48,Rarity.Rare,,10,,4
+InventoryDefinition_DataItem,ID_Uncommon_SilverCandleHolder,Resource.CandleHandle,T_UI_Item_CandleHandle,Smart Brush,Silver Candleholder,30,Rarity.Uncommon,,5,,2
 InventoryDefinition_DataItem,ID_Uncommon_SawmillReport,Resource.SawmillReport,T_UI_Item_SawmillReport,Smart Brush,Course in Civil Architecture - Rondelet,1,Rarity.Uncommon,,1,,
 InventoryDefinition_DataItem,ID_Uncommon_RustySear,Resource.RustySear,T_UI_Item_RustySear,Smart Brush,Rusty Sear,213,Rarity.Uncommon,,20,,
 InventoryDefinition_DataItem,ID_Uncommon_Rottenstone,Resource.Rottenstone,T_UI_Item_Rottenstone,Smart Brush,Rottenstone,49,Rarity.Uncommon,,10,,5
-InventoryDefinition_DataItem,ID_Uncommon_ReinforcedGarter,Resource.ReinforcedGarter,T_UI_Item_ReinforcedGarter,Smart Brush,Reinforced Garter,16,Rarity.Uncommon,,5,,
+InventoryDefinition_DataItem,ID_Uncommon_ReinforcedGarter,Resource.ReinforcedGarter,T_UI_Item_ReinforcedGarter,Smart Brush,Reinforced Garter,16,Rarity.Uncommon,,10,,3
 InventoryDefinition_DataItem,ID_Uncommon_RedRibbon,Resource.RedRibbon,T_UI_Item_RedRibbon,Smart Brush,Red Ribbon,1,Rarity.Uncommon,,1,,
 InventoryDefinition_DataItem,ID_Uncommon_RedOchre,Resource.RedOchre,T_UI_Item_RedOchre,Smart Brush,Red Ochre,110,Rarity.Uncommon,,20,,3
 InventoryDefinition_DataItem,ID_Uncommon_RamsHorn,Resource.RamsHorn,T_UI_Item_RamsHorn,Smart Brush,Ram’s Horn,71,Rarity.Uncommon,,10,,2
@@ -147,7 +157,7 @@ InventoryDefinition_DataItem,ID_Uncommon_PowderTin,Resource.PowderTin,T_UI_Item_
 InventoryDefinition_DataItem,ID_Uncommon_Pitch,Resource.Pitch,T_UI_Item_Pitch,Smart Brush,Pitch,60,Rarity.Uncommon,,10,,7
 InventoryDefinition_DataItem,ID_Uncommon_PirosLens,Resource.PirosLens,T_UI_Item_PirosLens,Smart Brush,Piro's Lens,1,Rarity.Uncommon,,1,,
 InventoryDefinition_DataItem,ID_Uncommon_PineRosin,Resource.PineRosin,T_UI_Item_PineRosin,Smart Brush,Pine Rosin,53,Rarity.Uncommon,,20,,5
-InventoryDefinition_DataItem,ID_Uncommon_Pewterhead,Resource.Pewterhead,T_UI_Item_Pewterhead,Smart Brush,Pewterhead,58,Rarity.Uncommon,,5,,3
+InventoryDefinition_DataItem,ID_Uncommon_Pewterhead,Resource.Pewterhead,T_UI_Item_Pewterhead,Smart Brush,Pewterhead,58,Rarity.Uncommon,,10,,3
 InventoryDefinition_DataItem,ID_Uncommon_PewterBowl,Resource.Pewter.Bowl,T_UI_Item_PewterBowl,Smart Brush,Pewter Bowl,22,Rarity.Uncommon,,5,,
 InventoryDefinition_DataItem,ID_Uncommon_MothersLocket,Resource.LouisMothersLocket,T_UI_Item_LouisMothersLocket,Smart Brush,Louis' Mother's Locket,1,Rarity.Uncommon,,1,,
 InventoryDefinition_DataItem,ID_Uncommon_MortuaryRecord,Resource.MortuaryRecord,T_UI_Item_MortuaryRecord,Smart Brush,Codex Medicamentarius,1,Rarity.Uncommon,,1,,
@@ -163,7 +173,7 @@ InventoryDefinition_DataItem,ID_Uncommon_Linen,Resource.Linen,T_UI_Item_Linen,Sm
 InventoryDefinition_DataItem,ID_Uncommon_LimeSlag,Resource.LimeSlag,T_UI_Item_LimeSlag,Smart Brush,Lime Slag,72,Rarity.Uncommon,,10,,5
 InventoryDefinition_DataItem,ID_Uncommon_LeatherBoots,Inventory.Leather.Boots,T_UI_Item_LeatherBoots,Smart Brush,Marching Boots,22,Rarity.Uncommon,,3,,
 InventoryDefinition_DataItem,ID_Uncommon_Lambgut,Resource.Lambgut,T_UI_Item_Lambgut,Smart Brush,Lambgut,63,Rarity.Uncommon,,20,,4
-InventoryDefinition_DataItem,ID_Uncommon_IronFile,Resource.IronFile,T_UI_Item_IronFile,Smart Brush,Iron File,61,Rarity.Uncommon,,5,,
+InventoryDefinition_DataItem,ID_Uncommon_IronFile,Resource.IronFile,T_UI_Item_IronFile,Smart Brush,Iron File,61,Rarity.Uncommon,,10,,
 InventoryDefinition_DataItem,ID_Uncommon_IntactLeatherGasket,Resource.IntactLeatherGasket,T_UI_Item_IntactLeatherGasket,Smart Brush,Intact Leather Gasket,48,Rarity.Uncommon,,5,,5
 InventoryDefinition_DataItem,ID_Uncommon_IndigoFlakes,Resource.IndigoFlake,T_UI_Item_IndigoFlakes,Smart Brush,Indigo Flakes,59,Rarity.Uncommon,,20,,6
 InventoryDefinition_DataItem,ID_Uncommon_GristleWax,Resource.GristleWax,T_UI_Item_GristleWax,Smart Brush,Gristle Wax,37,Rarity.Uncommon,,10,,5
@@ -197,7 +207,7 @@ InventoryDefinition_DataItem,ID_Uncommon_BloodSample03,Resource.BloodSample01,T_
 InventoryDefinition_DataItem,ID_Uncommon_BloodSample02,Resource.BloodSample01,T_UI_Item_BloodSample,Smart Brush,Blood Sample Two,1,Rarity.Uncommon,,1,,
 InventoryDefinition_DataItem,ID_Uncommon_BloodSample01,Resource.BloodSample01,T_UI_Item_BloodSample,Smart Brush,Blood Sample One,1,Rarity.Uncommon,,1,,
 InventoryDefinition_DataItem,ID_Uncommon_Bezoar,Resource.Bezoar,T_UI_Item_Bezoar,Smart Brush,Bezoar,105,Rarity.Uncommon,,10,,2
-InventoryDefinition_DataItem,ID_Uncommon_BeltStrap,Resource.BeltStrap,T_UI_Item_BeltStrap,Smart Brush,Belt Strap,19,Rarity.Uncommon,,5,,
+InventoryDefinition_DataItem,ID_Uncommon_BeltStrap,Resource.BeltStrap,T_UI_Item_BeltStrap,Smart Brush,Belt Strap,19,Rarity.Uncommon,,10,,5
 InventoryDefinition_DataItem,ID_Uncommon_Beeswax,Resource.Beeswax,T_UI_Item_Beeswax,Smart Brush,Beeswax,25,Rarity.Uncommon,,10,,7
 InventoryDefinition_DataItem,ID_Uncommon_Amber,Resource.Amber,T_UI_Item_Amber,Smart Brush,Amber,62,Rarity.Uncommon,,10,,5
 InventoryDefinition_DataItem,ID_Trophy_Womb,Trophy.WombSlop,T_UI_Trophy_WombSlop,Smart Brush,Womb Slop,50,Rarity.Rare,,5,,
@@ -253,8 +263,8 @@ InventoryDefinition_DataItem,ID_Rare_Smokesilver,Resource.Smokesilver,T_UI_Item_
 InventoryDefinition_DataItem,ID_Rare_SinewString,Resource.SinewString,T_UI_Item_SinewString,Smart Brush,Sinew String,176,Rarity.Rare,,10,,2
 InventoryDefinition_DataItem,ID_Rare_SilverDish,Resource.Silver.Dish,T_UI_Item_SilverDish,Smart Brush,Silver Dish,138,Rarity.Rare,,5,,
 InventoryDefinition_DataItem,ID_Rare_SilverCandlestickLarge,Resource.Candle.Holder,T_UI_Item_CandleHolder,Smart Brush,Large Silver Candlestick,624,Rarity.Epic,,1,,
-InventoryDefinition_DataItem,ID_Rare_SilverCandlestick,Resource.Candle.Stick,T_UI_Item_CandleStick,Smart Brush,Silver Candlestick,142,Rarity.Rare,,1,,
-InventoryDefinition_DataItem,ID_Rare_ShinyBuckle,Resource.ShinyBuckle,T_UI_Item_ShinyBuckle,Smart Brush,Shiny Buckle,155,Rarity.Rare,,20,,
+InventoryDefinition_DataItem,ID_Rare_SilverCandlestick,Resource.Candle.Stick,T_UI_Item_CandleStick,Smart Brush,Silver Candlestick,142,Rarity.Rare,,5,,2
+InventoryDefinition_DataItem,ID_Rare_ShinyBuckle,Resource.ShinyBuckle,T_UI_Item_ShinyBuckle,Smart Brush,Shiny Buckle,155,Rarity.Rare,,20,,2
 InventoryDefinition_DataItem,ID_Rare_Shellac,Resource.Shellac,T_UI_Item_Shellac,Smart Brush,Shellac,188,Rarity.Rare,,20,,3
 InventoryDefinition_DataItem,ID_Rare_RefinedTobacco,Resource.RefinedTobacco,T_UI_Item_RefinedTobacco,Smart Brush,Refined Tobacco,66,Rarity.Rare,,20,,8
 InventoryDefinition_DataItem,ID_Rare_PumiceStone,Resource.PumiceStone,T_UI_Item_PumiceStone,Smart Brush,Pumice Stone,163,Rarity.Rare,,10,,3
@@ -272,7 +282,7 @@ InventoryDefinition_DataItem,ID_Rare_MarchingDrum,Resource.MarchingDrum,T_UI_Ite
 InventoryDefinition_DataItem,ID_Rare_LeatherTrimmings,Resource.LeatherTrimmings,T_UI_Item_LeatherTrimmings,Smart Brush,Leather Trimmings,88,Rarity.Rare,,20,,8
 InventoryDefinition_DataItem,ID_Rare_JewelleryBox_Bronze,Chest.Box.Bronze.Jewellery,T_UI_Item_JewelleryBox_Bronze,Smart Brush,Sealed Bronze Reliquary,206,Rarity.Rare,,1,,
 InventoryDefinition_DataItem,ID_Rare_IronOre,Resource.Iron.Ore,T_UI_Item_IronOre,Smart Brush,Iron Ore,43,Rarity.Rare,,10,3,7
-InventoryDefinition_DataItem,ID_Rare_IronHoldfast,Resource.IronHoldfast,T_UI_Item_IronHoldfast,Smart Brush,Iron Holdfast,103,Rarity.Rare,,5,,
+InventoryDefinition_DataItem,ID_Rare_IronHoldfast,Resource.IronHoldfast,T_UI_Item_IronHoldfast,Smart Brush,Iron Holdfast,103,Rarity.Rare,,10,,
 InventoryDefinition_DataItem,ID_Rare_IronBar,Resource.Iron.Bar,T_UI_Item_IronBar,Smart Brush,Iron Bar,94,Rarity.Rare,,20,,4
 InventoryDefinition_DataItem,ID_Rare_Hornbeam,Resource.Hornbeam,T_UI_Item_Hornbeam,Smart Brush,Hornbeam,88,Rarity.Rare,,10,,5
 InventoryDefinition_DataItem,ID_Rare_Hartshorn,Resource.Hartshorn,T_UI_Item_Hartshorn,Smart Brush,Hartshorn,110,Rarity.Rare,,20,,8
@@ -282,7 +292,7 @@ InventoryDefinition_DataItem,ID_Rare_EtienneShako,Resource.EtienneShako,T_UI_Ite
 InventoryDefinition_DataItem,ID_Rare_DelicateChain,Resource.DelicateChain,T_UI_Item_DelicateChain,Smart Brush,Delicate Chain,120,Rarity.Rare,,20,,
 InventoryDefinition_DataItem,ID_Rare_CottonBedSheets,Resource.CottonBedSheet,T_UI_Item_CottonBedSheet,Smart Brush,Cotton Bed Sheets,121,Rarity.Rare,,10,,3
 InventoryDefinition_DataItem,ID_Rare_Cotton,Resource.Cotton,T_UI_Item_Cotton,Smart Brush,Cotton,41,Rarity.Rare,,10,3,7
-InventoryDefinition_DataItem,ID_Rare_ColdIron,Resource.ColdIron,T_UI_Item_ColdIron,Smart Brush,Cold Iron,91,Rarity.Rare,,5,,
+InventoryDefinition_DataItem,ID_Rare_ColdIron,Resource.ColdIron,T_UI_Item_ColdIron,Smart Brush,Cold Iron,91,Rarity.Rare,,20,,2
 InventoryDefinition_DataItem,ID_Rare_Cochineal,Resource.Cochineal,T_UI_Item_Cochineal,Smart Brush,Cochineal,173,Rarity.Rare,,20,,7
 InventoryDefinition_DataItem,ID_Rare_CalfskinBoots,Inventory.CalfskinBoots,T_UI_Item_CalfskinBoots,Smart Brush,Calfskin Boots,78,Rarity.Rare,,3,,
 InventoryDefinition_DataItem,ID_Rare_BurrWalnut,Resource.BurrWalnut,T_UI_Item_BurrWalnut,Smart Brush,Burr Walnut,117,Rarity.Rare,,10,,5
@@ -391,7 +401,7 @@ InventoryDefinition_DataItem,ID_Epic_LadiesGirdle,Resource.LadiesGirdle,T_UI_Ite
 InventoryDefinition_DataItem,ID_Epic_JewelleryBox_Silver,Chest.Box.Silver.Jewellery,T_UI_Item_JewelleryBox_Silver,Smart Brush,Sealed Silver Reliquary,530,Rarity.Epic,,1,,
 InventoryDefinition_DataItem,ID_Epic_IvoryTusk,Resource.IvoryTusk,T_UI_Item_IvoryTusk,Smart Brush,Ivory Tusk,696,Rarity.Epic,,5,,
 InventoryDefinition_DataItem,ID_Epic_IntactFemur,Resource.IntactFemur,T_UI_Item_IntactFemur,Smart Brush,Intact Femur,582,Rarity.Epic,,5,,
-InventoryDefinition_DataItem,ID_Epic_HollandThread,Resource.HollandThread,T_UI_Item_HollandThread,Smart Brush,Holland Thread,418,Rarity.Epic,,5,,
+InventoryDefinition_DataItem,ID_Epic_HollandThread,Resource.HollandThread,T_UI_Item_HollandThread,Smart Brush,Holland Thread,418,Rarity.Epic,,10,,
 InventoryDefinition_DataItem,ID_Epic_Hartwood,Resource.Hartwood,T_UI_Item_Hartwood,Smart Brush,Hartwood,670,Rarity.Epic,,5,,3
 InventoryDefinition_DataItem,ID_Epic_Gunblue,Resource.Gunblue,T_UI_Item_Gunblue,Smart Brush,Gunblue,702,Rarity.Epic,,5,,3
 InventoryDefinition_DataItem,ID_Epic_GlassVial,Resource.Glass.Vial,T_UI_Item_GlassVial,Smart Brush,Glass Vial,455,Rarity.Epic,,5,,
@@ -412,14 +422,14 @@ InventoryDefinition_DataItem,ID_Epic_Baleen,Resource.Baleen,T_UI_Item_Baleen,Sma
 InventoryDefinition_DataItem,ID_Epic_AmberPearl,Resource.AmberPearl,T_UI_Item_AmberPearl,Smart Brush,Amber Pearl,410,Rarity.Epic,,5,,
 InventoryDefinition_DataItem,ID_Common_WoodenFork,Resource.WoodenFork,T_UI_Item_WoodenFork,Smart Brush,Wooden Fork,11,,,5,,3
 InventoryDefinition_DataItem,ID_Common_Woodchips,Resource.WoodChips,T_UI_Item_WoodChip,Smart Brush,Woodchips,2,,,20,,20
-InventoryDefinition_DataItem,ID_Common_Whetstone,Resource.Whetstone,T_UI_Item_Whetstone,Smart Brush,Whetstone,15,,,5,,5
-InventoryDefinition_DataItem,ID_Common_WetCabbage,Resource.WetCabbage,T_UI_Item_WetCabbage,Smart Brush,Wet Cabbage,6,,,5,,
-InventoryDefinition_DataItem,ID_Common_TwineBall,Resource.TwineBall,T_UI_Item_TwineBall,Smart Brush,Twine Ball,4,,,5,,2
-InventoryDefinition_DataItem,ID_Common_ThickBranch,Resource.SolidBranch,T_UI_Item_SolidBranch,Smart Brush,Thick Branch,18,,,5,,
+InventoryDefinition_DataItem,ID_Common_Whetstone,Resource.Whetstone,T_UI_Item_Whetstone,Smart Brush,Whetstone,15,,,10,,5
+InventoryDefinition_DataItem,ID_Common_WetCabbage,Resource.WetCabbage,T_UI_Item_WetCabbage,Smart Brush,Wet Cabbage,6,,,10,,4
+InventoryDefinition_DataItem,ID_Common_TwineBall,Resource.TwineBall,T_UI_Item_TwineBall,Smart Brush,Twine Ball,4,,,15,,5
+InventoryDefinition_DataItem,ID_Common_ThickBranch,Resource.SolidBranch,T_UI_Item_SolidBranch,Smart Brush,Thick Branch,18,,,10,,6
 InventoryDefinition_DataItem,ID_Common_TallowBalm,Resource.TallowBalm,T_UI_Item_TallowBalm,Smart Brush,Tallow Balm,6,,,10,,7
 InventoryDefinition_DataItem,ID_Common_StalePiss,Resource.StalePiss,T_UI_Item_StalePiss,Smart Brush,Stale Piss,5,,,20,,10
 InventoryDefinition_DataItem,ID_Common_SproutingTuber,Resource.SproutingTuber,T_UI_Item_SproutingTuber,Smart Brush,Sprouting Tuber,5,,,10,,5
-InventoryDefinition_DataItem,ID_Common_SpindlePulley,Resource.SpindlePulley,T_UI_Item_SpindlePulley,Smart Brush,Spindle Pulley,25,,,5,,3
+InventoryDefinition_DataItem,ID_Common_SpindlePulley,Resource.SpindlePulley,T_UI_Item_SpindlePulley,Smart Brush,Spindle Pulley,25,,,10,,5
 InventoryDefinition_DataItem,ID_Common_Sootblack,Resource.Sootblack,T_UI_Item_Sootblack,Smart Brush,Sootblack,20,,,20,,5
 InventoryDefinition_DataItem,ID_Common_SharpScrews,Resource.SharpScrew,T_UI_Item_SharpScrew,Smart Brush,Sharp Screws,85,,,20,,
 InventoryDefinition_DataItem,ID_Common_SeamstressNeedle,Resource.SeamstressNeedle,T_UI_Item_SeamstressNeedle,Smart Brush,Seamstress Needle,15,,,10,,
@@ -441,13 +451,13 @@ InventoryDefinition_DataItem,ID_Common_LockspringSteel,Resource.LockspringSteel,
 InventoryDefinition_DataItem,ID_Common_LemonPeel,Resource.Lemon.Peel,T_UI_Item_LemonPeel,Smart Brush,Lemon Peel,6,,,20,,10
 InventoryDefinition_DataItem,ID_Common_LeadOre,Resource.Lead.Ore,T_UI_Item_LeadOre,Smart Brush,Lead Ore,5,,,10,2,5
 InventoryDefinition_DataItem,ID_Common_LeadBar,Resource.Lead.Bar,T_UI_Item_LeadBar,Smart Brush,Lead Bar,12,,,20,,3
-InventoryDefinition_DataItem,ID_Common_LatchHook,Resource.LatchHook,T_UI_Item_LatchHook,Smart Brush,Latch Hook,14,,,5,,3
-InventoryDefinition_DataItem,ID_Common_Lard,Resource.Lard,T_UI_Item_Lard,Smart Brush,Lard,15,,,5,,4
+InventoryDefinition_DataItem,ID_Common_LatchHook,Resource.LatchHook,T_UI_Item_LatchHook,Smart Brush,Latch Hook,14,,,10,,5
+InventoryDefinition_DataItem,ID_Common_Lard,Resource.Lard,T_UI_Item_Lard,Smart Brush,Lard,15,,,20,,4
 InventoryDefinition_DataItem,ID_Common_JuteHat,Resource.JuteHat,T_UI_Item_JuteHat,Smart Brush,Jute Hat,11,,,5,,
 InventoryDefinition_DataItem,ID_Common_IronPot,Resource.IronPot,T_UI_Item_IronPot,Smart Brush,Iron Pot,8,,,10,,
-InventoryDefinition_DataItem,ID_Common_IronNails,Resource.IronNails,T_UI_Item_IronNails,Smart Brush,Iron Nails,5,,,20,,15
+InventoryDefinition_DataItem,ID_Common_IronNails,Resource.IronNails,T_UI_Item_IronNails,Smart Brush,Iron Nails,5,,,30,,15
 InventoryDefinition_DataItem,ID_Common_IronJug,Resource.Iron.Jug,T_UI_Item_Iron_Jug,Smart Brush,Iron Jug,4,,,5,,
-InventoryDefinition_DataItem,ID_Common_ImpeccableTwine,Resource.ImpeccableTwine,T_UI_Item_ImpeccableTwine,Smart Brush,Impeccable Twine,12,,,5,,3
+InventoryDefinition_DataItem,ID_Common_ImpeccableTwine,Resource.ImpeccableTwine,T_UI_Item_ImpeccableTwine,Smart Brush,Impeccable Twine,12,,,15,,5
 InventoryDefinition_DataItem,ID_Common_FreshGunpowder,Resource.FreshGunpowder,T_UI_Item_FreshGunpowder,Smart Brush,Fresh Gunpowder,2,,,30,5,15
 InventoryDefinition_DataItem,ID_Common_FreshEgg,Resource.FreshEgg,T_UI_Item_FreshEgg,Smart Brush,Fresh Egg,16,Rarity.Uncommon,,10,,3
 InventoryDefinition_DataItem,ID_Common_Flour,Resource.Flour,T_UI_Item_CoarseFlour,Smart Brush,Flour,3,,,20,,20
@@ -456,7 +466,7 @@ InventoryDefinition_DataItem,ID_Common_DampRag,Resource.DampRag,T_UI_Item_DampRa
 InventoryDefinition_DataItem,ID_Common_DamagedScrew,Resource.DamagedScrews,T_UI_Item_DamagedScrews,Smart Brush,Damaged Screws,77,,,10,,
 InventoryDefinition_DataItem,ID_Common_CrustyFeces,Resource.CrustyFeces,T_UI_Item_CrustyFeces,Smart Brush,Crusty Faeces,5,,,20,,10
 InventoryDefinition_DataItem,ID_Common_CrudePreservingJar,Resource.CrudePreservingJar,T_UI_Item_PreservingJar,Smart Brush,Crude Preserving Jar,8,,,5,,
-InventoryDefinition_DataItem,ID_Common_CorkStopper,Resource.CorkStopper,T_UI_Item_CorkStopper,Smart Brush,Cork Stopper,6,,,20,,3
+InventoryDefinition_DataItem,ID_Common_CorkStopper,Resource.CorkStopper,T_UI_Item_CorkStopper,Smart Brush,Cork Stopper,6,,,20,,6
 InventoryDefinition_DataItem,ID_Common_CopperTwine,Resource.CopperTwine,T_UI_Item_CopperTwine,Smart Brush,Copper Twine,16,,,10,,5
 InventoryDefinition_DataItem,ID_Common_CopperFilament,Resource.CopperFilament,T_UI_Item_CopperFilament,Smart Brush,Copper Filament,36,,,20,,3
 InventoryDefinition_DataItem,ID_Common_CoarseSand,Resource.CoarseSand,T_UI_Item_CoarseSand,Smart Brush,Coarse Sand,3,,,20,,20
@@ -638,15 +648,18 @@ InventoryDefinition_CraftingRecipe,ID_Rec_Ammo_Medium,Recipe.Rare,T_UI_Item_Reci
 InventoryDefinition_CraftingRecipe,ID_Rec_Ammo_Heavy,Recipe.Epic,T_UI_Item_Recipe_Epic,Smart Brush,Gunsmith Recipe - Heavy Ammunition,40000,Rarity.Epic,,,,
 InventoryDefinition_CraftingRecipe,ID_Rec_Ammo_Exotic,Recipe.Legendary,T_UI_Item_Recipe_Legendary,Smart Brush,Gunsmith Recipe - Exotic Ammunition,1200000,Rarity.Legendary,,,,
 InventoryDefinition_CraftingRecipe,ID_Rec_Ammo_Crude,Recipe.Uncommon,T_UI_Item_Recipe_Uncommon,Smart Brush,Gunsmith Recipe - Crude Ammunition,900,Rarity.Uncommon,,,,
-InventoryDefinition_CosmeticRecipe,ID_Rec_C_Zweihander_Uncommon01,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Friedrich - Zweihander,723,Rarity.Uncommon,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_Zweihander_Uncommon01,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Friedrich - Zweihander,42582,Rarity.Uncommon,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Zweihander_Rare01,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Corollium - Zweihander,1320,Rarity.Rare,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_WarAxe_Rare01,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Frey - War Axe,717,Rarity.Rare,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_WarAxe_Epic01_U,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Sacrament - War Axe,3727,Rarity.Epic,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Vepr_Epic01,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Solstice - Vepr,2161,Rarity.Epic,,,,
-InventoryDefinition_CosmeticRecipe,ID_Rec_C_Spear_Rare01,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Partisan - Spear,200000,Rarity.Rare,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_Spear_Rare01,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Partisan - Spear,72727,Rarity.Rare,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Spear_Legendary01,Recipe.Cosmetic.Legendary,T_UI_Rec_Cos_Legendary,Smart Brush,Exhortation - Spear,3955,Rarity.Legendary,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Spear_Epic02,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Peasant's Burden - Spear,18,Rarity.Epic,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Spear_Epic01,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Hybernia - Spear,2573,Rarity.Epic,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_Snub_Uncommon_GreenDragon,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Green Dragon - Snub,77,Rarity.Uncommon,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_Snub_Legendary_DeathsFinalFlight,Recipe.Cosmetic.Legendary,T_UI_Rec_Cos_Legendary,Smart Brush,Death's Final Flight - Snub,1075,Rarity.Legendary,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_Snub_Epic_RedDragon,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Red Dragon - Snub,687,Rarity.Epic,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Snub_Epic01,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Danse Macabre - Snub,210,Rarity.Epic,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_ShortSword_Uncommon01,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Schlag - Short Sword,348,Rarity.Uncommon,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_ShortSword_Rare01,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Katzbalger - Short Sword,1781,Rarity.Rare,,,,
@@ -654,38 +667,45 @@ InventoryDefinition_CosmeticRecipe,ID_Rec_C_Sabre_Rare01,Recipe.Cosmetic.Rare,T_
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Sabre_Epic01,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Tarsus - Sabre,1229,Rarity.Epic,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Rapier_Rare01,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Loup - Rapier,600,Rarity.Rare,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Rapier_Epic01,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Basilisk - Rapier,2585,Rarity.Epic,,,,
-InventoryDefinition_CosmeticRecipe,ID_Rec_C_Marie_Epic01,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Sister of the Seventh Depth - Marie,818200,Rarity.Epic,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_Marie_Epic01,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Sister of the Seventh Depth - Marie,297527,Rarity.Epic,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Mace_Uncommon01,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Baton - Mace,245,Rarity.Uncommon,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Mace_Legendary02,Recipe.Cosmetic.Legendary,T_UI_Rec_Cos_Legendary,Smart Brush,The Silent Choir - Mace,6941,Rarity.Legendary,,,,
-InventoryDefinition_CosmeticRecipe,ID_Rec_C_Mace_Legendary01,Recipe.Cosmetic.Legendary,T_UI_Rec_Cos_Legendary,Smart Brush,Austerlitz - Mace,504500,Rarity.Legendary,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_Mace_Legendary01,Recipe.Cosmetic.Legendary,T_UI_Rec_Cos_Legendary,Smart Brush,Austerlitz - Mace,183455,Rarity.Legendary,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Mace_Epic01,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Venatore - Mace,1142,Rarity.Epic,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Louisville_Uncommon09,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Bavarian Standard - Louisville,285,Rarity.Uncommon,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Louisville_Uncommon08,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Italian Standard - Louisville,202,Rarity.Uncommon,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Louisville_Uncommon07,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Prussian Standard - Louisville,247,Rarity.Uncommon,,,,
-InventoryDefinition_CosmeticRecipe,ID_Rec_C_Louisville_Uncommon06,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Blenheim Standard - Louisville,217,Rarity.Uncommon,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_Louisville_Uncommon06,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Blenheim Standard - Louisville,34255,Rarity.Uncommon,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Louisville_Uncommon05,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Peninsular Campaign Banner - Louisville,233,Rarity.Uncommon,,,,
-InventoryDefinition_CosmeticRecipe,ID_Rec_C_Louisville_Uncommon04,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Wrapped St George's Standard - Louisville,216,Rarity.Uncommon,,,,
-InventoryDefinition_CosmeticRecipe,ID_Rec_C_Louisville_Uncommon03,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Wrapped Prussian Standard - Louisville,247,Rarity.Uncommon,,,,
-InventoryDefinition_CosmeticRecipe,ID_Rec_C_Louisville_Uncommon02,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Wrapped Union Jack - Louisville,176,Rarity.Uncommon,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_Louisville_Uncommon04,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Wrapped St George's Standard - Louisville,34255,Rarity.Uncommon,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_Louisville_Uncommon03,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Wrapped Prussian Standard - Louisville,34255,Rarity.Uncommon,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_Louisville_Uncommon02,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Wrapped Union Jack - Louisville,34255,Rarity.Uncommon,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Louisville_Uncommon01,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Wrapped Tricolour - Louisville,280,Rarity.Uncommon,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Longsword_Uncommon01,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Highlander - Longsword,208,Rarity.Uncommon,,,,
-InventoryDefinition_CosmeticRecipe,ID_Rec_C_Longsword_Rare01,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Ascensio - Longsword,1453,Rarity.Rare,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_Longsword_Rare01,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Ascensio - Longsword,67273,Rarity.Rare,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Longsword_Legendary01,Recipe.Cosmetic.Legendary,T_UI_Rec_Cos_Legendary,Smart Brush,Absolution - Longsword,1,Rarity.Legendary,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Longsword_Epic02,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Old Iron - Longsword,1877,Rarity.Epic,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Longsword_Epic01,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Emperor's Kiss - Longsword,1,Rarity.Epic,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_Longboy_Providence_Uncommon,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Providence - Longboy,210,Rarity.Epic,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Longboy_Epic01,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Bacchus' Wand - Longboy,210,Rarity.Epic,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_Longboy_Bellevue_Epic,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Bellevue - Longboy,2055,Rarity.Epic,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_HipBag_Uncommon02_PowderKeg_Rare,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Powder Keg - Threshing Basket,392,Rarity.Rare,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_HipBag_Uncommon02_MinstrelsSongbag_Uncommon,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Minstrel’s Songbag - Threshing Basket,162,Rarity.Uncommon,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_HipBag_Rare02_MinstrelsCoinpurse_Rare,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Minstrel's Coinpurse - Attachés Fold,33055,Rarity.Rare,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_HipBag_Rare01_Rare01,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Argent Purse - Grubber's Purse,1812,Rarity.Rare,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_HipBag_Epic03_Epic01,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Penitent Coinbox - Miser's Purse,1955,Rarity.Epic,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_HipBag_Epic02_DeMolaysFlayingSmoke_Legendary,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,De Molay's Flaying Smoke - Butterfly Cannister,3975,Rarity.Legendary,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_HipBag_Epic02_BlavikinsCenser_Legendary,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Blavikin's Censer - Butterfly Cannister,4002,Rarity.Legendary,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_HipBag_Epic01_Rare01,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Iron Rosette - Case of the Old Guard,1350,Rarity.Rare,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_HipBag03_Uncommon01,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Bosun's Clasp - Old Satchel,244,Rarity.Uncommon,,,,
-InventoryDefinition_CosmeticRecipe,ID_Rec_C_HipBag01_Uncommon01,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Angler's Sack - Ragged Sack,40400,Rarity.Uncommon,,,,
-InventoryDefinition_CosmeticRecipe,ID_Rec_C_HipBag01_Common02,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Death’s Hour - Moist Pouch,9260,Rarity.Epic,,,,
-InventoryDefinition_CosmeticRecipe,ID_Rec_C_HipBag01_Common01,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Hurling Annie - Moist Pouch,632,Rarity.Rare,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_HipBag01_Uncommon01,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Angler's Sack - Ragged Sack,14691,Rarity.Uncommon,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_HipBag01_Common02,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Death’s Hour - Moist Pouch,1078,Rarity.Epic,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_HipBag01_Common01,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Hurling Annie - Moist Pouch,1,Rarity.Rare,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Halberd_Rare01,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Hermit - Halberd,887,Rarity.Rare,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Halberd_Epic01,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Noble - Halberd,275000,Rarity.Epic,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Dagger_Uncommon02,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Tenebris - Dagger,231,Rarity.Uncommon,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Dagger_Uncommon01,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Sindle - Dagger,101,Rarity.Uncommon,,,,
-InventoryDefinition_CosmeticRecipe,ID_Rec_C_Dagger_Rare01,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Stag - Dagger,117500,Rarity.Rare,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_Dagger_Rare01,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Stag - Dagger,42727,Rarity.Rare,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Dagger_Legendary02,Recipe.Cosmetic.Legendary,T_UI_Rec_Cos_Legendary,Smart Brush,Azrael's Lockpick - Dagger,3336,Rarity.Legendary,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Dagger_Legendary01,Recipe.Cosmetic.Legendary,T_UI_Rec_Cos_Legendary,Smart Brush,Misericorde - Dagger,3638,Rarity.Legendary,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Dagger_Epic04,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Trident - Dagger,903,Rarity.Epic,,,,
@@ -699,35 +719,46 @@ InventoryDefinition_CosmeticRecipe,ID_Rec_C_BrownBetty_Uncommon09,Recipe.Cosmeti
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BrownBetty_Uncommon08,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Lion of Rotterdam - Brown Betty,125,Rarity.Uncommon,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BrownBetty_Uncommon07,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Treaty Workhorse - Brown Betty,170,Rarity.Uncommon,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BrownBetty_Uncommon06,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Prussian Eagle - Brown Betty,45,Rarity.Uncommon,,,,
-InventoryDefinition_CosmeticRecipe,ID_Rec_C_BrownBetty_Uncommon05,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Frederick's Revenge - Brown Betty,159,Rarity.Uncommon,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_BrownBetty_Uncommon05,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Frederick's Revenge - Brown Betty,31455,Rarity.Uncommon,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BrownBetty_Uncommon04,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,House of Medici - Brown Betty,150,Rarity.Uncommon,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BrownBetty_Uncommon03,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Hohenzollern Reborn - Brown Betty,204,Rarity.Uncommon,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BrownBetty_Uncommon02,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Sable and Gules - Brown Betty,164,Rarity.Uncommon,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BrownBetty_Uncommon01,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Argent and Vert - Brown Betty,150,Rarity.Uncommon,,,,
-InventoryDefinition_CosmeticRecipe,ID_Rec_C_BrownBetty_Rare01,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Honoured Agreement - Brown Betty,170000,Rarity.Rare,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_BrownBetty_Rare_FruitOfTheTree,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Fruit of the Tree - Brown Betty,61818,Rarity.Rare,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_BrownBetty_Rare01,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Honoured Agreement - Brown Betty,61818,Rarity.Rare,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_BrownBetty_Epic_FireOfSaintGeorge,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Fire of Saint George - Brown Betty,123636,Rarity.Epic,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BrownBetty_Epic01,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Eastern Promise - Brown Betty,1715,Rarity.Epic,,,,
-InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Uncommon03_Uncommon01,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Road Cask - Leather Barrel Bag,50500,Rarity.Uncommon,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Uncommon03_Uncommon01,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Road Cask - Leather Barrel Bag,18364,Rarity.Uncommon,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Uncommon03_Rare01,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Marcher's Roll - Leather Barrel Bag,395,Rarity.Rare,,,,
-InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Uncommon03_Legendary01,Recipe.Cosmetic.Legendary,T_UI_Rec_Cos_Legendary,Smart Brush,Aesir's Tube - Leather Barrel Bag,2375,Rarity.Legendary,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Uncommon03_Legendary01,Recipe.Cosmetic.Legendary,T_UI_Rec_Cos_Legendary,Smart Brush,Aesir's Tube - Leather Barrel Bag,146764,Rarity.Legendary,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Uncommon03_Epic02,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Sack of Bones - Leather Barrel Bag,1385,Rarity.Epic,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Uncommon03_Epic01,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Voltigeur's Barrel - Leather Barrel Bag,1385,Rarity.Epic,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Uncommon02_RoyalGarden_Uncommon,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Royal Garden - Muriel's Box,18364,Rarity.Uncommon,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Uncommon02_PaterNoster_Rare,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Pater Noster - Muriel's Box,555,Rarity.Rare,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Uncommon02_HeadOfTheBaptist_Legendary,Recipe.Cosmetic.Legendary,T_UI_Rec_Cos_Legendary,Smart Brush,Head of the Baptist - Muriel's Box,4687,Rarity.Legendary,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Uncommon02_Eternum_Epic,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Eternum - Muriel's Box,73382,Rarity.Epic,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Uncommon02_CelestialBurden_Epic,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Celestial Burden - Muriel's Box,1442,Rarity.Epic,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Uncommon01_Uncommon01,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Howler's Song - Burlap Haversack,442,Rarity.Uncommon,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Uncommon01_Rare01,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush, Flight of the Cherub - Burlap Haversack,367,Rarity.Rare,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Uncommon01_Legendary01,Recipe.Cosmetic.Legendary,T_UI_Rec_Cos_Legendary,Smart Brush,Dance of the Dead - Burlap Haversack,1920,Rarity.Legendary,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Uncommon01_Epic02,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush, Feast of Saint George - Burlap Haversack,1573,Rarity.Epic,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Uncommon01_Epic01,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,The Last Ballad - Burlap Haversack,1568,Rarity.Epic,,,,
-InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Rare01_Uncommon01,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Travelling Family - Ludwig's Drumcase,54500,Rarity.Uncommon,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Rare01_Uncommon01,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Travelling Family - Ludwig's Drumcase,19818,Rarity.Uncommon,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Rare01_Rare01,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Wandering Prayer - Ludwig's Drumcase,492,Rarity.Rare,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Rare01_Legendary01,Recipe.Cosmetic.Legendary,T_UI_Rec_Cos_Legendary,Smart Brush,Red Devil - Ludwig's Drumcase,7036,Rarity.Legendary,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Rare01_Epic01,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Pilgrim’s Vigil - Ludwig's Drumcase,2198,Rarity.Epic,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Legendary03_Epic01,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Sarmatian War Wings - Sheath of the Four Winds,3142,Rarity.Epic,,,,
-InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Legendary02_Legendary02,Recipe.Cosmetic.Legendary,T_UI_Rec_Cos_Legendary,Smart Brush,Death's Shrine - Ossuary Halo,7440,Rarity.Legendary,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Legendary02_Legendary02,Recipe.Cosmetic.Legendary,T_UI_Rec_Cos_Legendary,Smart Brush,Ossuary Halo - Zealot's Tower,7440,Rarity.Legendary,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Legendary02_Legendary01,Recipe.Cosmetic.Legendary,T_UI_Rec_Cos_Legendary,Smart Brush,Death's Shrine - Zealot's Tower,6496,Rarity.Legendary,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Legendary02_GreenGhost_Legendary,Recipe.Cosmetic.Legendary,T_UI_Rec_Cos_Legendary,Smart Brush,Green Ghost - Zealot's Tower,7440,Rarity.Legendary,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Legendary02_Epic01,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Hussar's Wings - Zealot's Tower,4322,Rarity.Epic,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Legendary02_BurdenofthePenitentFox_Legendary,Recipe.Cosmetic.Legendary,T_UI_Rec_Cos_Legendary,Smart Brush,Burden of the Penitent Fox - Coldstream Pack,2728,Rarity.Legendary,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Epic02_PreciousRedeemer_Legendary,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Precious Redeemer - Bag of Maratha,4746,Rarity.Epic,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Epic02_IronRedeemer_Epic,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Iron Redeemer - Bag of Maratha,2152,Rarity.Rare,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Epic02_Epic01,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Bathory's Angel - Bag of Maratha,3370,Rarity.Epic,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Common02_Rare01,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Bishop’s Rebuke - Foraging Basket,1201,Rarity.Rare,,,,
-InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Common02_Legendary01,Recipe.Cosmetic.Legendary,T_UI_Rec_Cos_Legendary,Smart Brush,Midas Rebuke - Foraging Basket,2052,Rarity.Legendary,,,,
-InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Common02_Epic01,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Sterling Rebuke - Foraging Basket,1592,Rarity.Epic,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Common02_Legendary01,Recipe.Cosmetic.Legendary,T_UI_Rec_Cos_Legendary,Smart Brush,Midas Rebuke - Foraging Basket,2100,Rarity.Legendary,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag_Common02_Epic01,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Sterling Rebuke - Foraging Basket,1670,Rarity.Epic,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag01_Uncommon11,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Union Jack - Damp Knapsack,1000,Rarity.Uncommon,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag01_Uncommon10,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Blucher's Banner - Damp Knapsack,1000,Rarity.Uncommon,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_BackBag01_Uncommon09,Recipe.Cosmetic.Uncommon,T_UI_Rec_Cos_Uncommon,Smart Brush,Tricolour - Damp Knapsack,1000,Rarity.Uncommon,,,,
@@ -743,6 +774,8 @@ InventoryDefinition_CosmeticRecipe,ID_Rec_C_Axe_Rare02,Recipe.Cosmetic.Rare,T_UI
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Axe_Rare01,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Recluse - Axe,717,Rarity.Rare,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Axe_Epic02,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Gendarme Patrol Axe - Axe,908,Rarity.Rare,,,,
 InventoryDefinition_CosmeticRecipe,ID_Rec_C_Axe_Epic01,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Padre's Reply - Axe,908,Rarity.Rare,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_Auster_Rare_StolenSun,Recipe.Cosmetic.Rare,T_UI_Rec_Cos_Rare,Smart Brush,Stolen Sun - Auster,447,Rarity.Rare,,,,
+InventoryDefinition_CosmeticRecipe,ID_Rec_C_Auster_Epic_MilkAndVenom,Recipe.Cosmetic.Epic,T_UI_Rec_Cos_Epic,Smart Brush,Milk and Venom - Auster,1323,Rarity.Epic,,,,
 InventoryDefinition_Common,ID_Armor_Leg_Uncommon01,Armour.Legs.Uncommon,T_UI_Item_ArmorLegs_Uncommon,Smart Brush,Leather Greaves,178,Rarity.Uncommon,,,,
 InventoryDefinition_Common,ID_Armor_Leg_Rare01,Armour.Legs.Rare,T_UI_Item_ArmorLegs_Rare,Smart Brush,Sapper's Greaves,680,Rarity.Rare,,,,
 InventoryDefinition_Common,ID_Armor_Leg_Legendary01,Armour.Legs.Legendary,T_UI_Item_ArmorLegs_Legendary,Smart Brush,Old Guard Greaves,27800,Rarity.Legendary,,,,
@@ -762,18 +795,18 @@ InventoryDefinition_Bag,ID_WeaponBag_Epic01,Bag.Weapon.Epic01,T_UI_Item_WeaponBa
 InventoryDefinition_Bag,ID_Lockbox_Weapon,,,,Weapon Lockbox,1000000,Rarity.Artifact,,,,
 InventoryDefinition_Bag,ID_Lockbox_Legendary01,Bag.Lockbox.Legendary01,T_UI_Item_CharonsOyster,Smart Brush,Charon's Oyster,450000,Rarity.Legendary,2,,,
 InventoryDefinition_Bag,ID_Lockbox_Epic01,Bag.Lockbox.Epic01,T_UI_Item_SilverPocket,Smart Brush,Silver Pocket,62000,Rarity.Epic,,,,
-InventoryDefinition_Bag,ID_HipBag_Uncommon03,Bag.Hip.Uncommon03,T_UI_Item_HipBag03,Smart Brush,Old Satchel,252,Rarity.Uncommon,5,,,
-InventoryDefinition_Bag,ID_HipBag_Uncommon02,Bag.Hip.Uncommon02,T_UI_Item_ThreshingBasket,Smart Brush,Threshing Basket,220,Rarity.Uncommon,4,,,
-InventoryDefinition_Bag,ID_HipBag_Uncommon01,Bag.Hip.Uncommon01,T_UI_Item_HipBag02,Smart Brush,Ragged Sack,150,Rarity.Uncommon,3,,,
-InventoryDefinition_Bag,ID_HipBag_Rare02,Bag.Hip.Rare02,T_UI_Item_HipBag05,Smart Brush,Attachés Fold,1052,Rarity.Rare,7,,,
-InventoryDefinition_Bag,ID_HipBag_Rare01,Bag.Hip.Rare01,T_UI_Item_HipBag04,Smart Brush,Grubber's Purse,938,Rarity.Rare,6,,,
-InventoryDefinition_Bag,ID_HipBag_Legendary02,Bag.Hip.Legendary02,T_UI_Item_Pegasus,Smart Brush,Pegasus,25000,Rarity.Legendary,12,,,
-InventoryDefinition_Bag,ID_HipBag_Legendary01,Bag.Hip.Legendary01,T_UI_Item_ZazelsCarry,Smart Brush,Zazel's Carry,18500,Rarity.Legendary,11,,,
-InventoryDefinition_Bag,ID_HipBag_Epic03,Bag.Hip.Epic03,T_UI_Item_MisersPurse,Smart Brush,Miser's Purse,5200,Rarity.Epic,10,,,
-InventoryDefinition_Bag,ID_HipBag_Epic02,Bag.Hip.Epic02,T_UI_Item_ButterflyCannister,Smart Brush,Butterfly Cannister,4500,Rarity.Epic,9,,,
-InventoryDefinition_Bag,ID_HipBag_Epic01,Bag.Hip.Epic01,T_UI_Item_CaseOfTheOldGuard,Smart Brush,Case of the Old Guard,3800,Rarity.Epic,8,,,
-InventoryDefinition_Bag,ID_HipBag_Common02,Bag.Hip.Common02,T_UI_Item_RustyBucket,Smart Brush,Rusty Bucket,44,,2,,,
-InventoryDefinition_Bag,ID_HipBag_Common01,Bag.Hip.Common01,T_UI_Item_MoistPouch,Smart Brush,Moist Pouch,38,,,,,
+InventoryDefinition_Bag,ID_HipBag_Uncommon03,Bag.Hip.Uncommon03,T_UI_Item_HipBag03,Smart Brush,Old Satchel,252,Rarity.Uncommon,6,,,
+InventoryDefinition_Bag,ID_HipBag_Uncommon02,Bag.Hip.Uncommon02,T_UI_Item_ThreshingBasket,Smart Brush,Threshing Basket,220,Rarity.Uncommon,5,,,
+InventoryDefinition_Bag,ID_HipBag_Uncommon01,Bag.Hip.Uncommon01,T_UI_Item_HipBag02,Smart Brush,Ragged Sack,150,Rarity.Uncommon,4,,,
+InventoryDefinition_Bag,ID_HipBag_Rare02,Bag.Hip.Rare02,T_UI_Item_HipBag05,Smart Brush,Attachés Fold,1052,Rarity.Rare,8,,,
+InventoryDefinition_Bag,ID_HipBag_Rare01,Bag.Hip.Rare01,T_UI_Item_HipBag04,Smart Brush,Grubber's Purse,938,Rarity.Rare,7,,,
+InventoryDefinition_Bag,ID_HipBag_Legendary02,Bag.Hip.Legendary02,T_UI_Item_Pegasus,Smart Brush,Pegasus,25000,Rarity.Legendary,13,,,
+InventoryDefinition_Bag,ID_HipBag_Legendary01,Bag.Hip.Legendary01,T_UI_Item_ZazelsCarry,Smart Brush,Zazel's Carry,18500,Rarity.Legendary,12,,,
+InventoryDefinition_Bag,ID_HipBag_Epic03,Bag.Hip.Epic03,T_UI_Item_MisersPurse,Smart Brush,Miser's Purse,5200,Rarity.Epic,11,,,
+InventoryDefinition_Bag,ID_HipBag_Epic02,Bag.Hip.Epic02,T_UI_Item_ButterflyCannister,Smart Brush,Butterfly Cannister,4500,Rarity.Epic,10,,,
+InventoryDefinition_Bag,ID_HipBag_Epic01,Bag.Hip.Epic01,T_UI_Item_CaseOfTheOldGuard,Smart Brush,Case of the Old Guard,3800,Rarity.Epic,9,,,
+InventoryDefinition_Bag,ID_HipBag_Common02,Bag.Hip.Common02,T_UI_Item_RustyBucket,Smart Brush,Rusty Bucket,44,,3,,,
+InventoryDefinition_Bag,ID_HipBag_Common01,Bag.Hip.Common01,T_UI_Item_MoistPouch,Smart Brush,Moist Pouch,38,,2,,,
 InventoryDefinition_Bag,ID_BackBag_Uncommon03,Bag.Back.Uncommon03,T_UI_Item_BackBag02,Smart Brush,Leather Barrel Bag,323,Rarity.Uncommon,10,,,
 InventoryDefinition_Bag,ID_BackBag_Uncommon02,Bag.Back.Uncommon02,T_UI_Item_MurielsBox,Smart Brush,Muriel's Box,311,Rarity.Uncommon,8,,,
 InventoryDefinition_Bag,ID_BackBag_Uncommon01,Bag.Back.Uncommon01,T_UI_Item_BurlapHaversack,Smart Brush,Burlap Haversack,273,Rarity.Uncommon,6,,,
@@ -893,6 +926,10 @@ EquipmentCosmeticVariation,Skin_Spear_04a,,,,,,,,,,
 EquipmentCosmeticVariation,Skin_Spear_03a,,,,,,,,,,
 EquipmentCosmeticVariation,Skin_Spear_02a,,,,,,,,,,
 EquipmentCosmeticVariation,Skin_Spear_01a,,,,,,,,,,
+EquipmentCosmeticVariation,Skin_Snub_Uncommon_GreenDragon,,,,,,,,,,
+EquipmentCosmeticVariation,Skin_Snub_Rare_TheThorn,,,,,,,,,,
+EquipmentCosmeticVariation,Skin_Snub_Legendary_DeathsFInalFlight,,,,,,,,,,
+EquipmentCosmeticVariation,Skin_Snub_Epic_RedDragon,,,,,,,,,,
 EquipmentCosmeticVariation,Skin_Snub_Default,,,,,,,,,,
 EquipmentCosmeticVariation,Skin_Snub_01a,,,,,,,,,,
 EquipmentCosmeticVariation,Skin_ShortSword_Default,,,,,,,,,,
@@ -929,6 +966,8 @@ EquipmentCosmeticVariation,Skin_Longsword_03a,,,,,,,,,,
 EquipmentCosmeticVariation,Skin_Longsword_02a,,,,,,,,,,
 EquipmentCosmeticVariation,Skin_Longsword_01a,,,,,,,,,,
 EquipmentCosmeticVariation,Skin_Longboy_Default,,,,,,,,,,
+EquipmentCosmeticVariation,Skin_Longboy_01d,,,,,,,,,,
+EquipmentCosmeticVariation,Skin_Longboy_01b,,,,,,,,,,
 EquipmentCosmeticVariation,Skin_Longboy_01a,,,,,,,,,,
 EquipmentCosmeticVariation,Skin_Lionne_Default,,,,,,,,,,
 EquipmentCosmeticVariation,Skin_Lasher_Default,,,,,,,,,,
@@ -957,7 +996,10 @@ EquipmentCosmeticVariation,Skin_Club_03a,,,,,,,,,,
 EquipmentCosmeticVariation,Skin_Club_02a,,,,,,,,,,
 EquipmentCosmeticVariation,Skin_Club_01a,,,,,,,,,,
 EquipmentCosmeticVariation,Skin_Cavalier_Default,,,,,,,,,,
+EquipmentCosmeticVariation,Skin_BrownBetty_Rare_FruitOfTheTree,,,,,,,,,,
+EquipmentCosmeticVariation,Skin_BrownBetty_Epic_FireOfSaintGeorge,,,,,,,,,,
 EquipmentCosmeticVariation,Skin_BrownBetty_Default,,,,,,,,,,
+EquipmentCosmeticVariation,Skin_BrownBetty_12a,,,,,,,,,,
 EquipmentCosmeticVariation,Skin_BrownBetty_11a,,,,,,,,,,
 EquipmentCosmeticVariation,Skin_BrownBetty_10a,,,,,,,,,,
 EquipmentCosmeticVariation,Skin_BrownBetty_09a,,,,,,,,,,
@@ -978,6 +1020,8 @@ EquipmentCosmeticVariation,Skin_Axe_03a,,,,,,,,,,
 EquipmentCosmeticVariation,Skin_Axe_02a,,,,,,,,,,
 EquipmentCosmeticVariation,Skin_Axe_01a,,,,,,,,,,
 EquipmentCosmeticVariation,Skin_Auster_Default,,,,,,,,,,
+EquipmentCosmeticVariation,Skin_Auster_02a,,,,,,,,,,
+EquipmentCosmeticVariation,Skin_Auster_01a,,,,,,,,,,
 BagCosmeticVariation,Skin_WeaponBag_Rare01_01a,,,,,,,,,,
 BagCosmeticVariation,Skin_WeaponBag_Legendary01_01a,,,,,,,,,,
 BagCosmeticVariation,Skin_WeaponBag_Epic01_01a,,,,,,,,,,
@@ -1036,10 +1080,12 @@ BagCosmeticVariation,Skin_BackBag_Legendary02_04a,,,,,,,,,,
 BagCosmeticVariation,Skin_BackBag_Legendary02_03a,,,,,,,,,,
 BagCosmeticVariation,Skin_BackBag_Legendary02_02a,,,,,,,,,,
 BagCosmeticVariation,Skin_BackBag_Legendary02_01a,,,,,,,,,,
+BagCosmeticVariation,Skin_BackBag_Legendary01_02a,,,,,,,,,,
 BagCosmeticVariation,Skin_BackBag_Legendary01_01a,,,,,,,,,,
+BagCosmeticVariation,Skin_BackBag_Epic02_PreciousRedeemer_Legendary,,,,,,,,,,
+BagCosmeticVariation,Skin_BackBag_Epic02_IronRedeemer_Epic,,,,,,,,,,
 BagCosmeticVariation,Skin_BackBag_Epic02_02a,,,,,,,,,,
 BagCosmeticVariation,Skin_BackBag_Epic02_01a,,,,,,,,,,
-BagCosmeticVariation,Skin_BackBag_Epic01_02a,,,,,,,,,,
 BagCosmeticVariation,Skin_BackBag_Epic01_01a,,,,,,,,,,
 BagCosmeticVariation,Skin_BackBag_Common02_04a,,,,,,,,,,
 BagCosmeticVariation,Skin_BackBag_Common02_03a,,,,,,,,,,

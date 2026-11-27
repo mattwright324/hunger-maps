@@ -93,17 +93,17 @@ Profession.Gunsmith,375,ID_Weap_Rifle_Legendary02,Drak,42500,33975,8525
 Profession.Gunsmith,365,ID_Weap_Rifle_Legendary03,Belier,40000,32603,7397
 Profession.Gunsmith,345,ID_Weap_Pistol_Legendary01,Volcan,28000,22415,5585
 Profession.Gunsmith,301,ID_Weap_Rifle_Legendary01,Jager,35000,27992,7008
-Profession.Gunsmith,299,ID_Weap_Rifle_Epic04,Swan,9200,7357,1843
+Profession.Gunsmith,290,ID_Weap_Rifle_Epic04,Swan,9200,7357,1843
 Profession.Gunsmith,290,ID_Weap_Pistol_Epic02,Borodino,5200,4142,1058
 Profession.Gunsmith,275,ID_Weap_Rifle_Epic03,Voir,8400,6729,1671
 Profession.Gunsmith,275,ID_Weap_Pistol_Epic01,Morgan,4500,3344,1156
 Profession.Gunsmith,250,ID_Weap_Rifle_Epic02,Lasher,8600,6867,1733
 Profession.Gunsmith,235,ID_Weap_Rifle_Epic01,Lionne,7000,5433,1567
-Profession.Gunsmith,235,ID_Ammunition_05_Exotic,Exotic Ammunition,8000,24000,-16000
-Profession.Gunsmith,225,ID_Weap_Rifle_Rare02,Kompas,1253,1001,252
-Profession.Gunsmith,225,ID_Weap_Pistol_Epic03,Marengo,4200,3363,837
+Profession.Gunsmith,235,ID_Ammunition_05_Exotic,Exotic Ammunition,8000,6118,1882
+Profession.Gunsmith,230,ID_Ammunition_04_Refined,Refined Ammunition,2500,12000,-9500
+Profession.Gunsmith,226,ID_Weap_Pistol_Epic03,Marengo,4200,3363,837
+Profession.Gunsmith,220,ID_Weap_Rifle_Rare02,Kompas,1253,1001,252
 Profession.Gunsmith,205,ID_Weap_Rifle_Rare01,Vepr,1030,823,207
-Profession.Gunsmith,200,ID_Ammunition_04_Refined,Refined Ammunition,2500,12000,-9500
 Profession.Gunsmith,175,ID_Weap_Pistol_Rare02,Cavalier,918,2487,-1569
 Profession.Gunsmith,160,ID_Ammunition_03_Heavy,Heavy Ammunition,200,12,188
 Profession.Gunsmith,150,ID_Weap_Pistol_Rare01,Deux,881,705,176
@@ -124,12 +124,12 @@ Profession.Cook,290,ID_Drink_Epic01,Naval Rum,4200,3075,1125
 Profession.Cook,285,ID_Food_Epic03,Burgundy Ragout,3933,3144,789
 Profession.Cook,265,ID_Drink_Epic02,Regimental Reserve,4100,1844,2256
 Profession.Cook,245,ID_Food_Epic02,Spiced Bread,4529,3418,1111
-Profession.Cook,225,ID_Food_Epic01,Candied Apple,4998,3934,1064
+Profession.Cook,225,ID_Food_Epic01,Candied Apple,4998,3948,1050
 Profession.Cook,215,ID_Drink_Rare01,Rum of the Indies,685,533,152
 Profession.Cook,205,ID_Food_Rare04,Kedgeree,643,509,134
 Profession.Cook,190,ID_Drink_Rare02,Purified Water,665,217,448
 Profession.Cook,170,ID_Food_Rare05,Fougasse Bread,741,597,144
-Profession.Cook,150,ID_Food_Rare01,Apple Pie,819,674,145
+Profession.Cook,150,ID_Food_Rare01,Apple Pie,819,654,165
 Profession.Cook,140,ID_Drink_Uncommon01,Sweet Rum,175,141,34
 Profession.Cook,130,ID_Food_Uncommon03,Cabbage Soup,163,132,31
 Profession.Cook,110,ID_Drink_Uncommon02,Boiled Water,168,103,65

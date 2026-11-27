@@ -52,7 +52,6 @@ SceneComponent,AISpawner,AISpawner_UAID_04D9F5F93AD5545C02_e866662526208594_1352
 SceneComponent,AISpawner,AISpawner_UAID_04D9F5F93AD5545C02_e866662526208594_1352755815,38076.336,47954.043,-3579.338,,,,,DA_AISpawner_Infirmary,{}
 SceneComponent,AISpawner,AISpawner_UAID_04D9F5F93AD5545C02_e866662526208594_1352759816,39245.996,48506.684,-3579.338,,,,,DA_AISpawner_Infirmary,{}
 SceneComponent,AISpawner,AISpawner_UAID_04D9F5F93AD5545C02_e866662526208594_1362072817,36933.84,50793.723,-3579.338,,,,,DA_AISpawner_Infirmary,{}
-SceneComponent,AISpawner,AISpawner_UAID_D843AE1A93E5EC0203_12e65868fd8f26ee_1837676511,30371.826,17530.19,-1044.8208,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,AISpawner,AISpawner_UAID_D843AE1A93E5EC0203_12e65868fd8f26ee_1837678512,29795.379,17579.773,-1060.1603,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,AISpawner,AISpawner_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1625465929,31569.602,17516.203,-967.9882,,,,,DA_AISpawner_M03D_Miniboss,{}
 SceneComponent,AISpawner,AISpawner_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1686248984,31569.164,17105.994,-987.07227,,,,,DA_AISpawner_M03D_Mobs,{}
@@ -77,14 +76,10 @@ SceneComponent,BP_AISpawner_C,BP_AISpawner_C_5abb851929817da7_3,-11549.164,-1050
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_7f13be226a970f87_1,61688.72,17367.117,-2332.3145,,,,,DA_AISpawner_Military,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_7f13be226a970f87_3,61236.51,16933.36,-2378.8633,,,,,DA_AISpawner_Military,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_046874882494928402_29fb098085780a4e_1955512311,23345.633,20024.96,21.865223,,,,,DA_AISpawner_Peasants,{}
-SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_046874882494928402_29fb098085780a4e_1955522318,25173.14,19989.105,58.152847,,,,,DA_AISpawner_Peasants,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_046874882494928402_29fb098085780a4e_1955525319,23962.291,18628.133,46.815502,,,,,DA_AISpawner_Peasants,{}
-SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_046874882494928402_29fb098085780a4e_1956203470,29876.744,17656.957,181.48299,,,,,DA_AISpawner_Peasants,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_046874882494928402_29fb098085780a4e_1956243489,29499.16,17742.176,174.04735,,,,,DA_AISpawner_Peasants,{}
-SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_046874882494938402_29fb098085780a4e_1356784892,22014.717,18807.88,-3.105219,,,,,DA_AISpawner_Peasants,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_046874882494938402_29fb098085780a4e_1356799898,22811.287,18506.271,-4.935098,,,,,DA_AISpawner_Peasants,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_046874882494938402_29fb098085780a4e_1356801899,22351.975,19258.459,-3.105219,,,,,DA_AISpawner_Peasants,{}
-SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_046874882494938402_29fb098085780a4e_1356808903,22826.158,18944.76,-3.105219,,,,,DA_AISpawner_Peasants,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_046874882494AD8D02_e866662526208594_1994888630,37305.652,48364.18,-3627.6023,,,,,DA_AISpawner_Infirmary,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_046874882494AD8D02_e866662526208594_1995785688,37973.746,50224.766,-3625.3152,,,,,DA_AISpawner_Infirmary,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_046874882494AD8D02_e866662526208594_1996695750,36328.207,47951.06,-3630.0898,,,,,DA_AISpawner_Infirmary,{}
@@ -114,17 +109,12 @@ SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_04D9F5F93AD5732D02_2c07323eb2e
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_04D9F5F93AD5732D02_2c07323eb2e99beb_1183017453,33650.473,9391.279,1195.3127,,,,,DA_AISpawner_Miniboss,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_04D9F5F93AD5732D02_2c07323eb2e99beb_1195781454,34064.234,9065.505,1195.3127,,,,,DA_AISpawner_Military,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_04D9F5F93AD5732D02_2c07323eb2e99beb_1243679456,35079.082,8955.474,1195.3127,,,,,DA_AISpawner_Military,{}
-SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_04D9F5F93AD5732D02_2c07323eb2e99beb_1246322457,34285.65,9895.237,1195.3127,,,,,DA_AISpawner_Military,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_04D9F5F93AD5732D02_2c07323eb2e99beb_1251527458,33618.383,10583.558,1195.3127,,,,,DA_AISpawner_Military,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_04D9F5F93AD5732D02_2c07323eb2e99beb_1255311459,32477.135,11315.09,1195.3127,,,,,DA_AISpawner_Military,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_04D9F5F93AD5732D02_2c07323eb2e99beb_1257053460,31823.855,10567.481,1195.3127,,,,,DA_AISpawner_Military,{}
-SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_04D9F5F93AD5732D02_2c07323eb2e99beb_1260977461,31381.785,10062.387,1195.3127,,,,,DA_AISpawner_Military,{}
-SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_04D9F5F93AD5732D02_2c07323eb2e99beb_1263458462,31070.377,9337.021,1195.3127,,,,,DA_AISpawner_Military,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_04D9F5F93AD5732D02_2c07323eb2e99beb_1267402463,31214.809,8490.974,1195.3127,,,,,DA_AISpawner_Military,{}
-SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_04D9F5F93AD5732D02_2c07323eb2e99beb_1271312464,32028.42,8366.578,1195.3127,,,,,DA_AISpawner_Military,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_04D9F5F93AD5732D02_2c07323eb2e99beb_1277113465,32504.883,9251.912,1195.3127,,,,,DA_AISpawner_Military,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_04D9F5F93AD5732D02_2c07323eb2e99beb_1281386466,34166.734,8186.6777,1195.3127,,,,,DA_AISpawner_Military,{}
-SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_04D9F5F93AD5732D02_2c07323eb2e99beb_1284815467,33603.438,7307.8853,1195.3127,,,,,DA_AISpawner_Military,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_04D9F5F93AD5732D02_2c07323eb2e99beb_1287757468,33890.47,6823.16,1195.3127,,,,,DA_AISpawner_Military,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_04D9F5F93AD5732D02_2c07323eb2e99beb_1303112470,32806.41,7818.774,1195.3127,,,,,DA_AISpawner_Military,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_04D9F5F93AD5793302_00bbfbf2603ca7c5_1406589278,22421.217,10288.252,416.45886,,,,,DA_AISpawner_Mobs_Rare,{}
@@ -282,13 +272,10 @@ SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5C48A02_f6ac66adf17
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5C48A02_f6ac66adf17bf997_1629264224,-18405.268,22679.58,-1483.4613,,,,,DA_AISpawner_Voltigeur,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5EB0203_12e65868fd8f26ee_1880893344,36886.92,20045.332,-7206.187,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5EB0203_12e65868fd8f26ee_1906616354,44001.625,18254.826,-2018.5187,,,,,DA_AISpawner_M03D_Mobs,{}
-SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5EC0203_12e65868fd8f26ee_1475644028,32684.08,23023.982,-5532.4155,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5EC0203_12e65868fd8f26ee_1475646029,32178.496,22821.662,-5540.953,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5EC0203_12e65868fd8f26ee_1475647030,31968.91,21773.809,-5569.6045,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5EC0203_12e65868fd8f26ee_1475648031,31489.553,22073.352,-5502.705,,,,,DA_AISpawner_M03D_Mobs,{}
-SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5EC0203_12e65868fd8f26ee_1524208115,31698.168,22160.242,-5540.931,,,,,DA_AISpawner_M03D_Mobs,{}
-SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5EC0203_12e65868fd8f26ee_1641529591,31230.121,19005.428,-5330.4263,,,,,DA_AISpawner_M03D_Miniboss,{}
-SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5EC0203_12e65868fd8f26ee_1641529592,29867.36,18859.73,-5507.041,,,,,DA_AISpawner_M03D_Mobs,{}
+SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5EC0203_12e65868fd8f26ee_1641529592,29870.791,18854.006,-5509.7646,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5EC0203_12e65868fd8f26ee_1641530593,32062.35,18198.512,-4039.7373,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5EC0203_12e65868fd8f26ee_1641531594,32261.865,19079.64,-2961.9683,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1324788580,32684.08,23023.982,-5532.4155,,,,,DA_AISpawner_M03D_Mobs,{}
@@ -296,23 +283,19 @@ SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5ED0203_12e65868fd8
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1337542600,32119.342,22279.613,-5532.4155,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1340189613,31855.719,22617.074,-5532.4155,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1350577626,30485.363,19156.775,-5450.7515,,,,,DA_AISpawner_M03D_Mobs,{}
-SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1362807658,30281.783,19391.254,-5450.7515,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1365895671,30012.74,19157.52,-5450.7515,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1369626684,31444.273,19157.52,-5227.9917,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1374674703,31444.273,18718.516,-5227.9917,,,,,DA_AISpawner_M03D_Mobs,{}
-SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1381309716,31092.408,18801.197,-5279.602,,,,,DA_AISpawner_Bloats,{}
+SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1381309716,31095.531,18795.986,-5280.544,,,,,DA_AISpawner_Bloats,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1393509736,30864.152,19090.668,-5356.8867,,,,,DA_AISpawner_Bloats,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1400953740,31219.021,19458.197,-5200.38,,,,,DA_AISpawner_Bloats,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1409367744,30383.248,18913.451,-3882.7737,,,,,DA_AISpawner_M03D_Mobs,{}
-SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1440603781,30452.98,18535.059,-3882.7737,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1450964794,29947.896,18763.28,-3882.7737,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1455019807,29639.787,18721.64,-3882.7737,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1461645820,32150.965,19488.713,-2957.7102,,,,,DA_AISpawner_M03D_Mobs,{}
-SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1466044839,32167.328,19185.0,-2957.7102,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1470635852,32254.943,18677.793,-2949.4194,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1587847871,33039.926,17470.078,-2949.4194,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1593716890,33053.242,17979.523,-2949.4194,,,,,DA_AISpawner_M03D_Mobs,{}
-SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1599488903,33121.63,16897.172,-2949.4194,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1604571916,33188.12,15700.433,-2949.4194,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_c85329728f06dd80_25,-14132.119,13901.292,-96.50777,,,,,DA_AISpawner_Workers,{}
 SceneComponent,BP_AISpawner_C,BP_AISpawner_C_c85329728f06dd80_26,-14735.832,13122.282,-94.017296,,,,,DA_AISpawner_Workers,{}
@@ -389,9 +372,7 @@ SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner1_UAID_046874882494907E02_f6ac66ad
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner1_UAID_046874882494907E02_f6ac66adf17bf997_1369194245,-21757.031,22276.422,-1455.8721,,,,,DA_AISpawner_Peasants,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner1_UAID_046874882494928402_29fb098085780a4e_1954575163,16828.76,15736.759,23.778284,,,,,DA_AISpawner_Peasants,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner1_UAID_046874882494928402_29fb098085780a4e_1954908224,27282.18,18933.201,146.46681,,,,,DA_AISpawner_Peasants,{}
-SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner1_UAID_046874882494938402_29fb098085780a4e_1356462864,27668.572,16724.094,186.79436,,,,,DA_AISpawner_Peasants,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner1_UAID_046874882494938402_29fb098085780a4e_1356568875,25887.523,17329.803,65.376236,,,,,DA_AISpawner_Peasants,{}
-SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner1_UAID_046874882494938402_29fb098085780a4e_1356575878,26633.412,18301.295,65.376236,,,,,DA_AISpawner_Peasants,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner1_UAID_046874882494977D02_c01302f103af8f1c_1267377325,41875.957,29705.857,-2819.369,,,,,DA_AISpawner_Military,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner1_UAID_046874882494998402_42c3d461f962a7d8_1739563508,26225.291,15005.175,-560.97253,,,,,DA_AISpawner_Peasants,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner1_UAID_046874882494998402_42c3d461f962a7d8_1739919548,24458.06,14712.347,-572.9224,,,,,DA_AISpawner_Peasants,{}
@@ -456,12 +437,9 @@ SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner2_90d7047e313b2b81_0,19922.035,343
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner2_UAID_046874882494907E02_f6ac66adf17bf997_1359958930,-20463.793,20468.115,-1436.336,,,,,DA_AISpawner_Voltigeur,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner2_UAID_046874882494907E02_f6ac66adf17bf997_1360701990,-19677.28,23814.865,-1435.8427,,,,,DA_AISpawner_Voltigeur,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner2_UAID_046874882494928402_29fb098085780a4e_1954603179,17878.43,15713.931,23.778284,,,,,DA_AISpawner_Peasants,{}
-SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner2_UAID_046874882494928402_29fb098085780a4e_1954926230,27531.95,17913.436,150.82144,,,,,DA_AISpawner_Peasants,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner2_UAID_046874882494D77F02_46c6e786a3fd7089_1404752892,25568.928,41373.78,-2389.7664,,,,,DA_AISpawner_Mobs,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner2_UAID_046874882494D77F02_46c6e786a3fd7089_1405155971,22906.979,40597.996,-2389.7664,,,,,DA_AISpawner_Mobs,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner2_UAID_046874882494D77F02_46c6e786a3fd7089_1405568028,24987.783,39773.445,-2389.7664,,,,,DA_AISpawner_Mobs,{}
-SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner2_UAID_046874882494F98A02_2c07323eb2e99beb_2106980970,34340.89,7268.563,1166.0907,,,,,DA_AISpawner_Mobs,{}
-SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner2_UAID_046874882494F98A02_2c07323eb2e99beb_2107460049,31985.555,10047.136,1164.2938,,,,,DA_AISpawner_Mobs,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner2_UAID_046874882494F98A02_2c07323eb2e99beb_2107931106,32282.229,7230.626,1172.7225,,,,,DA_AISpawner_Mobs,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner2_UAID_18C04DA8201B437902_b67ec8a3d8d2e891_1437700250,-4338.458,38479.023,-2527.6113,,,,,DA_AISpawner_Mobs,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner2_a08f056012bf1a67_2,49529.758,30458.906,-4317.4985,,,,,DA_AISpawner_Mobs,{}
@@ -479,7 +457,6 @@ SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner3_UAID_046874882494907E02_f6ac66ad
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner3_UAID_046874882494D77F02_46c6e786a3fd7089_1405139962,23477.525,39975.24,-2365.5864,,,,,DA_AISpawner_Mobs,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner3_UAID_046874882494D77F02_46c6e786a3fd7089_1405531011,24355.002,40439.984,-2389.7664,,,,,DA_AISpawner_Mobs,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner3_UAID_046874882494F98A02_2c07323eb2e99beb_2107445040,31870.324,9210.433,1188.4738,,,,,DA_AISpawner_Mobs,{}
-SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner3_UAID_046874882494F98A02_2c07323eb2e99beb_2107893089,33171.38,6998.0264,1172.7225,,,,,DA_AISpawner_Mobs,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner3_fea4b5c59189294b_3,4222.7305,42225.71,-2833.8472,,,,,DA_AISpawner_Peasants,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner4_20c886124a4a6cac_4,-1768.1163,12031.493,-75.996956,,,,,DA_AISpawner_Peasants,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner4_90d7047e313b2b81_3,19301.592,32328.043,-1945.0894,,,,,DA_AISpawner_Peasants,{}
@@ -665,7 +642,6 @@ SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_9d28d3ba02d25890_0,-244.04614,-90
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_9f065498e04582c7_0,43812.61,18322.484,-687.7166,,,,,DA_AISpawner_Mobs_Rare,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_9f26ec197a44bf97_0,53337.492,25414.385,-4948.8936,,,,,DA_AISpawner_Mobs_Rare,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_046874882494118C02_2389606fe4e70095_1230846639,15998.603,19788.615,-747.14685,,,,,DA_AISpawner_Mobs_Rare,{}
-SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_046874882494118C02_2389606fe4e70095_1342754706,27633.842,20868.316,228.24823,,,,,DA_AISpawner_Peasants,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_046874882494118C02_2389606fe4e70095_1349443448,25994.803,26213.447,-1243.8997,,,,,DA_AISpawner_Peasants,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_046874882494118C02_2389606fe4e70095_1388795588,17679.053,19524.785,-652.5134,,,,,DA_AISpawner_Mobs_Rare,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_046874882494118C02_2389606fe4e70095_1389051602,17460.238,22371.654,-1012.7763,,,,,DA_AISpawner_Mobs_Rare,{}
@@ -725,7 +701,6 @@ SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_046874882494907E02_f6ac66adf
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_046874882494907E02_f6ac66adf17bf997_1369201249,-20194.164,21685.775,-1455.8721,,,,,DA_AISpawner_Peasants,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_046874882494928402_29fb098085780a4e_1859340979,17486.004,14876.966,31.0344,,,,,DA_AISpawner_Peasants,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_046874882494928402_29fb098085780a4e_1859466984,20662.719,11839.278,235.71445,,,,,DA_AISpawner_Peasants,{}
-SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_046874882494928402_29fb098085780a4e_1859702062,20984.89,13707.87,164.10686,,,,,DA_AISpawner_Peasants,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_046874882494928402_29fb098085780a4e_1954551151,17532.45,15736.759,23.778284,,,,,DA_AISpawner_Peasants,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_046874882494928402_29fb098085780a4e_1954929231,27464.404,18253.521,149.31035,,,,,DA_AISpawner_Peasants,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_046874882494938402_29fb098085780a4e_1231313433,28482.299,17710.672,207.04388,,,,,DA_AISpawner_Peasants,{}
@@ -821,6 +796,8 @@ SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_18C04DA8201BEF7202_91ce05da5
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5282D02_37caa5ab6c76ada1_1846440660,-4716.1284,37046.324,-2530.16,,,,,DA_AISpawner_Miniboss,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5282D02_54dc6b4a459f87c4_1715930626,69980.445,4911.38,-5507.395,,,,,DA_AISpawner_Peasants,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5282D02_6faf72e525d3d46f_1792641648,40347.77,52971.94,-3686.9446,,,,,DA_AISpawner_Bloats,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5B90F03_12e65868fd8f26ee_1348102875,43578.12,17417.11,-3377.3433,,,,,DA_AISpawner_M03D_Mobs,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5B90F03_12e65868fd8f26ee_1348107876,43456.49,17579.479,-3377.3433,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5EB0203_12e65868fd8f26ee_1787772866,38085.81,20293.29,-7189.1577,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5EB0203_12e65868fd8f26ee_1998996886,36256.71,24418.617,-5553.2627,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5EC0203_12e65868fd8f26ee_1475649032,32133.092,22499.312,-5542.4697,,,,,DA_AISpawner_M03D_Miniboss,{}
@@ -828,10 +805,8 @@ SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5EC0203_12e65868f
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5EC0203_12e65868fd8f26ee_1722449578,31188.305,13935.502,-2073.0127,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5EC0203_12e65868fd8f26ee_1775710040,31126.479,17510.316,-962.5202,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1170391109,40048.32,16330.743,-7168.458,,,,,DA_AISpawner_M03D_Miniboss,{}
-SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1189694118,40508.285,16816.557,-7168.458,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1255699489,40200.46,16733.477,-7168.458,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1257263502,40408.312,16346.825,-7168.458,,,,,DA_AISpawner_M03D_Mobs,{}
-SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1260047515,39658.562,16147.9375,-7168.458,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1261730528,39835.965,15706.211,-7168.458,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1266553541,39465.4,15669.522,-7168.458,,,,,DA_AISpawner_M03D_Mobs,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5ED0203_12e65868fd8f26ee_1300900554,38770.35,15229.896,-7168.458,,,,,DA_AISpawner_M03D_Mobs,{}
@@ -911,6 +886,7 @@ SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_dbd94f8a2d2cafb7_0,14238.276,2197
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_dbd9770f81b6b67f_0,41006.652,43906.45,-4953.864,,,,,DA_AISpawner_Mobs_Rare,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_dc20528bc1a1e7f0_0,23325.562,28286.066,-1512.7944,,,,,DA_AISpawner_Mobs_Rare,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_dc998988a8d5fc9b_0,16321.664,29621.473,-1856.654,,,,,DA_AISpawner_Mobs_Rare,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_dd570a6552648805_0,36657.65,10439.287,1134.328,,,,,DA_AISpawner_Mobs_Rare,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_df62622555da31be_0,41120.57,-8285.474,-3782.4956,,,,,DA_AISpawner_Mobs_Rare,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_e00afe3022203a66_0,34030.21,41489.44,-4325.106,,,,,DA_AISpawner_Mobs_Rare,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_e17d709e48d9f92b_0,-14486.601,25875.932,-1422.6208,,,,,DA_AISpawner_Mobs_Rare,{}
@@ -922,7 +898,7 @@ SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_e382a679f76cafe1_0,46180.93,29338
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_e3a11fa03d38051a_0,-977.23553,24140.03,-352.8305,,,,,DA_AISpawner_Mobs_Rare,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_e4081e6db168e583_0,95.93451,7430.424,-396.02692,,,,,DA_AISpawner_Mobs_Rare,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_e590fda574b022ab_0,17236.156,48497.74,-3573.9563,,,,,DA_AISpawner_Mobs_Rare,{}
-SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_e658d8cfad803d57_0,36174.562,10284.636,1169.1897,,,,,DA_AISpawner_Mobs_Rare,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_e658d8cfad803d57_0,36093.875,10144.914,1161.7261,,,,,DA_AISpawner_Mobs_Rare,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_e6a054bfb5ab74dc_0,9065.434,23436.092,-755.7329,,,,,DA_AISpawner_Mobs_Rare,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_e7002cf657f7a5b2_0,10614.909,17920.105,-45.91944,,,,,DA_AISpawner_Mobs_Rare,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_e75cc60589396834_0,2686.4634,8957.183,-229.50674,,,,,DA_AISpawner_Mobs_Rare,{}
@@ -962,7 +938,7 @@ SceneComponent,BP_BreakableBridge_01a_C,BP_BreakableBridge_01a_C_UAID_18C04DA820
 SceneComponent,BP_BreakableBridge_02a_C,BP_BreakableBridge_02a_C_UAID_00FF8EFC2BEF673902_1236020032,43525.4,38302.273,-3677.7415,,,,,,"{""health"": ""100.0 HP""}"
 SceneComponent,BP_BreakableBridge_02a_C,BP_BreakableBridge_02a_C_UAID_04D9F5F93AD5783302_1715039077,27803.143,-12214.035,-2493.448,,,,,,"{""health"": ""100.0 HP""}"
 SceneComponent,BP_BreakableWellCover_01a_C,UNP_BP_BreakableWellCover_01a_UAID_0468748824944E8902_c85329728f06dd80_1129898571,-15861.855,10691.782,-38.12351,,,,,,"{""health"": ""100.0 HP""}"
-SceneComponent,BP_DirigibleFlare_C,BP_DirigibleFlare_C_UAID_04D9F5F93AD53E7302_edad57567b47cde9_2091261950,11504.749,-3825.8188,-155.11198,The Stricken Craft,,,,,"{""interaction"": ""Activate the Deadsmoke"", ""instruction"": ""Find and activate the Deadsmoke"", ""quest_id"": ""Quest.Reynauld.DQ06"", ""quest_giver"": ""Character.NPC.Reynauld""}"
+SceneComponent,BP_DirigibleFlare_C,BP_DirigibleFlare_C_UAID_04D9F5F93AD53E7302_edad57567b47cde9_2091261950,11504.749,-3825.8188,-155.11198,The Stricken Craft,,,,,"{""interaction"": ""Activate the Deadsmoke"", ""instruction"": ""Find and activate the Deadsmoke."", ""quest_id"": ""Quest.Reynauld.DQ06"", ""quest_giver"": ""Character.NPC.Reynauld""}"
 SceneComponent,BP_Door_Cage_01a_C,BP_Door_Cage_01a_C_UAID_046874882494F98A02_2c07323eb2e99beb_1938735635,32733.463,9058.324,1284.5508,,,,,,{}
 SceneComponent,BP_Door_Cage_02a_C,BP_Door_Cage_02a_C_UAID_046874882494F98A02_2c07323eb2e99beb_1938904642,33879.723,9842.942,1163.5013,,,,,,{}
 SceneComponent,BP_Door_Cage_02a_C,BP_Door_Cage_02a_C_UAID_046874882494F98A02_2c07323eb2e99beb_1939054647,33664.62,10027.329,1152.1198,,,,,,{}
@@ -1011,7 +987,7 @@ SceneComponent,BP_Door_Ext_Single_06a_C,UNP_BP_Door_Ext_Single_06a4_c85329728f06
 SceneComponent,BP_Door_Ext_Single_06a_burnt_C,BP_Door_Ext_Single_06a_burnt_C_UAID_046874882494928402_29fb098085780a4e_1956300516,29760.324,18071.717,174.7087,,,,,,{}
 SceneComponent,BP_Door_Ext_Single_06a_burnt_C,BP_Door_Ext_Single_06a_burnt_C_UAID_046874882494928402_29fb098085780a4e_1956308519,29446.0,19242.213,175.80136,,,,,,{}
 SceneComponent,BP_Door_Ext_Single_06a_burnt_C,BP_Door_Ext_Single_06a_burnt_C_UAID_046874882494928402_29fb098085780a4e_1956319523,29707.508,17327.145,178.0105,,,,,,{}
-SceneComponent,BP_Door_Ext_Single_07a_C,BP_Door_Ext_Single_07a_C_bacad867c9c5e889_0,23664.04,129.45668,-1010.9019,Bronze Key,,,,,"{""keyed"": ""ID_Key_Bronze""}"
+SceneComponent,BP_Door_Ext_Single_07a_C,BP_Door_Ext_Single_07a_C_bacad867c9c5e889_0,23664.04,129.45668,-1010.9019,Silver Key,,,,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,BP_Door_Ext_Single_08a_C,UNP_BP_Door_Ext_Single_04a_0937f42e405261d3_0,-11980.762,-498.2004,1850.4923,,,,,,{}
 SceneComponent,BP_Door_Ext_Single_08a_C,UNP_BP_Door_Ext_Single_04a_37a28efbd26adc60_0,14881.45,-13077.126,181.87108,,,,,,{}
 SceneComponent,BP_Door_Ext_Single_08a_C,UNP_BP_Door_Ext_Single_04a_9b091094a2e3f407_0,-13293.159,47582.39,-2320.9675,,,,,,{}
@@ -1071,15 +1047,11 @@ SceneComponent,BP_EasyFog_C,BP_EasyFog_C_UAID_9C6B002263F7772E02_4cbed4e5a689032
 SceneComponent,BP_EasyFog_C,BP_EasyFog_C_UAID_9C6B002263F7782E02_4b21edfab64d74c7_1508726198,1341588.6,275542.66,461387.44,,,,,,{}
 SceneComponent,BP_EasyFog_C,BP_EasyFog_C_UAID_9C6B002263F7782E02_4b21edfab64d74c7_1508727199,1341598.6,275552.66,461387.44,,,,,,{}
 SceneComponent,BP_Eloise_MQ01_QIS_NamesM03_C,BP_Eloise_MQ01_QIS_NamesM03_C_UAID_D843AE1A93E5C7F802_1944372439,55819.637,32099.113,-5213.498,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sombre Forest."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM03_C,BP_Eloise_MQ01_QIS_NamesM03_C_UAID_D843AE1A93E5C7F802_2047076444,57264.77,29202.744,-4708.4043,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sombre Forest."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM03_C,BP_Eloise_MQ01_QIS_NamesM03_C_UAID_D843AE1A93E5C7F802_2091203450,60712.45,18000.48,-2305.105,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sombre Forest."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM03_C,BP_Eloise_MQ01_QIS_NamesM03_C_UAID_D843AE1A93E5C8F802_1092471632,14909.991,-12575.166,315.9664,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sombre Forest."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM03_C,BP_Eloise_MQ01_QIS_NamesM03_C_UAID_D843AE1A93E5C8F802_1148493638,-12162.177,-28.127092,1953.1868,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sombre Forest."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
+SceneComponent,BP_Eloise_MQ01_QIS_NamesM03_C,BP_Eloise_MQ01_QIS_NamesM03_C_UAID_D843AE1A93E5C7F802_2047076444,57264.77,29202.744,-4684.247,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sombre Forest."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
+SceneComponent,BP_Eloise_MQ01_QIS_NamesM03_C,BP_Eloise_MQ01_QIS_NamesM03_C_UAID_D843AE1A93E5C7F802_2091203450,60712.8,17999.254,-2283.4956,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sombre Forest."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
+SceneComponent,BP_Eloise_MQ01_QIS_NamesM03_C,BP_Eloise_MQ01_QIS_NamesM03_C_UAID_D843AE1A93E5C8F802_1092471632,14909.59,-12578.005,365.86133,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sombre Forest."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
+SceneComponent,BP_Eloise_MQ01_QIS_NamesM03_C,BP_Eloise_MQ01_QIS_NamesM03_C_UAID_D843AE1A93E5C8F802_1148493638,-12161.876,-28.959036,1971.3276,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sombre Forest."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
 SceneComponent,BP_Eloise_MQ01_QIS_NamesM03_C,BP_Eloise_MQ01_QIS_NamesM03_C_UAID_D843AE1A93E5C8F802_1200568644,-14248.679,15195.679,73.81589,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sombre Forest."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM03_C,BP_Eloise_MQ01_QIS_NamesM03_C_UAID_D843AE1A93E5C8F802_1246933650,-12543.284,15578.731,38.79009,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sombre Forest."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM03_C,BP_Eloise_MQ01_QIS_NamesM03_C_UAID_D843AE1A93E5C8F802_1285688656,-16206.347,10857.326,18.835073,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sombre Forest."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM03_C,BP_Eloise_MQ01_QIS_NamesM03_C_UAID_D843AE1A93E5C8F802_1369764662,-17089.11,11880.956,17.411741,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sombre Forest."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM03_C,BP_Eloise_MQ01_QIS_NamesM03_C_UAID_D843AE1A93E5C8F802_1417026667,-13795.186,47546.47,-2223.8767,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sombre Forest."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
 SceneComponent,BP_Etienne_C,BP_Etienne_C_UAID_D843AE1A93E5C0BD02_6eba12598bb1f39f_1593979557,36893.098,14210.943,-7263.2334,The Shako,,,,,"{""interaction"": ""Search Etienne"", ""instruction"": ""Search for Etienne."", ""grant_items"": {""ID_Lore_Common_ReynauldBP04EtiennesLastNote_Note1"": 1}, ""quest_id"": ""Quest.Reynauld.Q04"", ""quest_giver"": ""Character.NPC.Reynauld""}"
 SceneComponent,BP_ExtractorsCache_M03_C,BP_ExtractorsCache_M03_C_UAID_D843AE1A93E5AFE502_1871298156,38444.473,-14458.04,-5351.628,The Extractor's Cache,,,,,"{""instruction"": ""Deposit 1x Robust Ampoule, 1x Fresh Baguette, 1x Boiled Water in the Sombre Forest strongbox"", ""quest_id"": ""Quest.Eloise.MQ01"", ""quest_giver"": ""Character.NPC.Eloise""}"
 SceneComponent,BP_FogDisableVolume_Base_C,BP_FogDisableVolume_Base_C_UAID_D843AE1A93E530E302_12e65868fd8f26ee_1379521144,36849.977,18116.154,-5466.7056,,,,,,{}
@@ -1097,15 +1069,15 @@ SceneComponent,BP_P_CrowsCircle_01_C,UNP_BP_P_CrowsCircle_01_20c886124a4a6cac_0,
 SceneComponent,BP_PiroCorpsePile_01_C,BP_Pyre_M01_C_UAID_D843AE1A93E5B1DA02_1759299011,19664.096,-10430.137,-1009.12616,Cleansing Fire,,,,,"{""interaction"": ""Burn the Corpse Pile"", ""instruction"": ""Burn the corpse pile east of the Galerius watchtower."", ""quest_id"": ""Quest.Piro.DQ10"", ""quest_giver"": ""Character.NPC.Piro""}"
 SceneComponent,BP_PiroCorpsePile_02_C,BP_Pyre_02_C_UAID_D843AE1A93E5B3DA02_1394038366,-9499.021,8094.163,-330.18076,Cleansing Fire,,,,,"{""interaction"": ""Burn the Corpse Pile"", ""instruction"": ""Burn the corpse pile north of the Westway Stables."", ""quest_id"": ""Quest.Piro.DQ10"", ""quest_giver"": ""Character.NPC.Piro""}"
 SceneComponent,BP_PiroCorpsePile_03_C,BP_Pyre_03_C_UAID_D843AE1A93E5B3DA02_1592526370,20498.422,52705.35,-3730.7607,Cleansing Fire,,,,,"{""interaction"": ""Burn the Corpse Pile"", ""instruction"": ""Burn the corpse pile south of the Overrun Billet."", ""quest_id"": ""Quest.Piro.DQ10"", ""quest_giver"": ""Character.NPC.Piro""}"
-SceneComponent,BP_Piro_MQ01_QIS_Mushrooms03_C,BP_Piro_MQ01_Mushroom03_C_UAID_D843AE1A93E598F602_1462130765,14709.735,-12828.766,850.00354,Mushroom Hunting,,,,,"{""interaction"": ""Inspect Dead Man's Lace"", ""instruction"": ""Search for the fungus at Sombre Forest"", ""quest_id"": ""Quest.Piro.MQ01"", ""quest_giver"": ""Character.NPC.Piro""}"
-SceneComponent,BP_Piro_MQ01_QIS_Mushrooms03_C,BP_Piro_MQ01_Mushroom03_C_UAID_D843AE1A93E598F602_1500222766,15112.458,-12640.8125,807.45105,Mushroom Hunting,,,,,"{""interaction"": ""Inspect Dead Man's Lace"", ""instruction"": ""Search for the fungus at Sombre Forest"", ""quest_id"": ""Quest.Piro.MQ01"", ""quest_giver"": ""Character.NPC.Piro""}"
-SceneComponent,BP_Piro_MQ01_QIS_Mushrooms03_C,BP_Piro_MQ01_Mushroom03_C_UAID_D843AE1A93E598F602_1543590767,15152.937,-12798.799,219.0558,Mushroom Hunting,,,,,"{""interaction"": ""Inspect Dead Man's Lace"", ""instruction"": ""Search for the fungus at Sombre Forest"", ""quest_id"": ""Quest.Piro.MQ01"", ""quest_giver"": ""Character.NPC.Piro""}"
-SceneComponent,BP_Piro_MQ01_QIS_Mushrooms03_C,BP_Piro_MQ01_Mushroom03_C_UAID_D843AE1A93E598F602_1593900768,14392.4375,-12640.002,190.50902,Mushroom Hunting,,,,,"{""interaction"": ""Inspect Dead Man's Lace"", ""instruction"": ""Search for the fungus at Sombre Forest"", ""quest_id"": ""Quest.Piro.MQ01"", ""quest_giver"": ""Character.NPC.Piro""}"
-SceneComponent,BP_Piro_MQ01_QIS_Mushrooms03_C,BP_Piro_MQ01_Mushroom03_C_UAID_D843AE1A93E598F602_1626361769,15148.726,-13011.302,249.57806,Mushroom Hunting,,,,,"{""interaction"": ""Inspect Dead Man's Lace"", ""instruction"": ""Search for the fungus at Sombre Forest"", ""quest_id"": ""Quest.Piro.MQ01"", ""quest_giver"": ""Character.NPC.Piro""}"
-SceneComponent,BP_Piro_MQ01_QIS_Mushrooms03_C,BP_Piro_MQ01_Mushroom03_C_UAID_D843AE1A93E598F602_1737805770,-12367.225,-234.21718,2928.9595,Mushroom Hunting,,,,,"{""interaction"": ""Inspect Dead Man's Lace"", ""instruction"": ""Search for the fungus at Sombre Forest"", ""quest_id"": ""Quest.Piro.MQ01"", ""quest_giver"": ""Character.NPC.Piro""}"
-SceneComponent,BP_Piro_MQ01_QIS_Mushrooms03_C,BP_Piro_MQ01_Mushroom03_C_UAID_D843AE1A93E598F602_1807729771,-11738.741,-411.77542,1951.7922,Mushroom Hunting,,,,,"{""interaction"": ""Inspect Dead Man's Lace"", ""instruction"": ""Search for the fungus at Sombre Forest"", ""quest_id"": ""Quest.Piro.MQ01"", ""quest_giver"": ""Character.NPC.Piro""}"
-SceneComponent,BP_Piro_MQ01_QIS_Mushrooms03_C,BP_Piro_MQ01_Mushroom03_C_UAID_D843AE1A93E598F602_1875008772,-12084.698,-42.126465,2427.0068,Mushroom Hunting,,,,,"{""interaction"": ""Inspect Dead Man's Lace"", ""instruction"": ""Search for the fungus at Sombre Forest"", ""quest_id"": ""Quest.Piro.MQ01"", ""quest_giver"": ""Character.NPC.Piro""}"
-SceneComponent,BP_Piro_MQ01_QIS_Mushrooms03_C,BP_Piro_MQ01_Mushroom03_C_UAID_D843AE1A93E598F602_1933707773,-11825.566,-308.5089,2405.737,Mushroom Hunting,,,,,"{""interaction"": ""Inspect Dead Man's Lace"", ""instruction"": ""Search for the fungus at Sombre Forest"", ""quest_id"": ""Quest.Piro.MQ01"", ""quest_giver"": ""Character.NPC.Piro""}"
+SceneComponent,BP_Piro_MQ01_QIS_Mushrooms03_C,BP_Piro_MQ01_Mushroom03_C_UAID_D843AE1A93E598F602_1462130765,14709.735,-12828.766,850.00354,Mushroom Hunting,,,,,"{""interaction"": ""Inspect Dead Man's Lace"", ""instruction"": ""Search for the fungus at Sombre Forest."", ""quest_id"": ""Quest.Piro.MQ01"", ""quest_giver"": ""Character.NPC.Piro""}"
+SceneComponent,BP_Piro_MQ01_QIS_Mushrooms03_C,BP_Piro_MQ01_Mushroom03_C_UAID_D843AE1A93E598F602_1500222766,15112.458,-12640.8125,807.45105,Mushroom Hunting,,,,,"{""interaction"": ""Inspect Dead Man's Lace"", ""instruction"": ""Search for the fungus at Sombre Forest."", ""quest_id"": ""Quest.Piro.MQ01"", ""quest_giver"": ""Character.NPC.Piro""}"
+SceneComponent,BP_Piro_MQ01_QIS_Mushrooms03_C,BP_Piro_MQ01_Mushroom03_C_UAID_D843AE1A93E598F602_1543590767,15152.937,-12798.799,219.0558,Mushroom Hunting,,,,,"{""interaction"": ""Inspect Dead Man's Lace"", ""instruction"": ""Search for the fungus at Sombre Forest."", ""quest_id"": ""Quest.Piro.MQ01"", ""quest_giver"": ""Character.NPC.Piro""}"
+SceneComponent,BP_Piro_MQ01_QIS_Mushrooms03_C,BP_Piro_MQ01_Mushroom03_C_UAID_D843AE1A93E598F602_1593900768,14392.4375,-12640.002,190.50902,Mushroom Hunting,,,,,"{""interaction"": ""Inspect Dead Man's Lace"", ""instruction"": ""Search for the fungus at Sombre Forest."", ""quest_id"": ""Quest.Piro.MQ01"", ""quest_giver"": ""Character.NPC.Piro""}"
+SceneComponent,BP_Piro_MQ01_QIS_Mushrooms03_C,BP_Piro_MQ01_Mushroom03_C_UAID_D843AE1A93E598F602_1626361769,15148.726,-13011.302,249.57806,Mushroom Hunting,,,,,"{""interaction"": ""Inspect Dead Man's Lace"", ""instruction"": ""Search for the fungus at Sombre Forest."", ""quest_id"": ""Quest.Piro.MQ01"", ""quest_giver"": ""Character.NPC.Piro""}"
+SceneComponent,BP_Piro_MQ01_QIS_Mushrooms03_C,BP_Piro_MQ01_Mushroom03_C_UAID_D843AE1A93E598F602_1737805770,-12367.225,-234.21718,2928.9595,Mushroom Hunting,,,,,"{""interaction"": ""Inspect Dead Man's Lace"", ""instruction"": ""Search for the fungus at Sombre Forest."", ""quest_id"": ""Quest.Piro.MQ01"", ""quest_giver"": ""Character.NPC.Piro""}"
+SceneComponent,BP_Piro_MQ01_QIS_Mushrooms03_C,BP_Piro_MQ01_Mushroom03_C_UAID_D843AE1A93E598F602_1807729771,-11738.741,-411.77542,1951.7922,Mushroom Hunting,,,,,"{""interaction"": ""Inspect Dead Man's Lace"", ""instruction"": ""Search for the fungus at Sombre Forest."", ""quest_id"": ""Quest.Piro.MQ01"", ""quest_giver"": ""Character.NPC.Piro""}"
+SceneComponent,BP_Piro_MQ01_QIS_Mushrooms03_C,BP_Piro_MQ01_Mushroom03_C_UAID_D843AE1A93E598F602_1875008772,-12084.698,-42.126465,2427.0068,Mushroom Hunting,,,,,"{""interaction"": ""Inspect Dead Man's Lace"", ""instruction"": ""Search for the fungus at Sombre Forest."", ""quest_id"": ""Quest.Piro.MQ01"", ""quest_giver"": ""Character.NPC.Piro""}"
+SceneComponent,BP_Piro_MQ01_QIS_Mushrooms03_C,BP_Piro_MQ01_Mushroom03_C_UAID_D843AE1A93E598F602_1933707773,-11825.566,-308.5089,2405.737,Mushroom Hunting,,,,,"{""interaction"": ""Inspect Dead Man's Lace"", ""instruction"": ""Search for the fungus at Sombre Forest."", ""quest_id"": ""Quest.Piro.MQ01"", ""quest_giver"": ""Character.NPC.Piro""}"
 SceneComponent,BP_Piro_WQ01_DepositStump02_C,BP_Piro_WQ01_DepositStump02_C_UAID_D843AE1A93E509F502_2083880332,-2495.6907,15080.108,-123.32429,Bait the Bloat,,,,,"{""interaction"": ""Deposit Grey Ham"", ""instruction"": ""Deposit Grey Ham in the hollow stump near Stump Camp."", ""quest_id"": ""Quest.Piro.WQ01"", ""quest_giver"": ""Character.NPC.Piro""}"
 SceneComponent,BP_Piro_WQ01_DepositStump03_C,BP_Piro_WQ01_DepositStump03_C_UAID_D843AE1A93E514F502_1870970401,42975.34,39047.945,-3549.1396,Bait the Bloat,,,,,"{""interaction"": ""Deposit Grey Ham"", ""instruction"": ""Deposit Grey Ham in the hollow stump south of the Basin Bridge Redoubt."", ""quest_id"": ""Quest.Piro.WQ01"", ""quest_giver"": ""Character.NPC.Piro""}"
 SceneComponent,BP_Piro_WQ01_DepositStump04_C,BP_Piro_WQ01_DepositStump04_C_UAID_D843AE1A93E5A9F602_1929098409,42352.78,-12930.585,-3786.565,Bait the Bloat,,,,,"{""interaction"": ""Deposit Grey Ham"", ""instruction"": ""Deposit Grey Ham in the hollow stump at Deadcliff Camp."", ""quest_id"": ""Quest.Piro.WQ01"", ""quest_giver"": ""Character.NPC.Piro""}"
@@ -1394,7 +1366,7 @@ SceneComponent,BP_StoneWallSet_Door_01a_C,UNP_BP_StoneWallSet_Door_01a_c85329728
 SceneComponent,BP_Trap_Ground_Bleed_C,BP_Trap_Ground_Bleed_C_UAID_046874882494368F02_9c34f29bae09b13e_1382497635,-1120.6306,4014.4685,-656.098,,,50.0,Blueprint,,"{""health"": ""1.0 HP""}"
 SceneComponent,BP_Trap_Ground_Bleed_C,BP_Trap_Ground_Bleed_C_UAID_046874882494368F02_9c34f29bae09b13e_1382500636,-1247.9662,3065.7336,-655.5387,,,50.0,Blueprint,,"{""health"": ""1.0 HP""}"
 SceneComponent,BP_Trap_Ground_Bleed_C,BP_Trap_Ground_Bleed_C_UAID_046874882494368F02_9c34f29bae09b13e_1382503637,-1226.8701,4623.641,-656.9722,,,50.0,Blueprint,,"{""health"": ""1.0 HP""}"
-SceneComponent,BP_Trap_Ground_ExplosiveBleed_C,BP_Trap_Ground_ExplosiveBleed_C_UAID_00FF8EFC2BEFD45502_08f1821ec36d4652_1237536284,45086.14,20774.945,-1807.5809,,,50.0,Blueprint,,"{""health"": ""1.0 HP""}"
+SceneComponent,BP_Trap_Ground_ExplosiveBleed_C,BP_Trap_Ground_ExplosiveBleed_C_UAID_00FF8EFC2BEFD45502_08f1821ec36d4652_1237536284,45093.586,20777.191,-1807.5809,,,50.0,Blueprint,,"{""health"": ""1.0 HP""}"
 SceneComponent,BP_Trap_Ground_ExplosiveBleed_C,BP_Trap_Ground_ExplosiveBleed_C_UAID_00FF8EFC2BEFD45502_08f1821ec36d4652_1410034287,45150.324,21231.723,-2266.8984,,,50.0,Blueprint,,"{""health"": ""1.0 HP""}"
 SceneComponent,BP_Trap_Ground_ExplosiveBleed_C,BP_Trap_Ground_ExplosiveBleed_C_UAID_00FF8EFC2BEFD45502_1c2a6cdba880923c_1237536284,22916.771,-4367.8335,-1664.7739,,,50.0,Blueprint,,"{""health"": ""1.0 HP""}"
 SceneComponent,BP_Trap_Ground_ExplosiveBleed_C,BP_Trap_Ground_ExplosiveBleed_C_UAID_00FF8EFC2BEFD45502_1c2a6cdba880923c_1410034287,23316.854,-4597.3975,-2124.0913,,,50.0,Blueprint,,"{""health"": ""1.0 HP""}"
@@ -1744,7 +1716,7 @@ SceneComponent,Light_Lantern_01c_C,UNP_Light_Lantern_01c_deec6614afbb49a7_0,1542
 SceneComponent,Light_Lantern_01c_C,UNP_Light_Lantern_01c_f2ec0610ece1423b_0,53614.652,22210.367,-4023.8252,,,,,,{}
 SceneComponent,Light_Lantern_01c_C,UNP_Light_Lantern_01c_fea4b5c59189294b_0,3978.244,41658.91,-2657.3384,,,,,,{}
 SceneComponent,Light_Lantern_01d_C,Light_Lantern_01d_C_UAID_50EBF6D29969CA3502_70b069ed0aa90e45_1354263745,33422.61,22309.445,-5318.9033,,,,,,{}
-SceneComponent,Loot_AmmoBox_Large_01a_Spawner_C,Loot_AmmoBox_Large_01a_Spawner_C_UAID_D843AE1A93E532F202_1859942861,38998.08,16753.242,-7132.362,Munitions Crate,Ammo_Large,50.0,Blueprint,,{}
+SceneComponent,Loot_AmmoBox_Large_01a_Spawner_C,Loot_AmmoBox_Large_01a_Spawner_C_UAID_D843AE1A93E532F202_1859942861,39085.3,16830.318,-7132.362,Munitions Crate,Ammo_Large,50.0,Blueprint,,{}
 SceneComponent,Loot_AmmoBox_Large_01a_Spawner_C,Loot_AmmoBox_Large_01a_Spawner_C_UAID_D843AE1A93E532F202_1915789866,56897.957,31498.725,-5411.2017,Munitions Crate,Ammo_Large,50.0,Blueprint,,{}
 SceneComponent,Loot_AmmoBox_Medium_01a_Spawner_C,Loot_AmmoBox_Medium_01a_Spawner_C_5abb851929817da7_1,-12640.226,216.72382,1794.3977,Munitions Crate,Ammo_Large,50.0,Blueprint,,{}
 SceneComponent,Loot_AmmoBox_Medium_01a_Spawner_C,Loot_AmmoBox_Medium_01a_Spawner_C_7f13be226a970f87_1,60239.613,18276.021,-2463.9233,Munitions Crate,Ammo_Large,50.0,Blueprint,,{}
@@ -1983,7 +1955,9 @@ SceneComponent,Loot_ArmorCrate_01a_Spawner_C,UNP_Loot_ArmorCrate_01a_Spawner_UAI
 SceneComponent,Loot_ArmorCrate_01a_Spawner_C,UNP_Loot_ArmorCrate_01a_Spawner_UAID_046874882494977D02_c01302f103af8f1c_1270697791,42814.74,31745.43,-2363.5688,Armour Chest,Armor_Medium,20.0,Custom,,{}
 SceneComponent,Loot_ArmorCrate_01a_Spawner_C,UNP_Loot_ArmorCrate_01a_Spawner_UAID_046874882494BB8602_92f9112ff1518191_1741885281,40261.07,-9183.314,-3287.844,Armour Chest,Armor_Medium,20.0,Custom,,{}
 SceneComponent,Loot_ArmorCrate_01a_Spawner_C,UNP_Loot_ArmorCrate_01a_Spawner_ab5027526005fa55_0,60635.883,17448.693,-1406.1173,Armour Chest,Armor_Medium,50.0,Blueprint,,{}
-SceneComponent,Loot_ArmorCrate_UREL_02a_Spawner_C,Loot_ArmorCrate_01a_Spawner_C_UAID_046874882494689102_70b069ed0aa90e45_1220577020,31929.955,21610.334,-5519.31,Reinforced Armour Chest,Armor_UREL,50.0,Blueprint,,{}
+SceneComponent,Loot_ArmorCrate_UREL_01a_Spawner_C,Loot_ArmorCrate_UREL_01a_Spawner_C_UAID_D843AE1A93E5B90F03_1708235564,39570.664,-10101.354,-3732.2327,Imperial Armoury,Armor_Gold,50.0,Blueprint,,"{""keyed"": ""ID_Key_Gold""}"
+SceneComponent,Loot_ArmorCrate_UREL_01a_Spawner_C,Loot_ArmorCrate_UREL_01a_Spawner_C_UAID_D843AE1A93E5B90F03_6eba12598bb1f39f_1120486272,43396.555,17713.285,-3423.1204,Imperial Armoury,Armor_Gold,70.0,Custom,,"{""keyed"": ""ID_Key_Gold""}"
+SceneComponent,Loot_ArmorCrate_UREL_02a_Spawner_C,Loot_ArmorCrate_01a_Spawner_C_UAID_046874882494689102_70b069ed0aa90e45_1220577020,31907.049,21607.76,-5519.31,Reinforced Armour Chest,Armor_UREL,50.0,Blueprint,,{}
 SceneComponent,Loot_ArmorCrate_UREL_02a_Spawner_C,Loot_ArmorCrate_01a_Spawner_C_UAID_046874882494F98A02_2c07323eb2e99beb_1937568539,31449.973,10588.595,1105.4015,Reinforced Armour Chest,Armor_UREL,50.0,Blueprint,,{}
 SceneComponent,Loot_ArmorCrate_UREL_02a_Spawner_C,Loot_ArmorCrate_01a_Spawner_C_UAID_581CF8B72315C24902_2c07323eb2e99beb_2100408314,32583.918,8275.799,1151.7466,Reinforced Armour Chest,Armor_UREL,50.0,Blueprint,,{}
 SceneComponent,Loot_ArmorCrate_UREL_02a_Spawner_C,Loot_ArmorCrate_01a_Spawner_C_UAID_581CF8B72315D67E02_12e65868fd8f26ee_1667875647,43602.3,18436.654,-2079.3948,Reinforced Armour Chest,Armor_UREL,50.0,Blueprint,,{}
@@ -1991,6 +1965,8 @@ SceneComponent,Loot_ArmorCrate_UREL_02a_Spawner_C,Loot_ArmorCrate_UREL_02a_Spawn
 SceneComponent,Loot_ArmorCrate_UREL_02a_Spawner_C,Loot_ArmorCrate_UREL_02a_Spawner_C_UAID_D843AE1A93E59CE102_12e65868fd8f26ee_1141674983,46680.336,14644.098,2108.6514,Reinforced Armour Chest,Armor_UREL,50.0,Blueprint,,{}
 SceneComponent,Loot_ArmorCrate_UREL_02a_Spawner_C,Loot_ArmorCrate_UREL_02a_Spawner_C_UAID_D843AE1A93E59CE102_12e65868fd8f26ee_1244264002,39816.7,14902.862,-7110.95,Reinforced Armour Chest,Armor_UREL,50.0,Blueprint,,{}
 SceneComponent,Loot_ArmorCrate_UREL_02a_Spawner_C,Loot_ArmorCrate_UREL_02a_Spawner_C_UAID_D843AE1A93E59CE102_12e65868fd8f26ee_1402906817,30309.285,17090.758,-872.0701,Reinforced Armour Chest,Armor_UREL,50.0,Blueprint,,{}
+SceneComponent,Loot_ArmorCrate_UREL_02a_Spawner_C,Loot_ArmorCrate_UREL_02a_Spawner_C_UAID_D843AE1A93E5BD0F03_4cb1a62a42540541_1458140037,37473.188,48777.79,-3551.8694,Reinforced Armour Chest,Armor_UREL,50.0,Blueprint,,{}
+SceneComponent,Loot_ArmorCrate_UREL_02a_Spawner_C,Loot_ArmorCrate_UREL_02a_Spawner_C_UAID_D843AE1A93E5BD0F03_7d841b13de30ebaf_1248660866,-5634.6343,44708.24,-4667.702,Reinforced Armour Chest,Armor_UREL,50.0,Blueprint,,{}
 SceneComponent,Loot_AshPile_01a_Spawner_C,Loot_AshPile_01a_Spawner_C_UAID_046874882494928402_29fb098085780a4e_1954903220,27727.744,17901.918,133.83737,Pile of Ash,AshPile,50.0,Blueprint,,{}
 SceneComponent,Loot_AshPile_01a_Spawner_C,Loot_AshPile_01a_Spawner_C_UAID_046874882494928402_29fb098085780a4e_1954911225,27545.176,19066.975,130.16977,Pile of Ash,AshPile,50.0,Blueprint,,{}
 SceneComponent,Loot_AshPile_01a_Spawner_C,Loot_AshPile_01a_Spawner_C_UAID_046874882494928402_29fb098085780a4e_1954931232,27846.537,18644.637,179.56035,Pile of Ash,AshPile,50.0,Blueprint,,{}
@@ -2223,7 +2199,7 @@ SceneComponent,Loot_Basket_Small_01a_Spawner_C,Loot_Basket_Small_01a_Spawner_C_U
 SceneComponent,Loot_Basket_Small_01a_Spawner_C,Loot_Basket_Small_01a_Spawner_C_c85329728f06dd80_0,-13464.472,13336.3125,-638.07794,Basket,Basket_Small,50.0,Blueprint,,{}
 SceneComponent,Loot_Basket_Small_01a_Spawner_C,Loot_Basket_Small_01a_Spawner_C_c85329728f06dd80_1,-13494.2,13193.499,-141.85521,Basket,Basket_Small,50.0,Blueprint,,{}
 SceneComponent,Loot_BirdsNest_01a_Spawner_C,Loot_BirdsNest_01a_Spawner_C_UAID_00FF8EFC2BEF375802_01a53a19333427aa_1781651458,-15421.66,42340.332,-2633.7026,Nest,Nest,10.0,Blueprint,,{}
-SceneComponent,Loot_BirdsNest_01a_Spawner_C,Loot_BirdsNest_01a_Spawner_C_UAID_00FF8EFC2BEF375802_0238b85208fcfe47_1781651458,22721.27,-5327.324,-1725.7821,Nest,Nest,10.0,Blueprint,,{}
+SceneComponent,Loot_BirdsNest_01a_Spawner_C,Loot_BirdsNest_01a_Spawner_C_UAID_00FF8EFC2BEF375802_0238b85208fcfe47_1781651458,22651.178,-5379.4937,-1937.21,Nest,Nest,10.0,Blueprint,,{}
 SceneComponent,Loot_BirdsNest_01a_Spawner_C,Loot_BirdsNest_01a_Spawner_C_UAID_00FF8EFC2BEF375802_11b18561b7cd22c7_1781651458,36691.996,13538.629,899.6642,Nest,Nest,10.0,Blueprint,,{}
 SceneComponent,Loot_BirdsNest_01a_Spawner_C,Loot_BirdsNest_01a_Spawner_C_UAID_00FF8EFC2BEF375802_20d0f5b56721f0ec_1781651458,20123.27,62.466946,-1554.1653,Nest,Nest,10.0,Blueprint,,{}
 SceneComponent,Loot_BirdsNest_01a_Spawner_C,Loot_BirdsNest_01a_Spawner_C_UAID_00FF8EFC2BEF375802_25efe9ce72fbb7cf_1781651458,27137.799,-11630.302,-3074.34,Nest,Nest,10.0,Blueprint,,{}
@@ -2234,7 +2210,7 @@ SceneComponent,Loot_BirdsNest_01a_Spawner_C,Loot_BirdsNest_01a_Spawner_C_UAID_00
 SceneComponent,Loot_BirdsNest_01a_Spawner_C,Loot_BirdsNest_01a_Spawner_C_UAID_00FF8EFC2BEF375802_41ff4435682e037e_1781651458,45829.465,42050.734,-5563.259,Nest,Nest,10.0,Blueprint,,{}
 SceneComponent,Loot_BirdsNest_01a_Spawner_C,Loot_BirdsNest_01a_Spawner_C_UAID_00FF8EFC2BEF375802_429bf6992a581c5d_1781651458,28555.22,51117.152,-4008.4795,Nest,Nest,10.0,Blueprint,,{}
 SceneComponent,Loot_BirdsNest_01a_Spawner_C,Loot_BirdsNest_01a_Spawner_C_UAID_00FF8EFC2BEF375802_540891d5ba533a43_1781651458,41089.95,29300.432,-2978.3394,Nest,Nest,10.0,Blueprint,,{}
-SceneComponent,Loot_BirdsNest_01a_Spawner_C,Loot_BirdsNest_01a_Spawner_C_UAID_00FF8EFC2BEF375802_60e7fa84cbe153a4_1781651458,39755.234,25692.746,-2870.1292,Nest,Nest,10.0,Blueprint,,{}
+SceneComponent,Loot_BirdsNest_01a_Spawner_C,Loot_BirdsNest_01a_Spawner_C_UAID_00FF8EFC2BEF375802_60e7fa84cbe153a4_1781651458,39754.082,25692.918,-2835.1365,Nest,Nest,10.0,Blueprint,,{}
 SceneComponent,Loot_BirdsNest_01a_Spawner_C,Loot_BirdsNest_01a_Spawner_C_UAID_00FF8EFC2BEF375802_61fcf9acb5fc8a84_1781651458,40326.242,34197.29,-3034.731,Nest,Nest,10.0,Blueprint,,{}
 SceneComponent,Loot_BirdsNest_01a_Spawner_C,Loot_BirdsNest_01a_Spawner_C_UAID_00FF8EFC2BEF375802_6811bf20e9028471_1781651458,14863.781,7939.203,-1468.2063,Nest,Nest,10.0,Blueprint,,{}
 SceneComponent,Loot_BirdsNest_01a_Spawner_C,Loot_BirdsNest_01a_Spawner_C_UAID_00FF8EFC2BEF375802_7440d8426de42afb_1781651458,61224.96,-4112.3403,-5148.1553,Nest,Nest,10.0,Blueprint,,{}
@@ -3232,6 +3208,8 @@ SceneComponent,Loot_FlourSack_01_Spawner_C,UNP_Loot_FlourSack_01_UAID_18C04DA820
 SceneComponent,Loot_FlourSack_01_Spawner_C,UNP_Loot_FlourSack_01_bacad867c9c5e889_0,23877.4,-173.31934,-1005.8218,Flour Sack,Sack_Flour,75.0,Blueprint,,{}
 SceneComponent,Loot_FlourSack_01_Spawner_C,UNP_Loot_FlourSack_01_bacad867c9c5e889_1,24270.285,421.96506,-1001.98004,Flour Sack,Sack_Flour,75.0,Blueprint,,{}
 SceneComponent,Loot_FlourSack_01_Spawner_C,UNP_Loot_FlourSack_01_bacad867c9c5e889_2,23893.594,407.6407,-912.27795,Flour Sack,Sack_Flour,75.0,Blueprint,,{}
+SceneComponent,Loot_ImperialArsenal_01a_Spawner_C,Loot_ImperialArsenal_01a_Spawner_C_UAID_D843AE1A93E57E0F03_1253631563,58038.99,29303.37,-4940.681,Imperial Arsenal,Weapon_ImperialArsenal,50.0,Blueprint,,"{""keyed"": ""ID_Key_Gold""}"
+SceneComponent,Loot_ImperialArsenal_01a_Spawner_C,Loot_ImperialArsenal_01a_Spawner_C_UAID_D843AE1A93E57E0F03_1356622568,38982.887,16675.482,-7133.6475,Imperial Arsenal,Weapon_ImperialArsenal,50.0,Blueprint,,"{""keyed"": ""ID_Key_Gold""}"
 SceneComponent,Loot_JewelleryTin_Medium_01a_Spawner_C,Loot_OpiumBox_01a_Spawner_C_UAID_18C04DA8201B447902_b67ec8a3d8d2e891_1480796601,-5706.216,37981.277,-2554.8567,Jewellery Box,BullionBox,10.0,Blueprint,,{}
 SceneComponent,Loot_JewelleryTin_Small_01a_Spawner_C,Loot_JewelleryTin_Medium_01a_Spawner_C_UAID_00FF8EFC2BEF4D8902_a44c2e6e6faa7d77_1942246347,60419.887,6602.423,-1152.3065,Jewellery Box,BullionBox,50.0,Blueprint,,{}
 SceneComponent,Loot_JewelleryTin_Small_01a_Spawner_C,Loot_JewelleryTin_Small_01a_Spawner_C_UAID_046874882494118C02_2389606fe4e70095_1382769220,15712.802,21711.342,-1052.4668,Jewellery Box,BullionBox,50.0,Blueprint,,{}
@@ -3350,10 +3328,20 @@ SceneComponent,Loot_LedgerDesk_Medium_01a_Spawner_C,Loot_LedgerDesk_Medium_01a_S
 SceneComponent,Loot_LedgerDesk_Medium_01a_Spawner_C,Loot_LedgerDesk_Medium_01a_Spawner_C_c85329728f06dd80_1,-15059.565,14592.066,348.5653,Ledger,Ledger,,,,"{""keyed"": ""ID_Key_Bronze""}"
 SceneComponent,Loot_LedgerDesk_Medium_02a_Spawner_C,Loot_LedgerDesk_Medium_02a_Spawner_C_UAID_0468748824944A8902_35267f9c3545d35c_1895911181,57221.992,29424.164,-4849.692,Ledger Desk,Ledger,,,,"{""keyed"": ""ID_Key_Bronze""}"
 SceneComponent,Loot_LedgerDesk_Medium_02a_Spawner_C,Loot_LedgerDesk_Medium_02a_Spawner_C_UAID_0468748824944E8902_c85329728f06dd80_1244087127,-15077.91,14104.875,349.79205,Ledger Desk,Ledger,,,,"{""keyed"": ""ID_Key_Bronze""}"
-SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_D843AE1A93E579F402_1944842933,-14544.316,14829.738,-533.2443,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
-SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_D843AE1A93E57AF402_1150461114,-5523.9585,36490.1,-2386.1873,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
-SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_D843AE1A93E57AF402_1301078120,36893.613,52032.05,-3501.575,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
-SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_D843AE1A93E57AF402_1341861126,57720.438,29754.594,-4854.444,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
+SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_10FFE03E321CD30F03_1546254409,-7118.454,35893.008,-2389.6492,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
+SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_10FFE03E321CD30F03_1625617415,-5052.3374,38330.14,-2494.0276,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
+SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_10FFE03E321CD30F03_1675773714,7975.2617,42571.574,-2954.083,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
+SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_10FFE03E321CD30F03_1702533720,25692.705,41162.16,-2320.2979,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
+SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_10FFE03E321CD30F03_1829922732,32272.654,10165.832,1233.8353,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
+SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_10FFE03E321CD30F03_1956724738,41840.88,-11519.854,-3701.0635,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
+SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_10FFE03E321CD30F03_1993042744,16941.45,15881.293,50.458687,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
+SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_10FFE03E321CD30F03_2057702750,34694.062,7304.1167,1235.8411,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
+SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_10FFE03E321CD30F03_2125536756,40213.418,32439.861,-2821.0254,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
+SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_10FFE03E321CD40F03_1077120938,39155.85,49063.26,-3590.303,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
+SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_D843AE1A93E579F402_1944842933,-15447.285,14259.689,392.52835,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
+SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_D843AE1A93E57AF402_1150461114,25638.928,25011.459,-737.4772,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
+SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_D843AE1A93E57AF402_1301078120,36893.613,52032.055,-3501.0342,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
+SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_D843AE1A93E57AF402_1341861126,57720.438,29754.594,-4854.271,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
 SceneComponent,Loot_MedicalBag_Medium_01a_Spawner_C,Loot_MedicalBag_Medium_01a_Spawner_C_UAID_046874882494169202_12e65868fd8f26ee_1802386552,43148.63,11664.634,2226.9377,Physician Bag,Medical_Medium,50.0,Blueprint,,{}
 SceneComponent,Loot_MedicalBag_Medium_01a_Spawner_C,Loot_MedicalBag_Medium_01a_Spawner_C_UAID_0468748824941D8B02_2c07323eb2e99beb_1278524831,30733.45,8561.753,1653.0034,Physician Bag,Medical_Medium,20.0,Custom,,{}
 SceneComponent,Loot_MedicalBag_Medium_01a_Spawner_C,Loot_MedicalBag_Medium_01a_Spawner_C_UAID_046874882494907E02_f6ac66adf17bf997_1360713997,-20475.154,23568.52,-1480.7494,Physician Bag,Medical_Medium,50.0,Blueprint,,{}
@@ -3432,18 +3420,28 @@ SceneComponent,Loot_MeleeWeaponCrate_REL_01a_Unlocked_Spawner_C,Loot_WeaponCrate
 SceneComponent,Loot_MeleeWeaponCrate_REL_01a_Unlocked_Spawner_C,Loot_WeaponCrate_01a_C_UAID_046874882494BF9102_6eba12598bb1f39f_1349731923,41024.605,16917.016,-6977.07,Reinforced Melee Weapon Chest,Weapon_Melee_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_MeleeWeaponCrate_REL_01a_Unlocked_Spawner_C,Loot_WeaponCrate_01a_C_UAID_046874882494EC8802_314762ac4a9b1b65_1095722112,-1453.2954,49828.07,-4242.3584,Reinforced Melee Weapon Chest,Weapon_Melee_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_MeleeWeaponCrate_REL_01a_Unlocked_Spawner_C,Loot_WeaponCrate_01a_C_UAID_046874882494EC8802_6050371b4132a7ae_1429922184,24695.824,-16464.607,-4364.0117,Reinforced Melee Weapon Chest,Weapon_Melee_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
-SceneComponent,Loot_MeleeWeaponCrate_REL_01a_Unlocked_Spawner_C,Loot_WeaponCrate_01a_C_UAID_046874882494EC8802_6050371b4132a7ae_1430062193,25293.283,-18379.709,-4388.7095,Reinforced Melee Weapon Chest,Weapon_Melee_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
+SceneComponent,Loot_MeleeWeaponCrate_REL_01a_Unlocked_Spawner_C,Loot_WeaponCrate_01a_C_UAID_046874882494EC8802_6050371b4132a7ae_1430062193,25293.283,-18379.709,-4388.7095,Reinforced Melee Weapon Chest,Weapon_Melee_REL,100.0,Custom,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_MeleeWeaponCrate_REL_01a_Unlocked_Spawner_C,Loot_WeaponCrate_01a_C_UAID_046874882494ED8802_a44c2e6e6faa7d77_1510695840,56975.695,6736.722,-2382.1262,Reinforced Melee Weapon Chest,Weapon_Melee_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_MeleeWeaponCrate_REL_01a_Unlocked_Spawner_C,Loot_WeaponCrate_01a_C_UAID_046874882494ED8802_c6899ba472a785b4_1081496775,-968.76465,50706.395,-5567.823,Reinforced Melee Weapon Chest,Weapon_Melee_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_MeleeWeaponCrate_REL_01a_Unlocked_Spawner_C,Loot_WeaponCrate_01a_C_UAID_18C04DA8201B437902_b67ec8a3d8d2e891_1440979448,-5679.43,44576.812,-4765.3086,Reinforced Melee Weapon Chest,Weapon_Melee_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_OpiumBox_01a_Spawner_C,Loot_OpiumBox_01a_Spawner_C_UAID_18C04DA8201BEF7202_91ce05da56308e53_1169352372,12479.534,45648.156,-2979.5374,Jewellery Box,ValuablesBox,50.0,Blueprint,,{}
 SceneComponent,Loot_OpiumBox_01a_Spawner_C,Loot_OpiumBox_01a_Spawner_C_UAID_581CF8B72315C05A02_e866662526208594_2102821432,37325.414,50671.3,-3617.343,Jewellery Box,ValuablesBox,5.0,Custom,,{}
 SceneComponent,Loot_PhysiciansDesk_Medium_01a_Spawner_C,Loot_LedgerDesk_Medium_02a_Spawner_C_UAID_046874882494AD8D02_e866662526208594_2001509071,38240.855,48662.65,-3634.5212,Ledger Desk,Ledger,,,,"{""keyed"": ""ID_Key_Bronze""}"
+SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_10FFE03E321CD10F03_1933885174,38682.152,-10495.214,-3696.8901,Powder Locker,PowderLocker,50.0,Blueprint,,{}
+SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_10FFE03E321CD10F03_1970313180,33370.137,6519.7314,1104.2412,Powder Locker,PowderLocker,50.0,Blueprint,,{}
+SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_10FFE03E321CD10F03_1994250186,35260.637,17767.895,2116.8584,Powder Locker,PowderLocker,50.0,Blueprint,,{}
+SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_10FFE03E321CD10F03_2101470192,41547.816,33794.926,-2915.1946,Powder Locker,PowderLocker,50.0,Blueprint,,{}
+SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_10FFE03E321CD10F03_2144179198,49194.19,30482.156,-4361.622,Powder Locker,PowderLocker,50.0,Blueprint,,{}
+SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_10FFE03E321CD20F03_1134064380,10697.902,44530.965,-2889.029,Powder Locker,PowderLocker,50.0,Blueprint,,{}
+SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_10FFE03E321CD20F03_1165329386,22647.52,12970.361,248.75313,Powder Locker,PowderLocker,50.0,Blueprint,,{}
+SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_10FFE03E321CD20F03_1303592392,14709.728,-12765.007,172.63391,Powder Locker,PowderLocker,50.0,Blueprint,,{}
+SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_10FFE03E321CD20F03_1475059398,25534.088,26676.71,-1321.2621,Powder Locker,PowderLocker,50.0,Blueprint,,{}
+SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_10FFE03E321CD20F03_1549335404,26177.318,24425.428,-830.3351,Powder Locker,PowderLocker,50.0,Blueprint,,{}
 SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_D843AE1A93E59EE502_1156550109,10253.946,41405.176,-2888.931,Powder Locker,PowderLocker,50.0,Blueprint,,{}
 SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_D843AE1A93E59FE502_1127286320,42359.152,-9863.49,-3649.197,Powder Locker,PowderLocker,50.0,Blueprint,,{}
 SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_D843AE1A93E59FE502_1587829344,57162.414,29534.744,-5410.9526,Powder Locker,PowderLocker,50.0,Blueprint,,{}
 SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_D843AE1A93E59FE502_1838946614,-235.76663,13797.362,-105.65432,Powder Locker,PowderLocker,50.0,Blueprint,,{}
-SceneComponent,Loot_RangedWeaponCrate_01a_Spawner_C,Loot_WeaponCrate_01a_C_UAID_046874882494EC8802_6050371b4132a7ae_1430475213,25833.344,-18149.29,-4339.3154,Ranged Weapon Chest,Weapon_Ranged,50.0,Blueprint,,{}
+SceneComponent,Loot_RangedWeaponCrate_01a_Spawner_C,Loot_WeaponCrate_01a_C_UAID_046874882494EC8802_6050371b4132a7ae_1430475213,25833.344,-18149.29,-4339.3154,Ranged Weapon Chest,Weapon_Ranged,100.0,Custom,,{}
 SceneComponent,Loot_RangedWeaponCrate_01a_Spawner_C,UNP_Loot_WeaponCrate_01a_5039a3ad58c94e5b_0,43290.645,25655.883,-2899.6648,Ranged Weapon Chest,Weapon_Ranged,25.0,Custom,,{}
 SceneComponent,Loot_RangedWeaponCrate_01a_Spawner_C,UNP_Loot_WeaponCrate_01a_90d7047e313b2b81_0,18930.166,32138.521,-1987.4895,Ranged Weapon Chest,Weapon_Ranged,50.0,Blueprint,,{}
 SceneComponent,Loot_RangedWeaponCrate_01a_Spawner_C,UNP_Loot_WeaponCrate_01a_Spawner_UAID_046874882494378F02_d30c5cf25f8a0dcb_1827243838,23680.156,-2992.4375,-1009.223,Ranged Weapon Chest,Weapon_Ranged,10.0,Custom,,{}
@@ -3453,7 +3451,6 @@ SceneComponent,Loot_RangedWeaponCrate_01a_Spawner_C,UNP_Loot_WeaponCrate_Rare_01
 SceneComponent,Loot_RangedWeaponCrate_01a_Spawner_C,UNP_Loot_WeaponCrate_Rare_01a_UAID_0468748824944E9002_29a1b4c71511b535_1416961424,44127.027,44188.074,-5251.3394,Ranged Weapon Chest,Weapon_Ranged,50.0,Blueprint,,{}
 SceneComponent,Loot_RangedWeaponCrate_01a_Spawner_C,UNP_Loot_WeaponCrate_Rare_01a_UAID_046874882494F98A02_2c07323eb2e99beb_1893398286,31658.879,7948.643,1218.5402,Ranged Weapon Chest,Weapon_Ranged,50.0,Blueprint,,{}
 SceneComponent,Loot_RangedWeaponCrate_01a_Spawner_C,UNP_Loot_WeaponCrate_Rare_01a_UAID_046874882494F98A02_2c07323eb2e99beb_1893636301,34550.605,10030.957,1216.5122,Ranged Weapon Chest,Weapon_Ranged,50.0,Blueprint,,{}
-SceneComponent,Loot_RangedWeaponCrate_REL_01a_Spawner_C,Loot_RangedWeaponCrate_REL_01a_Spawner_C_UAID_04D9F5F93AD5603502_35267f9c3545d35c_2140680967,57573.4,29105.723,-4468.5947,Reinforced Ranged Weapon Chest,Weapon_Ranged_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_RangedWeaponCrate_REL_01a_Spawner_C,Loot_RangedWeaponCrate_REL_01a_Spawner_C_UAID_04D9F5F93AD5CA3302_edad57567b47cde9_2102636930,10264.976,-3297.538,142.70322,Reinforced Ranged Weapon Chest,Weapon_Ranged_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_RangedWeaponCrate_REL_01a_Spawner_C,Loot_WeaponCrate_01a_C_UAID_04687488249402DA02_e36b4c37399c2378_2016378158,39114.008,-14538.726,-5261.29,Reinforced Ranged Weapon Chest,Weapon_Ranged_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_RangedWeaponCrate_REL_01a_Spawner_C,Loot_WeaponCrate_01a_C_UAID_0468748824944A8902_35267f9c3545d35c_1898746350,55276.938,28238.152,-5359.7583,Reinforced Ranged Weapon Chest,Weapon_Ranged_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
@@ -3461,7 +3458,7 @@ SceneComponent,Loot_RangedWeaponCrate_REL_01a_Spawner_C,Loot_WeaponCrate_01a_C_U
 SceneComponent,Loot_RangedWeaponCrate_REL_01a_Spawner_C,Loot_WeaponCrate_01a_C_UAID_0468748824944A8902_35267f9c3545d35c_1968263821,54854.734,34474.926,-5324.119,Reinforced Ranged Weapon Chest,Weapon_Ranged_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_RangedWeaponCrate_REL_01a_Spawner_C,Loot_WeaponCrate_01a_C_UAID_046874882494977D02_c01302f103af8f1c_1268930555,43046.77,29948.695,-2675.8208,Reinforced Ranged Weapon Chest,Weapon_Ranged_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_RangedWeaponCrate_REL_01a_Spawner_C,Loot_WeaponCrate_01a_C_UAID_046874882494AD8D02_e866662526208594_2003691300,36390.562,46998.34,-3595.9539,Reinforced Ranged Weapon Chest,Weapon_Ranged_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
-SceneComponent,Loot_RangedWeaponCrate_REL_01a_Spawner_C,Loot_WeaponCrate_01a_C_UAID_046874882494BB8602_92f9112ff1518191_1732535012,41045.12,-11097.056,-3789.496,Reinforced Ranged Weapon Chest,Weapon_Ranged_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
+SceneComponent,Loot_RangedWeaponCrate_REL_01a_Spawner_C,Loot_WeaponCrate_01a_C_UAID_046874882494BB8602_92f9112ff1518191_1732535012,40952.414,-10889.709,-3790.4167,Reinforced Ranged Weapon Chest,Weapon_Ranged_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_RangedWeaponCrate_REL_01a_Spawner_C,Loot_WeaponCrate_01a_C_UAID_046874882494BB8602_92f9112ff1518191_1732655018,38460.7,-9791.703,-3778.4631,Reinforced Ranged Weapon Chest,Weapon_Ranged_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_RangedWeaponCrate_REL_01a_Spawner_C,Loot_WeaponCrate_01a_C_UAID_046874882494BB8602_92f9112ff1518191_1950083333,42518.668,-11818.193,-3783.0647,Reinforced Ranged Weapon Chest,Weapon_Ranged_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_RangedWeaponCrate_REL_01a_Spawner_C,Loot_WeaponCrate_01a_C_UAID_046874882494D77F02_46c6e786a3fd7089_1405108948,23037.826,39897.766,-2363.906,Reinforced Ranged Weapon Chest,Weapon_Ranged_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
@@ -3471,6 +3468,8 @@ SceneComponent,Loot_RangedWeaponCrate_REL_01a_Spawner_C,Loot_WeaponCrate_01a_C_U
 SceneComponent,Loot_RangedWeaponCrate_REL_01a_Spawner_C,Loot_WeaponCrate_01a_C_UAID_04D9F5F93AD57B3302_93216e26b6be24a6_2002938121,13123.295,47065.355,-3528.1714,Reinforced Ranged Weapon Chest,Weapon_Ranged_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_RangedWeaponCrate_REL_01a_Spawner_C,Loot_WeaponCrate_01a_C_UAID_04D9F5F93AD57B3302_98ea2d03c987e56f_2002938121,7777.7046,42709.098,-2963.5884,Reinforced Ranged Weapon Chest,Weapon_Ranged_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_RangedWeaponCrate_REL_01a_Unlocked_Spawner_C,Loot_RangedWeaponCrate_REL_01a_Spawner_C_UAID_046874882494F98A02_2c07323eb2e99beb_1938732633,33090.438,9048.957,1367.3663,Reinforced Ranged Weapon Chest,Weapon_Ranged_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
+SceneComponent,Loot_RangedWeaponCrate_REL_01a_Unlocked_Spawner_C,Loot_RangedWeaponCrate_REL_01a_Spawner_C_UAID_04D9F5F93AD5603502_35267f9c3545d35c_2140680967,57573.4,29105.723,-4468.5947,Reinforced Ranged Weapon Chest,Weapon_Ranged_REL,100.0,Custom,,"{""keyed"": ""ID_Key_Silver""}"
+SceneComponent,Loot_RangedWeaponCrate_REL_01a_Unlocked_Spawner_C,Loot_RangedWeaponCrate_REL_01a_Spawner_C_UAID_D843AE1A93E57E0F03_35267f9c3545d35c_1794423589,57372.812,29496.82,-4386.328,Reinforced Ranged Weapon Chest,Weapon_Ranged_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_RangedWeaponCrate_REL_01a_Unlocked_Spawner_C,Loot_RangedWeaponCrate_REL_01a_Unlocked_Spawner_C_UAID_D843AE1A93E532F202_2033153872,55198.445,29160.123,-4801.992,Reinforced Ranged Weapon Chest,Weapon_Ranged_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_RangedWeaponCrate_REL_01a_Unlocked_Spawner_C,Loot_WeaponCrate_01a_C_UAID_046874882494129202_87d6de7cd1afab30_1951338494,39320.086,16546.639,1553.373,Reinforced Ranged Weapon Chest,Weapon_Ranged_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_RangedWeaponCrate_REL_01a_Unlocked_Spawner_C,Loot_WeaponCrate_01a_C_UAID_046874882494169202_12e65868fd8f26ee_1866098940,36140.887,19623.748,2147.7378,Reinforced Ranged Weapon Chest,Weapon_Ranged_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
@@ -3482,6 +3481,16 @@ SceneComponent,Loot_RangedWeaponCrate_REL_01a_Unlocked_Spawner_C,Loot_WeaponCrat
 SceneComponent,Loot_SideTable_01a_Spawner_C,Loot_SideTable_01a_Spawner_C_35267f9c3545d35c_1,56076.164,31616.867,-4942.69,Bottom Drawer,CivilianCupboard_Small,,,,{}
 SceneComponent,Loot_SideTable_01a_Spawner_C,Loot_SideTable_01a_Spawner_C_35267f9c3545d35c_3,58240.055,29403.871,-4939.9355,Bottom Drawer,CivilianCupboard_Small,,,,{}
 SceneComponent,Loot_SideTable_01a_Spawner_C,Loot_SideTable_01a_Spawner_C_UAID_046874882494BB8602_92f9112ff1518191_1740737251,39491.586,-10330.322,-3817.619,Bottom Drawer,CivilianCupboard_Small,,,,{}
+SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_10FFE03E321CD20F03_1605737410,25517.508,18076.877,-1077.3383,Slop Bin,SlopBin,50.0,Blueprint,,{}
+SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_10FFE03E321CD20F03_1640323416,-74.41846,-11923.598,432.3133,Slop Bin,SlopBin,50.0,Blueprint,,{}
+SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_10FFE03E321CD20F03_1678302428,-14742.995,12144.151,-142.10336,Slop Bin,SlopBin,50.0,Blueprint,,{}
+SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_10FFE03E321CD20F03_1702278434,-15979.478,13598.614,350.42862,Slop Bin,SlopBin,50.0,Blueprint,,{}
+SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_10FFE03E321CD20F03_1855975440,58134.55,29853.764,-4940.3457,Slop Bin,SlopBin,50.0,Blueprint,,{}
+SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_10FFE03E321CD20F03_1879502446,-4463.911,38756.438,-2549.0442,Slop Bin,SlopBin,50.0,Blueprint,,{}
+SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_10FFE03E321CD20F03_1895432452,24779.29,40535.457,-2411.5168,Slop Bin,SlopBin,50.0,Blueprint,,{}
+SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_10FFE03E321CD20F03_1923781458,49715.855,29688.93,-4361.723,Slop Bin,SlopBin,50.0,Blueprint,,{}
+SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_10FFE03E321CD20F03_1943578464,36460.445,19382.926,2134.9219,Slop Bin,SlopBin,50.0,Blueprint,,{}
+SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_10FFE03E321CD20F03_1969491470,32013.262,10264.592,1142.5435,Slop Bin,SlopBin,50.0,Blueprint,,{}
 SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_D843AE1A93E59EE502_1197863114,12377.728,45698.844,-3024.669,Slop Bin,SlopBin,50.0,Blueprint,,{}
 SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_D843AE1A93E59FE502_1379057326,41971.645,-12275.889,-3832.3962,Slop Bin,SlopBin,50.0,Blueprint,,{}
 SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_D843AE1A93E59FE502_1708720604,49851.79,29915.043,-4397.1274,Slop Bin,SlopBin,50.0,Blueprint,,{}
@@ -3500,7 +3509,6 @@ SceneComponent,Loot_StrongboxMedium_01a_Locked_Spawner_C,Loot_Strongbox_Large_01
 SceneComponent,Loot_StrongboxMedium_01a_Locked_Spawner_C,Loot_Strongbox_Large_01a_Spawner_C_UAID_046874882494AD8D02_e866662526208594_1998314864,36584.54,49634.99,-3636.2202,Strongbox,Chest_Valuable_Medium,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_StrongboxMedium_01a_Locked_Spawner_C,Loot_Strongbox_Large_01a_Spawner_C_UAID_046874882494AD8D02_e866662526208594_1999197922,38575.93,50178.88,-3643.8943,Strongbox,Chest_Valuable_Medium,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_StrongboxMedium_01a_Locked_Spawner_C,Loot_Strongbox_Large_01a_Spawner_C_UAID_046874882494BB8602_92f9112ff1518191_1733662100,43347.895,-10026.507,-3830.0808,Strongbox,Chest_Valuable_Medium,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
-SceneComponent,Loot_StrongboxMedium_01a_Locked_Spawner_C,Loot_Strongbox_Large_01a_Spawner_C_UAID_046874882494BF9102_6eba12598bb1f39f_1349291858,43589.27,17064.584,-3430.7515,Strongbox,Chest_Valuable_Medium,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_StrongboxMedium_01a_Locked_Spawner_C,Loot_Strongbox_Large_01a_Spawner_C_UAID_046874882494D77F02_46c6e786a3fd7089_1405147966,22972.242,40053.855,-2410.5864,Strongbox,Chest_Valuable_Medium,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_StrongboxMedium_01a_Locked_Spawner_C,Loot_Strongbox_Large_01a_Spawner_C_UAID_046874882494D77F02_46c6e786a3fd7089_1410893306,26372.275,40254.785,-2451.4055,Strongbox,Chest_Valuable_Medium,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_StrongboxMedium_01a_Locked_Spawner_C,Loot_Strongbox_Large_01a_Spawner_C_UAID_046874882494ED8802_c6899ba472a785b4_1081336762,-2752.667,49500.047,-5600.326,Strongbox,Chest_Valuable_Medium,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
@@ -3517,14 +3525,25 @@ SceneComponent,Loot_StrongboxMedium_01a_Spawner_C,Loot_Strongbox_Large_01a_Spawn
 SceneComponent,Loot_StrongboxMedium_01a_Spawner_C,Loot_Strongbox_Large_01a_Spawner_C_UAID_0468748824944E8902_c85329728f06dd80_1237272924,-15039.959,12159.979,-637.82935,Strongbox,Chest_Valuable_Medium,50.0,Blueprint,,{}
 SceneComponent,Loot_StrongboxMedium_01a_Spawner_C,Loot_Strongbox_Large_01a_Spawner_C_UAID_046874882494BF9102_6eba12598bb1f39f_1346924748,41648.2,16463.031,-6600.5464,Strongbox,Chest_Valuable_Medium,50.0,Blueprint,,{}
 SceneComponent,Loot_StrongboxMedium_01a_Spawner_C,Loot_Strongbox_Large_01a_Spawner_C_UAID_04D9F5F93AD5B92F02_1b4df7f940392236_1362372689,37034.52,22543.26,-5683.816,Strongbox,Chest_Valuable_Medium,50.0,Blueprint,,{}
-SceneComponent,Loot_StrongboxSmall_01a_Locked_Spawner_C,Loot_StrongboxSmall_01a_Spawner_C_bacad867c9c5e889_0,24169.072,366.78302,-729.6602,Small Strongbox,Chest_Valuable_Small,50.0,Blueprint,,"{""keyed"": ""ID_Key_Bronze""}"
 SceneComponent,Loot_StrongboxSmall_01a_Spawner_Open_C,Loot_Chest_Medium_01a_Spawner_C_UAID_581CF8B723150E7C02_8b779a13974286ee_2104960586,36881.707,22615.322,-6159.66,Small Strongbox,Chest_Valuable_Small,50.0,Blueprint,,{}
+SceneComponent,Loot_StrongboxSmall_01a_Spawner_Open_C,Loot_StrongboxSmall_01a_Spawner_C_bacad867c9c5e889_0,24169.072,366.78302,-729.6602,Small Strongbox,Chest_Valuable_Small,50.0,Blueprint,,{}
 SceneComponent,Loot_StrongboxSmall_01a_Spawner_Open_C,Loot_Strongbox_Large_01a_Spawner_C_UAID_046874882494D77F02_46c6e786a3fd7089_1411014315,24976.307,40425.27,-2452.9304,Small Strongbox,Chest_Valuable_Small,50.0,Blueprint,,{}
 SceneComponent,Loot_StrongboxSmall_01a_Spawner_Open_C,Loot_Strongbox_Large_01a_Spawner_C_UAID_046874882494F98A02_2c07323eb2e99beb_1941256728,33445.465,7107.765,1109.9403,Small Strongbox,Chest_Valuable_Small,50.0,Blueprint,,{}
 SceneComponent,Loot_Strongbox_Large_01a_Unlocked_Spawner_C,Loot_Strongbox_Large_01a_Spawner_C_UAID_0468748824944A8902_35267f9c3545d35c_1897713244,57402.477,29378.193,-4468.5957,Large Strongbox,Chest_Valuable_Large,100.0,Custom,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_Strongbox_Large_01a_Unlocked_Spawner_C,Loot_Strongbox_Large_01a_Spawner_C_UAID_046874882494689102_70b069ed0aa90e45_1221942090,31562.223,22604.732,-5598.389,Large Strongbox,Chest_Valuable_Large,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_Strongbox_Large_01a_Unlocked_Spawner_C,Loot_Strongbox_Large_01a_Spawner_C_UAID_046874882494689102_70b069ed0aa90e45_1221992094,31403.506,21647.998,-5523.519,Large Strongbox,Chest_Valuable_Large,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
-SceneComponent,Loot_Strongbox_Large_01a_Unlocked_Spawner_C,Loot_Strongbox_Large_01a_Spawner_C_UAID_046874882494EC8802_6050371b4132a7ae_1430707221,25492.795,-18023.004,-4443.7603,Large Strongbox,Chest_Valuable_Large,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
+SceneComponent,Loot_Strongbox_Large_01a_Unlocked_Spawner_C,Loot_Strongbox_Large_01a_Spawner_C_UAID_046874882494BF9102_6eba12598bb1f39f_1349291858,43589.27,17064.584,-3430.7515,Large Strongbox,Chest_Valuable_Large,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
+SceneComponent,Loot_Strongbox_Large_01a_Unlocked_Spawner_C,Loot_Strongbox_Large_01a_Spawner_C_UAID_046874882494EC8802_6050371b4132a7ae_1430707221,25492.795,-18023.004,-4443.7603,Large Strongbox,Chest_Valuable_Large,100.0,Custom,,"{""keyed"": ""ID_Key_Silver""}"
+SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_10FFE03E321CD30F03_1125657652,21866.082,20322.59,382.72296,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
+SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_10FFE03E321CD30F03_1167558658,37400.81,48230.523,-3576.3953,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
+SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_10FFE03E321CD30F03_1203113664,41633.527,34013.98,-2885.1782,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
+SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_10FFE03E321CD30F03_1312372115,56136.758,31760.852,-5309.991,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
+SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_10FFE03E321CD30F03_1350766373,55260.85,29442.152,-4736.3237,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
+SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_10FFE03E321CD30F03_1382107379,34899.266,10258.419,1177.24,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
+SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_10FFE03E321CD30F03_1404417385,5324.8228,11181.746,-80.1909,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
+SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_10FFE03E321CD30F03_1459379391,-14828.577,14190.886,456.89758,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
+SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_10FFE03E321CD30F03_1482718397,-12568.86,14028.276,204.64871,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
+SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_10FFE03E321CD30F03_1498935403,-20455.578,21996.635,-1454.222,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
 SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_D843AE1A93E59EE502_1412498119,9411.571,41438.684,-2447.433,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
 SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_D843AE1A93E59FE502_1400672332,39211.926,-10419.101,-3613.1267,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
 SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_D843AE1A93E59FE502_1493460338,58068.457,29534.299,-5311.4478,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
@@ -3633,7 +3652,7 @@ StaticMeshComponent,Actor,Actor_c9bdea24449a5a6b_0,20748.87,39124.133,-2045.2412
 StaticMeshComponent,Actor,Actor_deafa6fee9cd0b16_0,49964.38,31486.172,-4385.4526,,,,,,{}
 StaticMeshComponent,Actor,Actor_f5e949c25fd8185c_0,-5121.2886,36095.37,-2304.7456,,,,,,{}
 StaticMeshComponent,Actor,Actor_fe1b57b7a3b31366_0,-7204.0522,37544.613,-2494.8242,,,,,,{}
-StaticMeshComponent,LootNode,LootNode_UAID_0468748824946A9102_70b069ed0aa90e45_1400888517,31895.41,23072.334,-5588.925,,ID_Lore_Uncommon_Note03_U,,,,{}
+StaticMeshComponent,LootNode,LootNode_UAID_0468748824946A9102_70b069ed0aa90e45_1400888517,31887.736,23063.512,-5590.8447,,ID_Lore_Uncommon_Note03_U,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_046874882494AD8D02_e866662526208594_1997730827,36847.504,49535.28,-3578.2866,,LIT_Ampoules,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_046874882494AD8D02_e866662526208594_1997732828,36917.715,49355.918,-3565.0405,,LIT_Ampoules,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_04D9F5F93AD5326502_12e65868fd8f26ee_1657069368,39317.035,16359.187,-7044.277,,LIT_Keys_M03_BossRoom,,,,{}
@@ -3644,6 +3663,9 @@ StaticMeshComponent,LootNode,LootNode_UAID_04D9F5F93AD5B06502_12e65868fd8f26ee_1
 StaticMeshComponent,LootNode,LootNode_UAID_04D9F5F93AD5BA6102_91ce05da56308e53_1769538903,13549.424,45031.348,-2881.082,,LIT_M03_01a,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E502A402_1148875540,39297.383,22282.72,1172.3921,,LIT_Shashka_Loose,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E50A9D02_1053412d7923bbfe_1571953617,55691.965,29257.422,-4780.679,,LIT_Loose_Money,,,,{}
+StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E52D1503_1248446952,23849.32,-2656.7773,-907.4936,,LIT_Doorsplitter_Loose,,,,{}
+StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E52D1503_1404605990,25604.566,-18330.312,-4299.484,,LIT_Recluse_Loose1,,,,{}
+StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E52E1503_2082440597,24188.121,222.2066,-728.38043,,LIT_GreenGhost_Loose,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E52E8002_1343860767,-10623.056,5800.694,-2398.2324,,LIT_TricolourStandard_Loose,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E52F8002_1433117946,-10651.503,5790.0576,-2391.9548,,LIT_Lore_Note07,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E53AA402_2133196733,-20483.713,22054.693,-1419.2269,,LIT_VoltigeursBarrel_Loose,,,,{}
@@ -3654,7 +3676,6 @@ StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E53CA402_1408180955,43487.4
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E53DD002_1125401856,-875.3173,13024.082,164.40857,,LIT_WarAxeRecipe_Rare_Loose,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E53DD002_1820402864,55967.637,26957.969,-5309.26,,LIT_HeadArmourRecipe_Rare_Loose,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E53DD002_2119838865,39917.863,48970.973,-3532.506,,LIT_AntidoteRecipe_Rare_Loose,,,,{}
-StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E53DD602_1396349848,68867.77,2831.6426,-5584.075,,LIT_ArgentPurse_Loose,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E53ED002_1930645354,18448.213,32831.086,-1905.3774,,LIT_ClubRecipe_Common_Loose,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E53ED602_1277099258,-7736.572,43784.586,-3897.8374,,LIT_Loose_ShortSword,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E53FD002_1247408531,24562.99,39759.746,-2353.9841,,LIT_SweetRumRecipe_Uncommon_Loose,,,,{}
@@ -3674,11 +3695,12 @@ StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E569D302_2142634445,24678.8
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E56FD302_2096127971,22958.918,26802.057,-1104.6165,,LIT_Loose_Longsword,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E570D302_1279677148,14696.085,-12988.646,173.61726,,LIT_Loose_Volant,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E574D302_1587399019,28569.195,21910.182,319.54968,,LIT_Loose_MediumItems,,,,{}
-StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5937E02_92f9112ff1518191_1544708535,40464.297,-9940.589,-3765.786,,LIT_Loose_Auster,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5999402_6eba12598bb1f39f_2013096152,36863.96,14217.502,-7260.097,,LIT_Loose_Volcan,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5B78702_e866662526208594_1167653877,36850.062,52083.223,-3501.2578,,LIT_Medicine_Loose,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5B78702_e866662526208594_1217446878,38464.72,52212.992,-3504.1287,,LIT_Medicine_Loose,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5B78702_e866662526208594_1252618879,39312.383,51391.574,-3579.3508,,LIT_Ampoules,,,,{}
+StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5B90F03_1811828666,40464.297,-9940.589,-3765.786,,LIT_Loose_Auster,,,,{}
+StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5B90F03_6eba12598bb1f39f_1168150277,43500.508,17829.889,-3346.6248,,LIT_Keys_M03_Dungeon,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5E48802_4cb1a62a42540541_1921414052,38767.26,50703.516,-3636.8367,,LIT_Ampoules,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5E48802_4cb1a62a42540541_1954799053,38432.05,50435.773,-3562.5527,,LIT_Ampoules,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5E48802_4cb1a62a42540541_2002092054,37437.98,48546.703,-3606.5378,,LIT_Ampoules,,,,{}
@@ -3723,7 +3745,6 @@ StaticMeshComponent,LootNode,UNP_LootNode_UAID_046874882494928402_29fb098085780a
 StaticMeshComponent,LootNode,UNP_LootNode_UAID_046874882494AD8D02_e866662526208594_2001258061,36160.188,49340.39,-3635.7905,,LIT_Loose_SmallItems,,,,{}
 StaticMeshComponent,LootNode,UNP_LootNode_UAID_046874882494AD8D02_e866662526208594_2003977328,37173.227,52261.04,-3506.482,,LIT_Medicine_Loose,,,,{}
 StaticMeshComponent,LootNode,UNP_LootNode_UAID_046874882494AD8D02_e866662526208594_2003979329,37389.777,52271.47,-3506.7117,,LIT_Loose_Medicine,,,,{}
-StaticMeshComponent,LootNode,UNP_LootNode_UAID_046874882494BB8602_92f9112ff1518191_1891338295,39555.45,-10054.332,-3635.1057,,LIT_Loose_SmallItems,,,,{}
 StaticMeshComponent,LootNode,UNP_LootNode_UAID_046874882494BB8602_92f9112ff1518191_1952300378,42784.01,-11764.548,-3832.1355,,LIT_Loose_Medicine,,,,{}
 StaticMeshComponent,LootNode,UNP_LootNode_UAID_046874882494D77F02_46c6e786a3fd7089_1404779904,25564.336,40991.52,-2320.0403,,LIT_Loose_MediumItems,,,,{}
 StaticMeshComponent,LootNode,UNP_LootNode_UAID_046874882494D77F02_46c6e786a3fd7089_1404789908,26029.453,40534.37,-2411.187,,LIT_Loose_SmallItems,,,,{}
@@ -3741,6 +3762,7 @@ StaticMeshComponent,LootNode,UNP_LootNode_UAID_18C04DA8201B437902_b67ec8a3d8d2e8
 StaticMeshComponent,LootNode,UNP_LootNode_UAID_18C04DA8201B437902_b67ec8a3d8d2e891_1439119330,-4591.134,38424.57,-2458.2537,,LIT_Loose_Medicine,,,,{}
 StaticMeshComponent,LootNode,UNP_LootNode_UAID_18C04DA8201B437902_b67ec8a3d8d2e891_1439697353,-5412.346,38015.6,-2549.032,,LIT_Loose_SmallItems,,,,{}
 StaticMeshComponent,LootNode,UNP_LootNode_UAID_18C04DA8201BEF7202_91ce05da56308e53_1213433391,7617.6567,42436.145,-2962.8633,,LIT_Item_Currency,,,,{}
+StaticMeshComponent,LootNode,UNP_LootNode_UAID_D843AE1A93E5B90F03_1855009763,39557.69,-10059.068,-3635.1057,,LIT_Loose_SmallItems,,,,{}
 StaticMeshComponent,Loot_FlourSacks_03_C,Loot_FlourSacks_03_C_UAID_04D9F5F93AD55C3902_bec67a2b2ea3c43d_1453905709,12355.416,16890.59,-159.06615,Flour Sack,Sack_Flour,75.0,Blueprint,,{}
 StaticMeshComponent,Loot_FlourSacks_03_C,Loot_FlourSacks_03_C_UAID_04D9F5F93AD55C3902_bec67a2b2ea3c43d_1453912712,12677.534,16829.344,-159.06615,Flour Sack,Sack_Flour,75.0,Blueprint,,{}
 StaticMeshComponent,Loot_FlourSacks_03_C,Loot_FlourSacks_03_C_UAID_04D9F5F93AD55C3902_efc6d5bc88908f1a_1453905709,11970.501,39673.367,-2299.842,Flour Sack,Sack_Flour,75.0,Blueprint,,{}
@@ -4185,6 +4207,9 @@ StaticMeshComponent,StaticMeshActor,StaticMeshActor_350,6598.01,12909.813,571.45
 StaticMeshComponent,StaticMeshActor,StaticMeshActor_708,35397.066,27084.72,-2068.9316,,,,,,{}
 StaticMeshComponent,StaticMeshActor,StaticMeshActor_UAID_04D9F5F93AD5713902_1926186789,33034.27,39057.836,-2964.475,,,,,,{}
 StaticMeshComponent,StaticMeshActor,StaticMeshActor_UAID_04D9F5F93AD5A3C402_29fb098085780a4e_2048714353,24901.3,17354.791,923.68414,,,,,,{}
+StaticMeshComponent,StaticMeshActor,StaticMeshActor_UAID_10FFE0F0DC0E1E1203_1207075427,-22687.26,-24361.432,3251.8518,,,,,,{}
+StaticMeshComponent,StaticMeshActor,StaticMeshActor_UAID_10FFE0F0DC0E1F1203_1772616924,34454.727,64003.445,-2801.6775,,,,,,{}
+StaticMeshComponent,StaticMeshActor,StaticMeshActor_UAID_10FFE0F0DC0E1F1203_2029143925,63467.695,57290.727,-1928.253,,,,,,{}
 StaticMeshComponent,StaticMeshActor,StaticMeshActor_UAID_10FFE0F0DC0E9EAC02_12e65868fd8f26ee_1531284887,39999.35,16522.674,-874.16003,,,,,,{}
 StaticMeshComponent,StaticMeshActor,StaticMeshActor_UAID_10FFE0F0DC0E9EAC02_12e65868fd8f26ee_1531289888,39929.97,16157.639,-2086.2478,,,,,,{}
 StaticMeshComponent,StaticMeshActor,StaticMeshActor_UAID_10FFE0F0DC0E9EAC02_12e65868fd8f26ee_1531291889,40430.625,15591.307,-422.03192,,,,,,{}

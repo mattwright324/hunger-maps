@@ -432,6 +432,28 @@ SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5282D02_e978c6730
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5282D02_faaed5ba80a72b54_1715930626,-28485.81,25649.342,-915.0338,,,,,DA_AISpawner_Peasants,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5282D02_fac9b25dad16c764_1715930626,21774.717,11958.542,-2564.0405,,,,,DA_AISpawner_Peasants,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E55C2E02_f02787147ce1204a_1313954319,34704.246,-7070.124,146.18925,,,,,DA_AISpawner_Peasants,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E58F1203_1779685240,-11592.38,30726.244,-765.86005,,,,,DA_AISpawner_Peasants,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E58F1203_1832709322,-16733.23,30869.156,-445.9608,,,,,DA_AISpawner_Peasants,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E58F1203_1849108377,-14856.11,27756.04,-748.71375,,,,,DA_AISpawner_Peasants,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E58F1203_1868046441,-12862.025,25219.666,-832.6196,,,,,DA_AISpawner_Peasants,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5901203_1119361690,-11130.003,28765.836,-794.76434,,,,,DA_AISpawner_Peasants,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5901203_1129718727,-9512.983,19939.494,-1648.1495,,,,,DA_AISpawner_Peasants,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5901203_1171325818,-11388.11,18149.732,-1607.9712,,,,,DA_AISpawner_Peasants,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5901203_1350736936,16806.047,34049.16,-2002.5864,,,,,DA_AISpawner_Military,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5901203_1406011007,14092.221,33204.586,-1888.4222,,,,,DA_AISpawner_Military,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5901203_1416462043,16093.606,31946.775,-2144.7263,,,,,DA_AISpawner_Military,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5901203_1475152086,-13151.842,30286.744,-728.39905,,,,,DA_AISpawner_Peasants,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5901203_1475160087,-18292.693,30429.656,-408.49985,,,,,DA_AISpawner_Peasants,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5901203_1475161088,-16415.572,27316.54,-711.2528,,,,,DA_AISpawner_Peasants,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5901203_1475162089,-14421.487,24780.166,-795.1587,,,,,DA_AISpawner_Peasants,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5901203_1475162090,-12689.465,28326.336,-757.3034,,,,,DA_AISpawner_Peasants,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5901203_1475163091,-11072.445,19499.994,-1610.6885,,,,,DA_AISpawner_Peasants,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5901203_1475164092,-12947.572,17710.232,-1570.5103,,,,,DA_AISpawner_Peasants,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5901203_1475165093,15103.443,35128.83,-1943.755,,,,,DA_AISpawner_Military,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5901203_1475166094,12532.759,32765.086,-1850.9613,,,,,DA_AISpawner_Military,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5901203_1475166095,14534.145,31507.275,-2107.2654,,,,,DA_AISpawner_Military,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5901203_1587295376,13616.59,32211.646,-1877.56,,,,,DA_AISpawner_Military,{}
+SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E5901203_1612123405,23781.73,25934.504,-1273.013,,,,,DA_AISpawner_Peasants,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E59B0203_fee95617eaee0162_1230584927,42262.035,-20844.777,-5696.808,,,,,DA_AISpawner_Bloats,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E59B0203_fee95617eaee0162_1230585928,42155.41,-20572.533,-5696.808,,,,,DA_AISpawner_Bloats,{}
 SceneComponent,BP_AISpawner_C,UNP_BP_AISpawner_UAID_D843AE1A93E59B0203_fee95617eaee0162_1230585929,42492.26,-20672.875,-5696.808,,,,,DA_AISpawner_Bloats,{}
@@ -516,7 +538,7 @@ SceneComponent,BP_Door_Ext_Single_01a_C,UNP_BP_Door_Ext_SingleWood_01a_e8d7c5844
 SceneComponent,BP_Door_Ext_Single_01a_C,UNP_BP_Door_Ext_Single_01a1_c1357729720cf173_1,14444.391,20798.021,-1963.5575,,,,,,{}
 SceneComponent,BP_Door_Ext_Single_01a_C,UNP_BP_Door_Ext_Single_01a_48587e268a079417_0,36320.945,37046.023,-1237.4462,,,,,,{}
 SceneComponent,BP_Door_Ext_Single_01a_C,UNP_BP_Door_Ext_Single_01a_fff152065d50a3af_0,29176.605,31866.502,-1111.355,,,,,,{}
-SceneComponent,BP_Door_Ext_Single_04a_C,UNP_BP_Door_Ext_Single_05a6_68479541b25a7529_0,25718.041,45593.816,-1754.1711,,,,,,{}
+SceneComponent,BP_Door_Ext_Single_04a_C,UNP_BP_Door_Ext_Single_05a6_68479541b25a7529_0,25721.91,45589.95,-1749.0317,,,,,,{}
 SceneComponent,BP_Door_Ext_Single_05a_C,BP_Door_Ext_Single_06b_C_6bd21faec174208a_0,7962.7046,21080.018,-1991.4708,,,,,,{}
 SceneComponent,BP_Door_Ext_Single_05a_C,BP_Door_Ext_Single_08a_C_UAID_046874882494829A02_68e0512c24d92e8f_1230577580,13331.568,18510.566,-1992.14,,,,,,{}
 SceneComponent,BP_Door_Ext_Single_05a_C,BP_Door_Int_SingleWood_03_C_2b1cf6401ef78c3e_1,15280.685,18575.105,-1976.2881,,,,,,{}
@@ -577,8 +599,8 @@ SceneComponent,BP_Door_Ext_Single_06b_C,UNP_BP_Door_Ext_Single_01a_85570c7134ea1
 SceneComponent,BP_Door_Ext_Single_06c_C,BP_Door_Ext_Single_06a_burnt_C_UAID_581CF8B72315138102_657d6e388841b1cf_1233642813,45303.117,-16721.469,-5308.409,,,,,,{}
 SceneComponent,BP_Door_Ext_Single_06c_C,BP_Door_Ext_Single_06a_burnt_C_UAID_581CF8B72315138102_c55de4808a095fe8_1233642813,39544.004,-17331.879,-6369.344,,,,,,{}
 SceneComponent,BP_Door_Ext_Single_06c_C,BP_Door_Ext_Single_06a_burnt_C_UAID_581CF8B72315138102_da5a71a943bc0697_1233642813,39432.38,-10476.554,-3948.6904,,,,,,{}
-SceneComponent,BP_Door_Ext_Single_07a_C,BP_Door_Ext_Single_07a_C_7e945ee4210d475d_0,48339.03,5153.1606,-928.0118,Bronze Key,,,,,"{""keyed"": ""ID_Key_Bronze""}"
-SceneComponent,BP_Door_Ext_Single_07a_C,BP_Door_Ext_Single_07a_C_8d74ee310e6406d5_0,25097.965,18698.775,-2601.7693,Bronze Key,,,,,"{""keyed"": ""ID_Key_Bronze""}"
+SceneComponent,BP_Door_Ext_Single_07a_C,BP_Door_Ext_Single_07a_C_7e945ee4210d475d_0,48339.03,5153.1606,-928.0118,Silver Key,,,,,"{""keyed"": ""ID_Key_Silver""}"
+SceneComponent,BP_Door_Ext_Single_07a_C,BP_Door_Ext_Single_07a_C_8d74ee310e6406d5_0,25097.965,18698.775,-2601.7693,Silver Key,,,,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,BP_Door_Ext_Single_08a_C,BP_Door_Ext_Single_06a_C_UAID_581CF8B72315E99302_70a1cae7777e20a4_1681396746,38517.01,-4354.8003,-2016.2742,Undercroft Key,,,,,"{""keyed"": ""ID_Key_U_Undercroft""}"
 SceneComponent,BP_Door_Ext_Single_08a_C,BP_Door_Ext_Single_08a_C_2b1cf6401ef78c3e_1,14442.97,19993.36,-1982.7208,,,,,,{}
 SceneComponent,BP_Door_Ext_Single_08a_C,BP_Door_Ext_Single_08a_C_8120ab00ad815ff9_1,12944.67,20419.428,-1985.9469,,,,,,{}
@@ -671,27 +693,16 @@ SceneComponent,BP_EasyFog_C,BP_EasyFog_C_UAID_9C6B002263F7223802_0e4a4cb4ab76a68
 SceneComponent,BP_EasyFog_C,BP_EasyFog_C_UAID_9C6B002263F7223802_60e189acded2d404_2086474613,1341588.6,275542.66,461387.44,,,,,,{}
 SceneComponent,BP_EasyFog_C,BP_EasyFog_C_UAID_9C6B002263F7223802_60e189acded2d404_2086475614,1341598.6,275552.66,461387.44,,,,,,{}
 SceneComponent,BP_EasyFog_C,BP_EasyFog_C_UAID_9C6B002263F7223802_da00f1e630e0f1af_2054469604,2454482.8,564250.94,2360292.2,,,,,,{}
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5EAF702_1711996741,7770.6,21252.26,-1805.4313,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5EAF702_1911369756,9588.463,22900.164,-1829.5773,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5EBF702_1476061938,16493.799,19874.814,-1846.3551,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5EBF702_1607996945,12589.263,17271.705,-1850.3859,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5EBF702_1650693951,-452.06677,14985.97,-1959.54,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5EBF702_1895316957,-28988.16,13779.332,-1171.7664,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5EBF702_1938580966,-29295.447,13129.599,-1171.7664,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5EBF702_1976562971,-22211.734,24840.248,-778.91187,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5EBF702_2027228977,-19512.22,44740.973,503.72787,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5ECF702_1189169159,-18731.844,40577.223,619.37445,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5ECF702_1279115166,24952.135,45245.39,-2006.4141,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5ECF702_1320712172,27503.037,46159.586,-1991.1553,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
+SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5EBF702_1476061938,16493.1,19874.4,-1859.199,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
+SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5EBF702_1650693951,-1616.2334,15252.431,-1909.5934,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
+SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5EBF702_1976562971,-22211.734,24840.248,-769.1169,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
+SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5ECF702_1320712172,27486.861,46143.48,-1974.6613,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
 SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5ECF702_1448152178,40527.453,17076.416,-1907.4872,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5ECF702_1497630184,38375.68,16534.844,-2044.0925,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5ECF702_1558670190,17304.477,-4986.2124,-613.4545,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5ECF702_1591584196,19932.445,-1639.5156,-584.0586,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5ECF702_1695398202,6237.422,9462.124,-2046.3765,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5ECF702_1733401208,-10357.542,-6172.097,-1322.6791,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5ECF702_1765096214,-9557.049,-6408.605,-1342.7279,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5ECF702_1804857220,-12297.233,-7240.29,-1339.3567,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
-SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5ECF702_1916701226,-17964.12,-3776.8887,-1741.9767,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
+SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5ECF702_1497630184,38375.832,16534.844,-2021.2373,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
+SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5ECF702_1558670190,16750.678,-2326.6326,-636.5098,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
+SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5ECF702_1695398202,6227.6055,9462.884,-2046.3765,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
+SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5ECF702_1804857220,-12709.377,-7694.679,-1311.6735,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
+SceneComponent,BP_Eloise_MQ01_QIS_NamesM01_C,BP_Eloise_MQ01_QIS_NamesM01_C_UAID_D843AE1A93E5ECF702_1916701226,-17562.283,-3369.0173,-1567.942,The Names on the Wall,,,,,"{""interaction"": ""Examine the names"", ""instruction"": ""Find the names on the wall at Sarlat Farm."", ""quest_id"": ""Quest.Eloise.MQ02"", ""quest_giver"": ""Character.NPC.Eloise""}"
 SceneComponent,BP_ExtractorsCache_M01_C,BP_ExtractorsCache_M01_C_UAID_D843AE1A93E5AEE502_1860531288,37576.984,24486.057,-2078.4106,The Extractor's Cache,,,,,"{""instruction"": ""Deposit 1x Robust Ampoule, 1x Fresh Baguette, 1x Boiled Water in the Sarlat Farm strongbox"", ""quest_id"": ""Quest.Eloise.MQ01"", ""quest_giver"": ""Character.NPC.Eloise""}"
 SceneComponent,BP_FamilyRegister_C,BP_FamilyRegister_C_UAID_04D9F5F93AD5735A02_1004ba2f6eb96028_1966739715,-4968.6772,10426.008,-1451.4277,Down From Mount Sinai,,,,,"{""interaction"": ""Take the 1806 Census"", ""instruction"": ""Find the Census of 1806."", ""grant_items"": {""ID_Uncommon_FamilyRegister"": 1}, ""quest_id"": ""Quest.Eloise.Q10"", ""quest_giver"": ""Character.NPC.Eloise""}"
 SceneComponent,BP_FogDisableVolume_Base_C,BP_FogDisableVolume_Base_C_UAID_10FFE0F0DC0E25E602_68479541b25a7529_1760180213,25330.908,44880.59,-2652.266,,,,,,{}
@@ -837,7 +848,7 @@ SceneComponent,BP_SoundTrap_Crow_Line_01a_C,UNP_BP_SoundTrap_Crow_Group_UAID_046
 SceneComponent,BP_SoundTrap_Crow_Line_01a_C,UNP_BP_SoundTrap_Crow_Group_UAID_046874882494089902_3f0e6d0dd4e4221e_1098387775,-25734.355,14493.231,-1023.25433,,,20.0,Blueprint,,"{""health"": ""10.0 HP"", ""contains"": {""BP_SoundTrap_Crow_C"": 4}}"
 SceneComponent,BP_SoundTrap_Crow_Line_01a_C,UNP_BP_SoundTrap_Crow_Group_UAID_046874882494089902_3f0e6d0dd4e4221e_1100832110,-26520.453,10808.919,-994.9105,,,20.0,Blueprint,,"{""health"": ""10.0 HP"", ""contains"": {""BP_SoundTrap_Crow_C"": 4}}"
 SceneComponent,BP_SoundTrap_Crow_Line_01a_C,UNP_BP_SoundTrap_Crow_Group_UAID_046874882494089902_3f0e6d0dd4e4221e_1100909130,-28060.787,10516.562,-1009.65924,,,20.0,Blueprint,,"{""health"": ""10.0 HP"", ""contains"": {""BP_SoundTrap_Crow_C"": 4}}"
-SceneComponent,BP_SoundTrap_Crow_Line_01a_C,UNP_BP_SoundTrap_Crow_Group_UAID_046874882494089902_3f0e6d0dd4e4221e_1107998046,-29660.207,11239.292,-956.1274,,,20.0,Blueprint,,"{""health"": ""10.0 HP"", ""contains"": {""BP_SoundTrap_Crow_C"": 4}}"
+SceneComponent,BP_SoundTrap_Crow_Line_01a_C,UNP_BP_SoundTrap_Crow_Group_UAID_046874882494089902_3f0e6d0dd4e4221e_1107998046,-29631.94,11231.615,-956.1274,,,20.0,Blueprint,,"{""health"": ""10.0 HP"", ""contains"": {""BP_SoundTrap_Crow_C"": 4}}"
 SceneComponent,BP_SoundTrap_Crow_Line_01a_C,UNP_BP_SoundTrap_Crow_Group_UAID_04687488249436BB02_fce76c5a11c947db_1729191594,7784.84,13289.76,-1602.5488,,,20.0,Blueprint,,"{""health"": ""10.0 HP"", ""contains"": {""BP_SoundTrap_Crow_C"": 4}}"
 SceneComponent,BP_SoundTrap_Crow_Line_01a_C,UNP_BP_SoundTrap_Crow_Group_UAID_046874882494499B02_35f6576d0925a26d_1878674619,-1837.0422,16544.727,-1771.3545,,,20.0,Blueprint,,"{""health"": ""10.0 HP"", ""contains"": {""BP_SoundTrap_Crow_C"": 4}}"
 SceneComponent,BP_SoundTrap_Crow_Line_01a_C,UNP_BP_SoundTrap_Crow_Group_UAID_046874882494A69802_68e0512c24d92e8f_1240222958,7606.008,21703.275,-1671.7931,,,20.0,Blueprint,,"{""health"": ""10.0 HP"", ""contains"": {""BP_SoundTrap_Crow_C"": 4}}"
@@ -1333,7 +1344,6 @@ SceneComponent,Loot_AmmoBox_Small_01a_Spawner_C,UNP_Loot_AmmoBox_Small_01a_5bce2
 SceneComponent,Loot_AmmoBox_Small_01a_Spawner_C,UNP_Loot_AmmoBox_Small_01a_652d816cc2a7057c_0,37326.19,1162.735,-1749.7972,Munitions Crate,Ammo_Medium,15.0,Custom,,{}
 SceneComponent,Loot_AmmoBox_Small_01a_Spawner_C,UNP_Loot_AmmoBox_Small_01a_67a3be1c6a487d78_0,37369.777,48287.6,-1923.5597,Munitions Crate,Ammo_Medium,15.0,Custom,,{}
 SceneComponent,Loot_AmmoBox_Small_01a_Spawner_C,UNP_Loot_AmmoBox_Small_01a_68311c2d437c6b8f_0,23780.584,46367.508,-1988.3566,Munitions Crate,Ammo_Medium,50.0,Blueprint,,{}
-SceneComponent,Loot_AmmoBox_Small_01a_Spawner_C,UNP_Loot_AmmoBox_Small_01a_75f24b53c5c4d0ce_0,-17892.195,40255.56,2966.5796,Munitions Crate,Ammo_Medium,50.0,Blueprint,,{}
 SceneComponent,Loot_AmmoBox_Small_01a_Spawner_C,UNP_Loot_AmmoBox_Small_01a_79ad27324bb8a568_0,-50.167446,-5437.986,-1563.4229,Munitions Crate,Ammo_Medium,15.0,Custom,,{}
 SceneComponent,Loot_AmmoBox_Small_01a_Spawner_C,UNP_Loot_AmmoBox_Small_01a_Spawner1_UAID_046874882494359A02_68479541b25a7529_1286692067,24615.602,44402.656,-2508.2905,Munitions Crate,Ammo_Medium,50.0,Blueprint,,{}
 SceneComponent,Loot_AmmoBox_Small_01a_Spawner_C,UNP_Loot_AmmoBox_Small_01a_Spawner1_UAID_0468748824944E8902_4481ef720ae1ae21_1243626108,-10290.182,-7183.7437,-881.2711,Munitions Crate,Ammo_Medium,50.0,Blueprint,,{}
@@ -1491,8 +1501,16 @@ SceneComponent,Loot_ArmorCrate_01a_Spawner_C,UNP_Loot_ArmorCrate_01a_4b003ba387a
 SceneComponent,Loot_ArmorCrate_01a_Spawner_C,UNP_Loot_ArmorCrate_01a_Spawner_UAID_046874882494977D02_be6a6beac2196855_1270697791,11042.194,31697.557,-1361.5697,Armour Chest,Armor_Medium,20.0,Custom,,{}
 SceneComponent,Loot_ArmorCrate_01a_Spawner_C,UNP_Loot_ArmorCrate_01a_Spawner_UAID_046874882494FE9802_e515a311258b40d3_1775112787,-8664.157,42894.023,-191.85043,Armour Chest,Armor_Medium,20.0,Custom,,{}
 SceneComponent,Loot_ArmorCrate_01a_Spawner_C,UNP_Loot_ArmorCrate_01a_Spawner_UAID_046874882494FE9802_e515a311258b40d3_1778052946,-10657.006,38688.37,354.99066,Armour Chest,Armor_Medium,20.0,Custom,,{}
+SceneComponent,Loot_ArmorCrate_UREL_01a_Spawner_C,Loot_ArmorCrate_UREL_01a_Spawner_C_UAID_D843AE1A93E5820F03_1685268750,35936.16,-22462.156,-4757.219,Imperial Armoury,Armor_Gold,70.0,Custom,,"{""keyed"": ""ID_Key_Gold""}"
+SceneComponent,Loot_ArmorCrate_UREL_01a_Spawner_C,Loot_ArmorCrate_UREL_01a_Spawner_C_UAID_D843AE1A93E5830F03_1347809035,11505.921,30070.68,-1723.559,Imperial Armoury,Armor_Gold,50.0,Blueprint,,"{""keyed"": ""ID_Key_Gold""}"
 SceneComponent,Loot_ArmorCrate_UREL_02a_Spawner_C,Loot_ArmorCrate_UREL_02a_Spawner_C_UAID_04D9F5F93AD511A102_fee95617eaee0162_2108619277,42064.797,-18393.0,-6657.8125,Reinforced Armour Chest,Armor_UREL,50.0,Blueprint,,{}
 SceneComponent,Loot_ArmorCrate_UREL_02a_Spawner_C,Loot_ArmorCrate_UREL_02a_Spawner_C_UAID_581CF8B72315D09C02_d2b622e41626617e_1625099280,43698.38,-18248.443,-7923.1616,Reinforced Armour Chest,Armor_UREL,50.0,Blueprint,,{}
+SceneComponent,Loot_ArmorCrate_UREL_02a_Spawner_C,Loot_ArmorCrate_UREL_02a_Spawner_C_UAID_D843AE1A93E5830F03_1581660058,4480.456,10209.328,-1754.6188,Reinforced Armour Chest,Armor_UREL,50.0,Blueprint,,{}
+SceneComponent,Loot_ArmorCrate_UREL_02a_Spawner_C,Loot_ArmorCrate_UREL_02a_Spawner_C_UAID_D843AE1A93E5BD0F03_1875016952,-11045.791,40702.977,-193.47134,Reinforced Armour Chest,Armor_UREL,50.0,Blueprint,,{}
+SceneComponent,Loot_ArmorCrate_UREL_02a_Spawner_C,Loot_ArmorCrate_UREL_02a_Spawner_C_UAID_D843AE1A93E5BD0F03_1953674001,19107.69,-2675.2,-756.91296,Reinforced Armour Chest,Armor_UREL,50.0,Blueprint,,{}
+SceneComponent,Loot_ArmorCrate_UREL_02a_Spawner_C,Loot_ArmorCrate_UREL_02a_Spawner_C_UAID_D843AE1A93E5BE0F03_1578671974,25754.832,18837.834,-2591.3474,Reinforced Armour Chest,Armor_UREL,100.0,Custom,,{}
+SceneComponent,Loot_ArmorCrate_UREL_02a_Spawner_C,Loot_ArmorCrate_UREL_02a_Spawner_C_UAID_D843AE1A93E5C10F03_1078182002,16216.015,34310.86,-2125.7786,Reinforced Armour Chest,Armor_UREL,50.0,Blueprint,,{}
+SceneComponent,Loot_ArmorCrate_UREL_02a_Spawner_C,Loot_ArmorCrate_UREL_02a_Spawner_C_UAID_D843AE1A93E5C10F03_1174255172,-27617.62,12878.582,-870.8838,Reinforced Armour Chest,Armor_UREL,50.0,Blueprint,,{}
 SceneComponent,Loot_AshPile_01a_Spawner_C,Loot_AshPile_01a_Spawner_C_UAID_00FF8EFC2BEF5F8202_2fa6262d75ac1966_1532847739,40420.824,17002.734,-2093.8218,Pile of Ash,AshPile,50.0,Blueprint,,{}
 SceneComponent,Loot_AshPile_01a_Spawner_C,Loot_AshPile_01a_Spawner_C_UAID_046874882494DD9A02_129128160f00dfd4_1638926124,39933.594,15406.176,-2165.0483,Pile of Ash,AshPile,50.0,Blueprint,,{}
 SceneComponent,Loot_AshPile_01a_Spawner_C,Loot_AshPile_01a_Spawner_C_UAID_046874882494DD9A02_129128160f00dfd4_1638940131,39992.344,15160.005,-2150.6047,Pile of Ash,AshPile,50.0,Blueprint,,{}
@@ -2008,6 +2026,7 @@ SceneComponent,Loot_BullionBox_01a_Spawner_C,Loot_BullionBox_01a_Spawner_C_UAID_
 SceneComponent,Loot_BullionBox_01a_Spawner_C,Loot_BullionBox_01a_Spawner_C_UAID_D843AE1A93E5939302_143482fa8e70245c_1488719093,-9450.102,-6290.2134,-1968.3438,Bullion Box,BullionBox,50.0,Blueprint,,{}
 SceneComponent,Loot_BullionBox_01a_Spawner_C,Loot_BullionBox_01a_Spawner_C_UAID_D843AE1A93E5977D02_31b34140d09411f6_2146670368,-18448.473,44303.758,611.70184,Bullion Box,BullionBox,50.0,Blueprint,,{}
 SceneComponent,Loot_BullionBox_01a_Spawner_C,Loot_BullionBox_01a_Spawner_C_UAID_D843AE1A93E5977D02_85570c7134ea172a_2146670368,-3475.1619,16570.281,-1735.5029,Bullion Box,BullionBox,50.0,Blueprint,,{}
+SceneComponent,Loot_BullionBox_01a_Spawner_C,Loot_BullionBox_01a_Spawner_C_UAID_D843AE1A93E5BE0F03_1578677978,25117.502,18809.371,-2317.6409,Bullion Box,BullionBox,50.0,Blueprint,,{}
 SceneComponent,Loot_BullionBox_01a_Spawner_C,Loot_BullionBox_01a_Spawner_C_UAID_D843AE1A93E5DB7902_b672bb6c668a37ab_1480717035,-17103.756,39940.24,2476.626,Bullion Box,BullionBox,50.0,Blueprint,,{}
 SceneComponent,Loot_BullionBox_01a_Spawner_C,Loot_BullionBox_01a_Spawner_C_UAID_D843AE1A93E5DD7902_75f24b53c5c4d0ce_1457387387,-17387.152,38875.06,2527.8745,Bullion Box,BullionBox,5.0,Custom,,{}
 SceneComponent,Loot_BullionBox_01a_Spawner_C,Loot_BullionBox_01a_Spawner_C_UAID_D843AE1A93E5DF7902_0b2b7ca065924e7c_1784564091,48375.28,5393.839,-912.4002,Bullion Box,BullionBox,50.0,Blueprint,,{}
@@ -2813,6 +2832,8 @@ SceneComponent,Loot_FlourSack_01_Spawner_C,UNP_Loot_FlourSack_06_75f24b53c5c4d0c
 SceneComponent,Loot_Guillotine_01a_C,Loot_Guillotine_01a_C_68e0512c24d92e8f_1,16860.068,19254.791,-1838.8217,,,,,,{}
 SceneComponent,Loot_Horn_01a_Spawner_C,Loot_Horn_01a_Spawner_C_UAID_04687488249400B902_4980766c61eef4cd_1705134073,-3610.293,10796.257,-1380.3928,Horn Case,Generic_Global_Medium,25.0,Blueprint,,{}
 SceneComponent,Loot_Horn_01a_Spawner_C,Loot_Horn_01a_Spawner_C_UAID_04687488249400B902_4980766c61eef4cd_1720887499,-4810.665,11501.951,-1375.954,Horn Case,Generic_Global_Medium,25.0,Blueprint,,{}
+SceneComponent,Loot_ImperialArsenal_01a_Spawner_C,Loot_ImperialArsenal_01a_Spawner_C_UAID_D843AE1A93E5710F03_b672bb6c668a37ab_2138895708,-17971.422,40195.27,2966.6624,Imperial Arsenal,Weapon_ImperialArsenal,50.0,Blueprint,,"{""keyed"": ""ID_Key_Gold""}"
+SceneComponent,Loot_ImperialArsenal_01a_Spawner_C,Loot_ImperialArsenal_01a_Spawner_C_UAID_D843AE1A93E5720F03_fee95617eaee0162_1703926420,40055.76,-18230.121,-7893.3,Imperial Arsenal,Weapon_ImperialArsenal,70.0,Custom,,"{""keyed"": ""ID_Key_Gold""}"
 SceneComponent,Loot_JewelleryTin_Medium_01a_Spawner_C,Loot_JewelleryTin_Medium_01a_Spawner_C_UAID_00FF8EFC2BEFDC7402_1c01bf7b401000ca_1372649031,-4406.2554,44734.22,-444.12238,Jewellery Box,BullionBox,10.0,Blueprint,,{}
 SceneComponent,Loot_JewelleryTin_Medium_01a_Spawner_C,Loot_JewelleryTin_Medium_01a_Spawner_C_UAID_00FF8EFC2BEFDC7402_34524a75c16023c3_1372649031,-26901.074,40515.83,281.4527,Jewellery Box,BullionBox,10.0,Blueprint,,{}
 SceneComponent,Loot_JewelleryTin_Medium_01a_Spawner_C,Loot_JewelleryTin_Medium_01a_Spawner_C_UAID_00FF8EFC2BEFDC7402_4b0eede8f74eeabe_1372649031,46225.438,-7182.4546,202.2794,Jewellery Box,BullionBox,10.0,Blueprint,,{}
@@ -2842,7 +2863,6 @@ SceneComponent,Loot_JewelleryTin_Medium_01a_Spawner_C,Loot_JewelleryTin_Medium_0
 SceneComponent,Loot_JewelleryTin_Medium_01a_Spawner_C,Loot_JewelleryTin_Medium_01a_Spawner_C_UAID_581CF8B723153E8F02_d2b622e41626617e_1951858887,45717.344,-17416.418,-5290.538,Jewellery Box,BullionBox,10.0,Blueprint,,{}
 SceneComponent,Loot_JewelleryTin_Medium_01a_Spawner_C,Loot_JewelleryTin_Medium_01a_Spawner_C_UAID_581CF8B72315648D02_458a0a47b52aac31_2033645158,42033.008,-16075.287,-6200.4263,Jewellery Box,BullionBox,10.0,Blueprint,,{}
 SceneComponent,Loot_JewelleryTin_Medium_01a_Spawner_C,Loot_JewelleryTin_Medium_01a_Spawner_C_UAID_581CF8B72315648D02_c93707b1a66009af_2033645158,38097.344,-17712.127,-8010.3022,Jewellery Box,BullionBox,10.0,Blueprint,,{}
-SceneComponent,Loot_JewelleryTin_Medium_01a_Spawner_C,Loot_JewelleryTin_Medium_01a_Spawner_C_UAID_581CF8B72315678D02_289b204959a58d51_1341517762,36696.145,-16278.846,-8029.6743,Jewellery Box,BullionBox,10.0,Blueprint,,{}
 SceneComponent,Loot_JewelleryTin_Medium_01a_Spawner_C,Loot_JewelleryTin_Medium_01a_Spawner_C_UAID_581CF8B723157C8602_297b636c1481f881_1902842235,33785.84,-12020.421,-4236.051,Jewellery Box,BullionBox,10.0,Blueprint,,{}
 SceneComponent,Loot_JewelleryTin_Medium_01a_Spawner_C,Loot_JewelleryTin_Medium_01a_Spawner_C_UAID_581CF8B723157C8602_adcabc3b77726472_1902842235,36937.496,-18639.535,-4656.133,Jewellery Box,BullionBox,10.0,Blueprint,,{}
 SceneComponent,Loot_JewelleryTin_Medium_01a_Spawner_C,Loot_JewelleryTin_Medium_01a_Spawner_C_UAID_581CF8B72315E85202_0c42b2381b479eb1_1979797730,8820.887,17945.092,-1435.4723,Jewellery Box,BullionBox,10.0,Blueprint,,{}
@@ -2898,6 +2918,16 @@ SceneComponent,Loot_LedgerDesk_Medium_02a_Spawner_C,Loot_LedgerDesk_Medium_02a_S
 SceneComponent,Loot_LedgerDesk_Medium_02a_Spawner_C,Loot_LedgerDesk_Medium_02a_Spawner_C_UAID_0468748824944E8902_4481ef720ae1ae21_1244087127,-10172.632,-7348.517,-981.3027,Ledger Desk,Ledger,,,,"{""keyed"": ""ID_Key_Bronze""}"
 SceneComponent,Loot_LedgerDesk_Medium_02a_Spawner_C,Loot_LedgerDesk_Medium_02a_Spawner_C_UAID_046874882494829A02_68e0512c24d92e8f_1230549562,13531.214,19657.441,-1636.5526,Ledger Desk,Ledger,,,,"{""keyed"": ""ID_Key_Bronze""}"
 SceneComponent,Loot_LedgerDesk_Medium_02a_Spawner_C,Loot_LedgerDesk_Medium_02a_Spawner_C_UAID_046874882494B4B302_75f24b53c5c4d0ce_1280786678,-18139.828,40256.91,2041.6383,Ledger Desk,Ledger,,,,"{""keyed"": ""ID_Key_Bronze""}"
+SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_10FFE03E321CCD0F03_1218592368,-2848.7034,14387.807,-1504.6571,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
+SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_10FFE03E321CCD0F03_1283131374,8561.075,18761.125,-1886.6802,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
+SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_10FFE03E321CCD0F03_1333664380,-5741.9575,13182.437,-1719.8186,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
+SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_10FFE03E321CCD0F03_1431586386,-10895.745,-5811.7124,-1856.725,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
+SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_10FFE03E321CCD0F03_1561166392,18037.336,-4548.486,-699.3709,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
+SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_10FFE03E321CCD0F03_1697095398,25909.402,45042.645,-1678.8522,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
+SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_10FFE03E321CCD0F03_1769177404,23688.832,46060.508,-1719.9697,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
+SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_10FFE03E321CCD0F03_1884189851,10667.09,41136.31,-1535.6556,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
+SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_10FFE03E321CCD0F03_1923754857,-11019.005,43441.844,-30.762346,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
+SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_10FFE03E321CCD0F03_1961956863,-17334.062,40075.836,2152.6,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
 SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_D843AE1A93E56FF402_1499474917,-4221.2886,11362.434,-1461.6075,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
 SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_D843AE1A93E56FF402_1591383922,15493.309,19400.135,-1540.9186,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
 SceneComponent,Loot_MannequinTrunk_01a_Spawner_C,Loot_MannequinTrunk_01a_Spawner_C_UAID_D843AE1A93E56FF402_1673336928,24952.695,45134.992,-1703.16,Tailor's Trunk,MannequinTrunk,50.0,Blueprint,,{}
@@ -2946,6 +2976,7 @@ SceneComponent,Loot_MeleeWeaponCrate_REL_01a_Spawner_C,Loot_WeaponCrate_01a_C_UA
 SceneComponent,Loot_MeleeWeaponCrate_REL_01a_Spawner_C,Loot_WeaponCrate_01a_C_UAID_046874882494FE9802_e515a311258b40d3_1769083600,-10550.4375,39077.258,-139.11328,Reinforced Melee Weapon Chest,Weapon_Melee_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_MeleeWeaponCrate_REL_01a_Unlocked_Spawner_C,Loot_MeleeWeaponCrate_REL_01a_Spawner_C_UAID_04D9F5F93AD57B3302_46788bd73785bd52_1372747076,36533.27,-15078.384,-7331.9697,Reinforced Melee Weapon Chest,Weapon_Melee_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_MeleeWeaponCrate_REL_01a_Unlocked_Spawner_C,Loot_MeleeWeaponCrate_REL_01a_Unlocked_Spawner_C_UAID_581CF8B72315488902_668bffaf429d00f2_1984488454,36104.562,-22051.816,-4759.8506,Reinforced Melee Weapon Chest,Weapon_Melee_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
+SceneComponent,Loot_MeleeWeaponCrate_REL_01a_Unlocked_Spawner_C,Loot_MeleeWeaponCrate_REL_01a_Unlocked_Spawner_C_UAID_D843AE1A93E5BE0F03_1578674976,25573.277,18556.629,-2319.5256,Reinforced Melee Weapon Chest,Weapon_Melee_REL,100.0,Custom,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_MeleeWeaponCrate_REL_01a_Unlocked_Spawner_C,Loot_WeaponCrate_01a_C_UAID_04687488249400B902_4980766c61eef4cd_1706021088,-5432.1577,10575.405,-1480.1803,Reinforced Melee Weapon Chest,Weapon_Melee_REL,25.0,Custom,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_MeleeWeaponCrate_REL_01a_Unlocked_Spawner_C,Loot_WeaponCrate_01a_C_UAID_0468748824944E8902_4481ef720ae1ae21_1223650372,-9068.375,-6247.942,-1918.5114,Reinforced Melee Weapon Chest,Weapon_Melee_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_MeleeWeaponCrate_REL_01a_Unlocked_Spawner_C,Loot_WeaponCrate_01a_C_UAID_0468748824945BB902_11158c6f7229cdc0_1720579299,4297.7695,10385.342,-1709.646,Reinforced Melee Weapon Chest,Weapon_Melee_REL,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
@@ -2972,6 +3003,16 @@ SceneComponent,Loot_OpiumBox_01a_Spawner_C,Loot_OpiumBox_01a_Spawner_C_UAID_0468
 SceneComponent,Loot_OpiumBox_01a_Spawner_C,Loot_OpiumBox_01a_Spawner_C_UAID_581CF8B723152F9002_d2b622e41626617e_2074714815,42334.445,-16583.65,-4807.4727,Jewellery Box,ValuablesBox,50.0,Blueprint,,{}
 SceneComponent,Loot_OpiumBox_01a_Spawner_C,Loot_OpiumBox_01a_Spawner_C_UAID_581CF8B72315A68D02_289b204959a58d51_1600309845,36602.06,-18544.559,-7750.153,Jewellery Box,ValuablesBox,50.0,Blueprint,,{}
 SceneComponent,Loot_OpiumBox_01a_Spawner_C,Loot_OpiumBox_01a_Spawner_C_UAID_D843AE1A93E5A37D02_68479541b25a7529_1925758731,24942.93,44092.277,-2443.0403,Jewellery Box,ValuablesBox,50.0,Blueprint,,{}
+SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_10FFE03E321CCC0F03_1368546633,-12311.459,39397.355,-188.49496,Powder Locker,PowderLocker,50.0,Blueprint,,{}
+SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_10FFE03E321CCC0F03_1411318639,-19225.854,44698.516,344.8802,Powder Locker,PowderLocker,50.0,Blueprint,,{}
+SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_10FFE03E321CCC0F03_1779192144,-28777.094,10903.922,-1308.3059,Powder Locker,PowderLocker,50.0,Blueprint,,{}
+SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_10FFE03E321CCC0F03_1811033150,-11168.728,-7709.8174,-1969.1666,Powder Locker,PowderLocker,50.0,Blueprint,,{}
+SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_10FFE03E321CCC0F03_1845970156,-4664.1353,13277.8545,-1997.7614,Powder Locker,PowderLocker,50.0,Blueprint,,{}
+SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_10FFE03E321CCC0F03_1891119162,41306.11,45893.727,-2189.0984,Powder Locker,PowderLocker,50.0,Blueprint,,{}
+SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_10FFE03E321CCC0F03_1913427168,26295.266,47143.082,-1765.7625,Powder Locker,PowderLocker,50.0,Blueprint,,{}
+SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_10FFE03E321CCC0F03_1953312174,26203.111,16219.281,-2594.4019,Powder Locker,PowderLocker,50.0,Blueprint,,{}
+SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_10FFE03E321CCC0F03_1989715180,10690.704,29845.627,-1910.3622,Powder Locker,PowderLocker,50.0,Blueprint,,{}
+SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_10FFE03E321CCC0F03_2053791186,13329.663,18625.24,-1991.0515,Powder Locker,PowderLocker,50.0,Blueprint,,{}
 SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_D843AE1A93E550E502_1796597687,-11608.377,42752.906,-180.85155,Powder Locker,PowderLocker,50.0,Blueprint,,{}
 SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_D843AE1A93E551E502_1419042886,40920.16,14709.928,-2160.6384,Powder Locker,PowderLocker,50.0,Blueprint,,{}
 SceneComponent,Loot_PowderLocker_01a_Spawner_C,Loot_PowderLocker_01a_Spawner_C_UAID_D843AE1A93E5A5E502_1141348294,-2292.3733,14216.694,-1981.8729,Powder Locker,PowderLocker,50.0,Blueprint,,{}
@@ -3010,6 +3051,16 @@ SceneComponent,Loot_SideTable_01a_Spawner_C,Loot_SideTable_01a_Spawner_C_6847954
 SceneComponent,Loot_SideTable_01a_Spawner_C,Loot_SideTable_01a_Spawner_C_68479541b25a7529_4,25213.35,44333.79,-1753.1151,Bottom Drawer,CivilianCupboard_Small,,,,{}
 SceneComponent,Loot_SideTable_01a_Spawner_C,Loot_SideTable_01a_Spawner_C_UAID_04D9F5F93AD5444102_4980766c61eef4cd_1118471941,-4908.578,10791.029,-1556.4905,Bottom Drawer,CivilianCupboard_Small,,,,{}
 SceneComponent,Loot_SideTable_01a_Spawner_C,Loot_SideTable_01a_Spawner_C_UAID_04D9F5F93AD5BD4902_0c42b2381b479eb1_1758226770,8763.751,18880.23,-1525.2777,Bottom Drawer,CivilianCupboard_Small,,,,{}
+SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_10FFE03E321CCD0F03_2008104869,-10831.283,40643.53,-188.52869,Slop Bin,SlopBin,50.0,Blueprint,,{}
+SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_10FFE03E321CCD0F03_2044727875,-11540.138,43700.2,-187.16162,Slop Bin,SlopBin,50.0,Blueprint,,{}
+SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_10FFE03E321CCD0F03_2060145881,-5534.552,11065.236,-1966.5884,Slop Bin,SlopBin,50.0,Blueprint,,{}
+SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_10FFE03E321CCD0F03_2115103887,-2517.7249,11188.625,-1964.9769,Slop Bin,SlopBin,50.0,Blueprint,,{}
+SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_10FFE03E321CCD0F03_2146227893,11977.285,21382.682,-1933.7091,Slop Bin,SlopBin,50.0,Blueprint,,{}
+SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_10FFE03E321CCE0F03_1099218075,15697.361,21861.064,-1999.5986,Slop Bin,SlopBin,50.0,Blueprint,,{}
+SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_10FFE03E321CCE0F03_1121154081,41124.62,14049.171,-2160.2668,Slop Bin,SlopBin,50.0,Blueprint,,{}
+SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_10FFE03E321CCE0F03_1165188087,10618.636,34114.48,-1859.378,Slop Bin,SlopBin,50.0,Blueprint,,{}
+SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_10FFE03E321CCE0F03_1193303093,-9427.187,-6843.1987,-980.15155,Slop Bin,SlopBin,50.0,Blueprint,,{}
+SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_10FFE03E321CCE0F03_1240968099,-26809.002,11665.738,-1312.8391,Slop Bin,SlopBin,50.0,Blueprint,,{}
 SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_D843AE1A93E550E502_1715490682,-5473.428,10889.2,-1875.8716,Slop Bin,SlopBin,50.0,Blueprint,,{}
 SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_D843AE1A93E551E502_1242532874,12633.063,19557.223,-1898.6892,Slop Bin,SlopBin,50.0,Blueprint,,{}
 SceneComponent,Loot_SlopBin_01a_Spawner_C,Loot_SlopBin_01a_Spawner_C_UAID_D843AE1A93E551E502_1362082880,25038.242,44446.105,-2607.9702,Slop Bin,SlopBin,50.0,Blueprint,,{}
@@ -3037,13 +3088,13 @@ SceneComponent,Loot_StrongboxMedium_01a_Spawner_C,Loot_StrongboxMedium_01a_Spawn
 SceneComponent,Loot_StrongboxMedium_01a_Spawner_C,Loot_Strongbox_Large_01a_Spawner_C_UAID_0468748824944E8902_4481ef720ae1ae21_1237272924,-9142.216,-5698.576,-1968.9241,Strongbox,Chest_Valuable_Medium,50.0,Blueprint,,{}
 SceneComponent,Loot_StrongboxMedium_01a_Spawner_C,Loot_Strongbox_Large_01a_Spawner_C_UAID_581CF8B72315059802_46788bd73785bd52_1339960632,35864.867,-15977.993,-4511.0728,Strongbox,Chest_Valuable_Medium,50.0,Blueprint,,{}
 SceneComponent,Loot_StrongboxMedium_01a_Spawner_C,Loot_Strongbox_Large_01a_Spawner_C_UAID_581CF8B72315459A02_fd9254d4c43048e0_2011299721,47620.28,-16628.85,-6156.884,Strongbox,Chest_Valuable_Medium,50.0,Blueprint,,{}
-SceneComponent,Loot_StrongboxSmall_01a_Locked_Spawner_C,Loot_StrongboxSmall_01a_Spawner_C_7e945ee4210d475d_0,48888.832,5248.5615,-646.7701,Small Strongbox,Chest_Valuable_Small,50.0,Blueprint,,"{""keyed"": ""ID_Key_Bronze""}"
-SceneComponent,Loot_StrongboxSmall_01a_Locked_Spawner_C,Loot_StrongboxSmall_01a_Spawner_C_8d74ee310e6406d5_0,25652.533,18760.709,-2320.5276,Small Strongbox,Chest_Valuable_Small,50.0,Blueprint,,"{""keyed"": ""ID_Key_Bronze""}"
 SceneComponent,Loot_StrongboxSmall_01a_Spawner_Open_C,Loot_StrongboxSmall_01a_Locked_Spawner_C_UAID_581CF8B723152F9002_d2b622e41626617e_2016699809,39944.562,-18321.57,-5348.687,Small Strongbox,Chest_Valuable_Small,50.0,Blueprint,,{}
 SceneComponent,Loot_StrongboxSmall_01a_Spawner_Open_C,Loot_StrongboxSmall_01a_Locked_Spawner_C_UAID_581CF8B72315358F02_d2b622e41626617e_1422175668,35722.85,-16090.27,-5672.273,Small Strongbox,Chest_Valuable_Small,50.0,Blueprint,,{}
 SceneComponent,Loot_StrongboxSmall_01a_Spawner_Open_C,Loot_StrongboxSmall_01a_Locked_Spawner_C_UAID_581CF8B72315F18202_451b1d6fea101154_1264384607,35151.387,-12498.729,-3163.531,Small Strongbox,Chest_Valuable_Small,50.0,Blueprint,,{}
 SceneComponent,Loot_StrongboxSmall_01a_Spawner_Open_C,Loot_StrongboxSmall_01a_Locked_Spawner_C_UAID_581CF8B72315F18202_58ed27a752adb11f_1264384607,39267.812,-15700.596,-4501.4653,Small Strongbox,Chest_Valuable_Small,50.0,Blueprint,,{}
 SceneComponent,Loot_StrongboxSmall_01a_Spawner_Open_C,Loot_StrongboxSmall_01a_Locked_Spawner_C_UAID_581CF8B72315F18202_668bffaf429d00f2_1264384607,36707.91,-21809.41,-4757.7646,Small Strongbox,Chest_Valuable_Small,50.0,Blueprint,,{}
+SceneComponent,Loot_StrongboxSmall_01a_Spawner_Open_C,Loot_StrongboxSmall_01a_Spawner_C_7e945ee4210d475d_0,48888.832,5248.5615,-646.7701,Small Strongbox,Chest_Valuable_Small,50.0,Blueprint,,{}
+SceneComponent,Loot_StrongboxSmall_01a_Spawner_Open_C,Loot_StrongboxSmall_01a_Spawner_C_8d74ee310e6406d5_0,25652.533,18760.709,-2320.5276,Small Strongbox,Chest_Valuable_Small,50.0,Blueprint,,{}
 SceneComponent,Loot_StrongboxSmall_01a_Spawner_Open_C,Loot_StrongboxSmall_01a_Spawner_C_UAID_04D9F5F93AD57A3302_46788bd73785bd52_1577423852,37167.598,-15277.497,-7421.6104,Small Strongbox,Chest_Valuable_Small,50.0,Blueprint,,{}
 SceneComponent,Loot_StrongboxSmall_01a_Spawner_Open_C,Loot_StrongboxSmall_01a_Spawner_Open_C_UAID_04D9F5F93AD5FB8602_48fc168e6384f634_1623929594,39391.77,-11765.613,-3564.1938,Small Strongbox,Chest_Valuable_Small,50.0,Blueprint,,{}
 SceneComponent,Loot_StrongboxSmall_01a_Spawner_Open_C,Loot_StrongboxSmall_01a_Spawner_Open_C_UAID_581CF8B72315198C02_9e8da11e2d3b4773_1148794095,43149.28,-23536.057,-3279.883,Small Strongbox,Chest_Valuable_Small,50.0,Blueprint,,{}
@@ -3062,6 +3113,16 @@ SceneComponent,Loot_Strongbox_Large_01a_Unlocked_Spawner_C,Loot_Strongbox_Large_
 SceneComponent,Loot_Strongbox_Large_01a_Unlocked_Spawner_C,Loot_Strongbox_Large_01a_Unlocked_Spawner_C_UAID_581CF8B723155E8702_d2b622e41626617e_1216705229,40033.55,-20759.062,-4961.177,Large Strongbox,Chest_Valuable_Large,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_Strongbox_Large_01a_Unlocked_Spawner_C,Loot_Strongbox_Large_01a_Unlocked_Spawner_C_UAID_581CF8B72315838B02_abfa6e52c4152467_1133916622,37545.105,-19843.904,-7808.17,Large Strongbox,Chest_Valuable_Large,50.0,Blueprint,,"{""keyed"": ""ID_Key_Silver""}"
 SceneComponent,Loot_Stump_01a_C,Loot_Stump_01a_C_UAID_04D9F5F93AD5B13E02_11158c6f7229cdc0_1262539857,4337.863,12731.709,-2337.5864,Rotten Stump,Generic_Global_Medium,,,,{}
+SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_10FFE03E321CCE0F03_1302389105,-27985.396,13500.127,-1141.8677,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
+SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_10FFE03E321CCE0F03_1318070111,-25601.842,-4077.1401,-1429.983,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
+SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_10FFE03E321CCE0F03_1341553117,20771.094,-5573.6123,-709.8099,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
+SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_10FFE03E321CCE0F03_1410654469,26793.707,46775.285,-1676.7576,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
+SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_10FFE03E321CCE0F03_1424675475,24185.691,15718.704,-2537.9111,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
+SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_10FFE03E321CCE0F03_1442868481,40271.812,16020.156,-2070.1753,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
+SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_10FFE03E321CCE0F03_1469923487,39400.49,16750.191,-2067.213,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
+SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_10FFE03E321CCE0F03_1495763493,-4401.4976,13470.344,-1873.2719,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
+SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_10FFE03E321CCE0F03_1522741499,8316.808,20015.672,-1383.8582,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
+SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_10FFE03E321CCE0F03_1556614505,-9502.49,39661.2,-136.38812,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
 SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_D843AE1A93E550E502_1622818677,-2830.9631,14892.07,-1544.9117,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
 SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_D843AE1A93E550E502_1930615692,12114.612,19248.16,-1347.868,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
 SceneComponent,Loot_TinkerCase_01a_Spawner_C,Loot_TinkerCase_01a_Spawner_C_UAID_D843AE1A93E551E502_1802737892,40450.414,16740.39,-1560.7736,Tinker's Case,TinkerCase,50.0,Blueprint,,{}
@@ -3196,6 +3257,7 @@ StaticMeshComponent,Actor,Actor_UAID_D843AE1A93E58A5202_a8a1d66a6d89b1d2_1151383
 StaticMeshComponent,Actor,Actor_UAID_D843AE1A93E58A5202_a8e1c65d57b4c3b9_1130343077,-27608.875,25003.988,-314.59256,,,,,,"{""visible"": false}"
 StaticMeshComponent,Actor,Actor_UAID_D843AE1A93E58A5202_aa1d8ab246ca3517_1130343077,-8934.152,2225.5022,-1974.3789,,,,,,"{""visible"": false}"
 StaticMeshComponent,Actor,Actor_UAID_D843AE1A93E58A5202_ad793eb08b2d4699_1130343077,16018.705,9668.42,-1633.7998,,,,,,"{""visible"": false}"
+StaticMeshComponent,Actor,Actor_UAID_D843AE1A93E58A5202_aec7843b54aa5dec_1151383084,40124.992,-17975.533,-7787.2554,,,,,,"{""visible"": false}"
 StaticMeshComponent,Actor,Actor_UAID_D843AE1A93E58A5202_b4d8823d64877c1f_1130343077,22862.67,5229.8213,-1052.4937,,,,,,"{""visible"": false}"
 StaticMeshComponent,Actor,Actor_UAID_D843AE1A93E58A5202_b895ff53c443934e_1130343077,15694.065,33109.523,-1980.9764,,,,,,"{""visible"": false}"
 StaticMeshComponent,Actor,Actor_UAID_D843AE1A93E58A5202_c05a7f97c07d044f_1130343077,-1229.5745,12731.9375,-1785.5476,,,,,,"{""visible"": false}"
@@ -3234,25 +3296,32 @@ StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E51BD902_1722049980,-12769.
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E51BD902_1883684981,-9819.254,38521.367,-119.041405,,LIT_Loose_Ammo,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E51BD902_2067741987,-5162.289,10643.926,-1437.0981,,LIT_Loose_Ammo,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E51CD902_1646547418,36679.977,-15189.6875,-7425.0254,,LIT_Loose_Ammo,,,,{}
+StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5301503_1188859161,19696.814,-1888.3739,-867.94574,,LIT_BishopsRebuke_Loose,,,,{}
+StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5301503_1616263449,36700.133,-16285.722,-8027.0796,,LIT_SterlingRebuke_Loose,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E547D102_143482fa8e70245c_1778493023,-9191.562,-5809.5474,-1859.2766,,ID_Lore_Rare_Note13,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5498902_0c42b2381b479eb1_1192751061,8773.128,18857.182,-1445.0819,,LIT_Loose_MediumItems,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5688602_4980766c61eef4cd_1090854612,-5124.2153,10658.917,-1438.2922,,LIT_Loose_Valuables,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E571D202_1598555895,35438.04,36882.812,-1327.4308,,LIT_Loose_Medicine,,,,{}
+StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5810F03_fee95617eaee0162_1953609305,42588.02,-18041.844,-5639.294,,LIT_Keys_M01_Dungeon,,,,{}
+StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5830F03_1680091296,9846.047,30698.59,-1810.7428,,LIT_Loose_Valuables,,,,{}
+StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5830F03_1716936297,9777.908,30690.25,-1810.7428,,LIT_Loose_MediumItems,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E595A502_1171483884,15755.137,21744.912,-1907.8713,,LIT_AppleRecipe_Common_Loose,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E595A502_1933366885,9950.794,31271.002,-1746.1405,,LIT_MaceRecipe_Uncommon_Loose,,,,{}
+StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5961303_fee95617eaee0162_2077071973,40488.883,-20871.766,-5134.6265,,LIT_M01_Dungeon_Figurine_02,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E596A502_1326816062,-10983.286,38594.04,422.76852,,LIT_AusterRecipe_Uncommon_Loose,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E59FCF02_8060a7a068a2c590_2115475218,43857.496,-23497.94,-3199.4006,,LIT_Loose_ChestArmour_All,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5A3CF02_1833610537,40263.51,16023.586,-1614.1818,,LIT_SpearRecipe_Rare_Loose,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5A9D502_2132775469,42445.25,-17918.467,-5636.475,,LIT_Basilisk_Loose,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5AACF02_1902975741,-18793.334,39331.957,933.3598,,LIT_FreshBaguetteRecipe_Uncommon_Loose,,,,{}
-StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5AAD502_1805783901,39296.684,-3215.2664,-1192.045,,LIT_BruteFemur_Loose,,,,{}
+StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5AAD502_1805783901,39305.78,-3220.8376,-1189.1506,,LIT_Loose_Valuables,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5AECF02_1996414450,18391.842,-5102.4277,-655.9004,,LIT_BloodbagRecipe_Uncommon_Loose,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5AFCF02_1225995627,9206.941,18029.146,-1425.7683,,LIT_MurielsBoxRecipe_Uncommon_Loose,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5B8D402_1206950769,19525.254,-4235.519,-620.0574,,LIT_PadresReply_Loose,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5B8D402_1947616770,11743.491,19121.262,-1377.2091,,LIT_ItalianStandard_Loose,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5B9D402_1887577165,-18853.223,39171.02,1725.8955,,LIT_PrussianEagle_Loose,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5BAD402_1128679708,-16971.303,39319.32,2566.166,,LIT_Schlag_Loose,,,,{}
-StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5BAD402_1838750733,15178.715,22815.172,-1515.1936,,LIT_Highlander_Loose,,,,{}
+StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5BE0F03_1578665972,25778.45,18396.373,-2479.7852,,LIT_Loose_MediumItems,,,,{}
+StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5BE0F03_1578668973,25700.04,18895.299,-2491.9336,,LIT_Loose_MediumItems,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5CBD802_1763238114,25642.61,44375.188,-2599.8193,,LIT_Loose_ShortSword,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5CBD802_1763241115,25713.797,44425.254,-2607.7444,,LIT_Loose_Schlag,,,,{}
 StaticMeshComponent,LootNode,LootNode_UAID_D843AE1A93E5CC7F02_46788bd73785bd52_1703129891,36776.973,-15308.939,-7339.134,,LIT_Loose_Jager,,,,{}
@@ -3807,4 +3876,7 @@ StaticMeshComponent,StaticMeshActor,StaticMeshActor_776,42893.715,39197.16,-2052
 StaticMeshComponent,StaticMeshActor,StaticMeshActor_803,33233.26,34217.785,-1176.8545,,,,,,{}
 StaticMeshComponent,StaticMeshActor,StaticMeshActor_818,39229.883,20200.965,-1895.7589,,,,,,{}
 StaticMeshComponent,StaticMeshActor,StaticMeshActor_860,47466.188,7167.7207,-878.01917,,,,,,{}
+StaticMeshComponent,StaticMeshActor,StaticMeshActor_UAID_10FFE0F0DC0EB41103_2015556834,67577.96,22576.49,-2077.5894,,,,,,{}
 StaticMeshComponent,StaticMeshActor,StaticMeshActor_UAID_50EBF6D2996917A802_60e189acded2d404_2035121977,730317.0,175674.0,427411.0,,,,,,{}
+StaticMeshComponent,StaticMeshActor,StaticMeshActor_UAID_AC361BEF6594071203_1102608754,67577.96,-74316.41,-2439.271,,,,,,{}
+StaticMeshComponent,StaticMeshActor,StaticMeshActor_UAID_AC361BEF6594451203_1248127848,13878.188,32081.014,-2291.1414,,,,,,{}

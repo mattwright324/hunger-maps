@@ -49,7 +49,7 @@ DA_AISpawner_Shambler,30.0,90.0,33.3333,BP_Shambler_03a_C,Shambler,Hunger_Shambl
 DA_AISpawner_Shambler,30.0,90.0,33.3333,BP_Shambler_02a_C,Shambler,Hunger_Shambler
 DA_AISpawner_Shambler,30.0,90.0,33.3333,BP_Shambler_01a_C,Shambler,Hunger_Shambler
 DA_AISpawner_RareFarmer,95.0,100.0,95.0000,Nothing,,
-DA_AISpawner_RareFarmer,5.0,100.0,5.0000,BP_Dreg_UniqueFarmer_C,Dreg,Hunger_DregFarmerUnique
+DA_AISpawner_RareFarmer,5.0,100.0,5.0000,BP_Dreg_UniqueFarmer_C,Farmhand,Hunger_DregFarmerUnique
 DA_AISpawner_Prison,50.0,110.0,45.4545,Nothing,,
 DA_AISpawner_Prison,20.0,110.0,18.1818,BP_Dreg_Parent_C,Dreg,Hunger_Dreg
 DA_AISpawner_Prison,15.0,110.0,13.6364,BP_Waif_Peasant_01a_C,Waif,Hunger_Waif
@@ -202,13 +202,14 @@ DA_AISpawner_HighClassCivilian,50.0,95.0,52.6316,Nothing,,
 DA_AISpawner_HighClassCivilian,22.0,95.0,23.1579,BP_Dreg_Noble_01b_C,Dreg,HighClassCiv_Small
 DA_AISpawner_HighClassCivilian,22.0,95.0,23.1579,BP_Dreg_Noble_01a_C,Dreg,HighClassCiv_Small
 DA_AISpawner_HighClassCivilian,1.0,95.0,1.0526,BP_Dreg_Noble_01c_C,Dreg,MedicalPhysicianDreg
-DA_AISpawner_Dregs,80.0,190.0,42.1053,Nothing,,
-DA_AISpawner_Dregs,25.0,190.0,13.1579,BP_Dreg_Peasant_02a_C,Dreg,Hunger_Dreg
-DA_AISpawner_Dregs,25.0,190.0,13.1579,BP_Dreg_Peasant_01a_C,Dreg,Hunger_Dreg
-DA_AISpawner_Dregs,25.0,190.0,13.1579,BP_Dreg_Military_01a_C,Dreg,Hunger_Dreg_Military
-DA_AISpawner_Dregs,15.0,190.0,7.8947,BP_Dreg_Peasant_01b_C,Dreg,Hunger_Dreg
-DA_AISpawner_Dregs,15.0,190.0,7.8947,BP_Dreg_Military_01b_C,Dreg,Hunger_Dreg_Military
-DA_AISpawner_Dregs,5.0,190.0,2.6316,BP_Dreg_Noble_01a_C,Dreg,HighClassCiv_Small
+DA_AISpawner_Dregs,80.0,190.0054,42.1041,Nothing,,
+DA_AISpawner_Dregs,25.0,190.0054,13.1575,BP_Dreg_Peasant_02a_C,Dreg,Hunger_Dreg
+DA_AISpawner_Dregs,25.0,190.0054,13.1575,BP_Dreg_Peasant_01a_C,Dreg,Hunger_Dreg
+DA_AISpawner_Dregs,25.0,190.0054,13.1575,BP_Dreg_Military_01a_C,Dreg,Hunger_Dreg_Military
+DA_AISpawner_Dregs,15.0,190.0054,7.8945,BP_Dreg_Peasant_01b_C,Dreg,Hunger_Dreg
+DA_AISpawner_Dregs,15.0,190.0054,7.8945,BP_Dreg_Military_01b_C,Dreg,Hunger_Dreg_Military
+DA_AISpawner_Dregs,5.0,190.0054,2.6315,BP_Dreg_Noble_01a_C,Dreg,HighClassCiv_Small
+DA_AISpawner_Dregs,0.0054,190.0054,0.0028,BP_Dreg_Mime_C,Mime,Hunger_MimeUnique
 DA_AISpawner_DregPhysician,90.0,100.0,90.0000,Nothing,,
 DA_AISpawner_DregPhysician,10.0,100.0,10.0000,BP_Dreg_Noble_01c_C,Dreg,MedicalPhysicianDreg
 DA_AISpawner_DregHorde,100.0,231.0,43.2900,Nothing,,
@@ -221,6 +222,14 @@ DA_AISpawner_DregHorde,15.0,231.0,6.4935,BP_Dreg_Grenadier_01a_C,Dreg,Hunger_Dre
 DA_AISpawner_DregHorde,5.0,231.0,2.1645,BP_Dreg_Noble_01b_C,Dreg,HighClassCiv_Small
 DA_AISpawner_DregHorde,5.0,231.0,2.1645,BP_Dreg_Noble_01a_C,Dreg,HighClassCiv_Small
 DA_AISpawner_DregHorde,1.0,231.0,0.4329,BP_Dreg_Noble_01c_C,Dreg,MedicalPhysicianDreg
+DA_AISpawner_DregElite,7.0,50.0,14.0000,BP_Shambler_Elite_03a_C,Iron Shambler,Hunger_Shambler_Elite
+DA_AISpawner_DregElite,7.0,50.0,14.0000,BP_Shambler_Elite_02a_C,Iron Shambler,Hunger_Shambler_Elite
+DA_AISpawner_DregElite,7.0,50.0,14.0000,BP_Shambler_Elite_01a_C,Iron Shambler,Hunger_Shambler_Elite
+DA_AISpawner_DregElite,7.0,50.0,14.0000,BP_Dreg_Elite_03a_C,Iron Dreg,Hunger_Dreg_Elite
+DA_AISpawner_DregElite,7.0,50.0,14.0000,BP_Dreg_Elite_02a_C,Iron Dreg,Hunger_Dreg_Elite
+DA_AISpawner_DregElite,7.0,50.0,14.0000,BP_Dreg_Elite_01a_C,Iron Dreg,Hunger_Dreg_Elite
+DA_AISpawner_DregElite,7.0,50.0,14.0000,BP_Bloat_Parent_C,Bloat,Hunger_Bloat
+DA_AISpawner_DregElite,1.0,50.0,2.0000,BP_Dreg_Noble_01c_C,Dreg,MedicalPhysicianDreg
 DA_AISpawner_DirigibleQuest,15.0,58.5,25.6410,BP_Waif_Peasant_01a_C,Waif,Hunger_Waif
 DA_AISpawner_DirigibleQuest,15.0,58.5,25.6410,BP_Dreg_Military_01b_C,Dreg,Hunger_Dreg_Military
 DA_AISpawner_DirigibleQuest,15.0,58.5,25.6410,BP_Dreg_Military_01a_C,Dreg,Hunger_Dreg_Military
@@ -240,19 +249,20 @@ DA_AISpawner_Civilian_NoBloat,3.5,169.0,2.0710,BP_Shambler_03a_C,Shambler,Hunger
 DA_AISpawner_Civilian_NoBloat,3.5,169.0,2.0710,BP_Shambler_02a_C,Shambler,Hunger_Shambler
 DA_AISpawner_Civilian_NoBloat,3.5,169.0,2.0710,BP_Shambler_01a_C,Shambler,Hunger_Shambler
 DA_AISpawner_Civilian_NoBloat,1.0,169.0,0.5917,BP_Dreg_Noble_01c_C,Dreg,MedicalPhysicianDreg
-DA_AISpawner_Civilian,65.0,176.5,36.8272,Nothing,,
-DA_AISpawner_Civilian,20.0,176.5,11.3314,BP_Dreg_Noble_01b_C,Dreg,HighClassCiv_Small
-DA_AISpawner_Civilian,20.0,176.5,11.3314,BP_Dreg_Noble_01a_C,Dreg,HighClassCiv_Small
-DA_AISpawner_Civilian,15.0,176.5,8.4986,BP_Dreg_Peasant_02a_C,Dreg,Hunger_Dreg
-DA_AISpawner_Civilian,15.0,176.5,8.4986,BP_Dreg_Peasant_01a_C,Dreg,Hunger_Dreg
-DA_AISpawner_Civilian,7.5,176.5,4.2493,BP_Waif_Peasant_01b_C,Waif,Hunger_Waif
-DA_AISpawner_Civilian,7.5,176.5,4.2493,BP_Waif_Peasant_01a_C,Waif,Hunger_Waif
-DA_AISpawner_Civilian,7.5,176.5,4.2493,BP_Waif_Noble_01a_C,Waif,Hunger_Waif
-DA_AISpawner_Civilian,7.5,176.5,4.2493,BP_Bloat_Parent_C,Bloat,Hunger_Bloat
-DA_AISpawner_Civilian,3.5,176.5,1.9830,BP_Shambler_03a_C,Shambler,Hunger_Shambler
-DA_AISpawner_Civilian,3.5,176.5,1.9830,BP_Shambler_02a_C,Shambler,Hunger_Shambler
-DA_AISpawner_Civilian,3.5,176.5,1.9830,BP_Shambler_01a_C,Shambler,Hunger_Shambler
-DA_AISpawner_Civilian,1.0,176.5,0.5666,BP_Dreg_Noble_01c_C,Dreg,MedicalPhysicianDreg
+DA_AISpawner_Civilian,65.0,176.505,36.8262,Nothing,,
+DA_AISpawner_Civilian,20.0,176.505,11.3311,BP_Dreg_Noble_01b_C,Dreg,HighClassCiv_Small
+DA_AISpawner_Civilian,20.0,176.505,11.3311,BP_Dreg_Noble_01a_C,Dreg,HighClassCiv_Small
+DA_AISpawner_Civilian,15.0,176.505,8.4983,BP_Dreg_Peasant_02a_C,Dreg,Hunger_Dreg
+DA_AISpawner_Civilian,15.0,176.505,8.4983,BP_Dreg_Peasant_01a_C,Dreg,Hunger_Dreg
+DA_AISpawner_Civilian,7.5,176.505,4.2492,BP_Waif_Peasant_01b_C,Waif,Hunger_Waif
+DA_AISpawner_Civilian,7.5,176.505,4.2492,BP_Waif_Peasant_01a_C,Waif,Hunger_Waif
+DA_AISpawner_Civilian,7.5,176.505,4.2492,BP_Waif_Noble_01a_C,Waif,Hunger_Waif
+DA_AISpawner_Civilian,7.5,176.505,4.2492,BP_Bloat_Parent_C,Bloat,Hunger_Bloat
+DA_AISpawner_Civilian,3.5,176.505,1.9829,BP_Shambler_03a_C,Shambler,Hunger_Shambler
+DA_AISpawner_Civilian,3.5,176.505,1.9829,BP_Shambler_02a_C,Shambler,Hunger_Shambler
+DA_AISpawner_Civilian,3.5,176.505,1.9829,BP_Shambler_01a_C,Shambler,Hunger_Shambler
+DA_AISpawner_Civilian,1.0,176.505,0.5666,BP_Dreg_Noble_01c_C,Dreg,MedicalPhysicianDreg
+DA_AISpawner_Civilian,0.005,176.505,0.0028,BP_Dreg_Mime_C,Mime,Hunger_MimeUnique
 DA_AISpawner_Brute,98.0,100.0,98.0000,BP_Brute_Parent_C,Brute,Hunger_Brute
 DA_AISpawner_Brute,2.0,100.0,2.0000,BP_Brute_Elite_01a_C,Pitchskin,Hunger_Brute_Elite
 DA_AISpawner_Boss_M01_01a,100.0,100.0,100.0000,BP_Brute_Parent_C,Brute,Hunger_Brute
