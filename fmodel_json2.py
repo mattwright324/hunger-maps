@@ -1,9 +1,16 @@
+# 1. FModel export everything as json
+# 2. FModel export all UI/Textures to pngs
+# 3. FModel export Data/Loot/DT_LootTables as Raw Data (uasset)
+# 4. Run the extract script!
+
 import os
 import json
 import csv
 import re
 import math
 from collections import Counter, defaultdict, deque
+
+from loot_tables_uasset import read_loot_tables
 
 # FModel export of the game's /Game content folder
 EXPORT_ROOT = r"C:\Users\mattwright324\AppData\Local\Temp\7zO01F3A62F\Output\Exports\Hunger\Content"
@@ -15,6 +22,8 @@ AI_SPAWNER_TABLES = content_path("AI")
 ITEM_TABLES = content_path("Data", "Loot", "ItemTables")
 LOOT_SOURCES_JSON = content_path("Data", "Loot", "DT_LootSources.json")
 LOOT_TABLES_JSON = content_path("Data", "Loot", "DT_LootTables.json")
+# FModel can't parse DT_LootTables (native row serialization); export its raw .uasset instead
+LOOT_TABLES_UASSET = content_path("Data", "Loot", "DT_LootTables.uasset")
 SMART_BRUSHES = content_path("Data", "UI", "Styling", "Brushes")
 INVENTORY_DEFS = content_path("Data", "Inventory", "Definitions")
 RESOURCE_NODES = content_path("Data", "Resources", "Nodes")
@@ -485,8 +494,11 @@ def export_loot_sources():
     loot_tables = None
     with open(LOOT_SOURCES_JSON, "r", encoding="utf-8") as f:
         loot_sources = json.load(f)
-    with open(LOOT_TABLES_JSON, "r", encoding="utf-8") as f:
-        loot_tables = json.load(f)
+    if os.path.exists(LOOT_TABLES_UASSET):
+        loot_tables = read_loot_tables(LOOT_TABLES_UASSET)
+    else:
+        with open(LOOT_TABLES_JSON, "r", encoding="utf-8") as f:
+            loot_tables = json.load(f)
 
     tables = loot_tables.get("tables", {})
     sources = loot_sources[0].get("Rows", {})
@@ -939,7 +951,7 @@ def main():
 
     bp_index = get_bp_index()
     export_vendor_tables(bp_index)
-    export_map_data(bp_index)
+    # export_map_data(bp_index)
 
     print("Done")
 
