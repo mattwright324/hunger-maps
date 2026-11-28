@@ -10,7 +10,7 @@ import re
 import math
 from collections import Counter, defaultdict, deque
 
-from loot_tables_uasset import read_loot_tables
+import loot_tables_uasset
 
 # FModel export of the game's /Game content folder
 EXPORT_ROOT = r"C:\Users\mattwright324\AppData\Local\Temp\7zO01F3A62F\Output\Exports\Hunger\Content"
@@ -22,7 +22,6 @@ AI_SPAWNER_TABLES = content_path("AI")
 ITEM_TABLES = content_path("Data", "Loot", "ItemTables")
 LOOT_SOURCES_JSON = content_path("Data", "Loot", "DT_LootSources.json")
 LOOT_TABLES_JSON = content_path("Data", "Loot", "DT_LootTables.json")
-# FModel can't parse DT_LootTables (native row serialization); export its raw .uasset instead
 LOOT_TABLES_UASSET = content_path("Data", "Loot", "DT_LootTables.uasset")
 SMART_BRUSHES = content_path("Data", "UI", "Styling", "Brushes")
 INVENTORY_DEFS = content_path("Data", "Inventory", "Definitions")
@@ -495,7 +494,7 @@ def export_loot_sources():
     with open(LOOT_SOURCES_JSON, "r", encoding="utf-8") as f:
         loot_sources = json.load(f)
     if os.path.exists(LOOT_TABLES_UASSET):
-        loot_tables = read_loot_tables(LOOT_TABLES_UASSET)
+        loot_tables = loot_tables_uasset.convert(LOOT_TABLES_UASSET, LOOT_TABLES_JSON)
     else:
         with open(LOOT_TABLES_JSON, "r", encoding="utf-8") as f:
             loot_tables = json.load(f)

@@ -14,8 +14,10 @@ properties. The native layout per row is:
     double   WeightSum
 
 Usage: python loot_tables_uasset.py <DT_LootTables.uasset> [out.json]
+(default output: DT_LootTables.json next to the uasset)
 """
 import json
+import os
 import struct
 import sys
 
@@ -136,13 +138,18 @@ def read_loot_tables(path):
     }
 
 
+def write_json(data, path):
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=2)
+    print(f"Wrote {data['_meta']['rows']} rows to {path}")
+
+
+def convert(uasset_path, json_path=None):
+    """Decode the uasset and (over)write its JSON, by default next to it as DT_LootTables.json."""
+    data = read_loot_tables(uasset_path)
+    write_json(data, json_path or os.path.splitext(uasset_path)[0] + ".json")
+    return data
+
+
 if __name__ == "__main__":
-    result = read_loot_tables(sys.argv[1])
-    out = sys.argv[2] if len(sys.argv) > 2 else None
-    text = json.dumps(result, indent=2)
-    if out:
-        with open(out, "w", encoding="utf-8") as f:
-            f.write(text)
-        print(f"Wrote {result['_meta']['rows']} rows to {out}")
-    else:
-        print(text)
+    convert(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)
