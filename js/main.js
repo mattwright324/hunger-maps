@@ -6,7 +6,6 @@ import {controls, dom_ready, elements, refreshLabels} from "dom";
 import {loadTexture} from "textures";
 import {
     createSelectionMemory,
-    matchesSearch,
     meetsMinimumValue,
     rememberSelection,
     restoreSelection
@@ -17,6 +16,82 @@ import {
 
     const debug = new URLSearchParams(window.location.search).has("debug");
     const filterSelections = createSelectionMemory();
+    const markerSearchCache = new WeakMap();
+    let searchTimeout = null;
+
+    function normalizeSearchFields(fields) {
+        return fields.map(field => String(field ?? "").toLowerCase());
+    }
+
+    function markerSearchFields(marker) {
+        let cached = markerSearchCache.get(marker);
+        if (cached) return cached;
+
+        const row = marker.row;
+        const values = [marker.readable.displayName, row.OuterType, marker.class, marker.descriptors];
+        if (row.SpawnChance) values.push(row.SpawnChance + " (" + row.ChanceType + ")");
+        if (row.LootSource) values.push(row.LootSource);
+        if (row.AISpawner) values.push(row.AISpawner);
+        data.AI_TABLES[row.AISpawner]?.forEach(creature => {
+            values.push(creature.DisplayName, creature.ObjectName);
+        });
+
+        if (row.CsvJson?.node_tag) {
+            const resource = data.RESOURCE_NODES[row.CsvJson.node_tag];
+            if (resource) {
+                values.push(resource.Item);
+                const item = data.ITEMS[resource.Item];
+                if (item) values.push(item["DisplayName"]);
+            }
+        }
+
+        if (row.CsvJson?.health) values.push(row.CsvJson.health);
+        if (row.CsvJson?.keyed) values.push(row.CsvJson.keyed);
+        if (row.CsvJson?.instruction) values.push(row.CsvJson.instruction);
+        if (row.CsvJson?.grant_items) {
+            Object.keys(row.CsvJson.grant_items).forEach(itemId => {
+                values.push(itemId);
+                const item = data.ITEMS[itemId];
+                if (item) values.push(item["DisplayName"]);
+            });
+        }
+
+        cached = {fields: normalizeSearchFields(values), lootFields: new Map()};
+        markerSearchCache.set(marker, cached);
+        return cached;
+    }
+
+    function markerLootSearchFields(marker, rangeIndex, cached) {
+        if (cached.lootFields.has(rangeIndex)) return cached.lootFields.get(rangeIndex);
+
+        const values = [];
+        const tableData = marker.tableData;
+        if (tableData) {
+            const rangeValue = [1 / 32, 1 / 128, 1 / 1024, 1 / 8192, 1 / Infinity][rangeIndex];
+            tableData.forEach(loot => {
+                const realTable = data.LOOT_SOURCE_TABLES[loot["LootSource"]];
+                if (realTable) {
+                    realTable.forEach(row => {
+                        if (Number(row["WeightPercent"]) / 100 >= rangeValue) {
+                            values.push(row["ObjectName"]);
+                            const item = data.ITEMS[row["ObjectName"]];
+                            if (item) values.push(item["DisplayName"]);
+                        }
+                    });
+                }
+                if (!marker.row.AISpawner && Number(loot["WeightPercent"]) / 100 >= rangeValue) {
+                    values.push(loot["ObjectName"]);
+                    const item = data.ITEMS[loot["ObjectName"]];
+                    if (item) values.push(item["DisplayName"]);
+                }
+            });
+        }
+        marker.searchableLootValues(rangeIndex).forEach(value => values.push(value));
+
+        const fields = normalizeSearchFields(values);
+        cached.lootFields.set(rangeIndex, fields);
+        return fields;
+    }
 
     try {
         await dom_ready();
@@ -39,7 +114,7 @@ import {
     ];
     filterSelects.forEach(([key, select]) => select.on("change", () => {
         rememberSelection(filterSelections, key, select.getValue(), Object.keys(select.options));
-        applySearch();
+        applySearchImmediately();
     }));
 
     controls.zoomIn.addEventListener("click", pixi.zoomIn);
@@ -54,9 +129,9 @@ import {
     });
     controls.filterMinimumValue.addEventListener("change", () => {
         controls.minimumValue.disabled = !controls.filterMinimumValue.checked;
-        applySearch();
+        applySearchImmediately();
     });
-    controls.minimumValue.addEventListener("input", applySearch);
+    controls.minimumValue.addEventListener("input", applySearchImmediately);
 
     controls.mapSelect.dispatchEvent(new Event('change'));
 
@@ -73,6 +148,7 @@ import {
     }
 
     async function loadMapAndPreset(mapId) {
+        cancelScheduledSearch();
         pixi.clearMarkers();
         const preset = data.presets[mapId];
         document.getElementById('map-banner').style.backgroundImage = `url('${preset.thumbnail}')`;
@@ -184,12 +260,32 @@ import {
             ts.input.closest('.col-lg-12').hidden = Object.keys(ts.options).length === 0 || (ts === controls.otherSelect && !debug);
         });
 
-        await applySearch();
+        applySearchImmediately();
     }
 
-    async function applySearch() {
+    function cancelScheduledSearch() {
+        clearTimeout(searchTimeout);
+        searchTimeout = null;
+    }
+
+    function scheduleSearch() {
+        cancelScheduledSearch();
+        searchTimeout = setTimeout(() => {
+            searchTimeout = null;
+            applySearch();
+        }, 150);
+    }
+
+    function applySearchImmediately() {
+        cancelScheduledSearch();
+        return applySearch();
+    }
+
+    function applySearch() {
         const sprites = markerSprites();
-        const query = controls.searchBox.value;
+        const query = String(controls.searchBox.value || "").trim().toLowerCase();
+        const searchLoot = controls.includeChanceItems.checked;
+        const rangeIndex = controls.chanceRange.value;
 
         sprites.forEach(sprite => {
             const marker = sprite._marker;
@@ -197,78 +293,16 @@ import {
                 return;
             }
 
-            const values = [
-                marker.readable.displayName,
-                marker.row.OuterType,
-                marker.class,
-                marker.descriptors
-            ]
-            if (marker.row.SpawnChance) {
-                values.push(marker.row.SpawnChance + " (" + marker.row.ChanceType + ")")
-            }
-            if (marker.row.LootSource) {
-                values.push(marker.row.LootSource)
-            }
-            if (marker.row.AISpawner) {
-                values.push(marker.row.AISpawner)
-            }
-            if (marker.row.CsvJson?.node_tag) {
-                const resource = data.RESOURCE_NODES[marker.row.CsvJson.node_tag];
-                if (resource) {
-                    values.push(resource.Item)
-                    const item = data.ITEMS[resource.Item]
-                    if (item) {
-                        values.push(item["DisplayName"])
-                    }
+            let matchesQuery = true;
+            if (query) {
+                const cached = markerSearchFields(marker);
+                matchesQuery = cached.fields.some(field => field.includes(query));
+                if (!matchesQuery && searchLoot) {
+                    matchesQuery = markerLootSearchFields(marker, rangeIndex, cached)
+                        .some(field => field.includes(query));
                 }
-
             }
-            if (marker.tableData && controls.includeChanceItems.checked) {
-                const rangeValue = [1/32, 1/128, 1/1024, 1/8192, 1/Infinity][controls.chanceRange.value];
-                marker.tableData.forEach(loot => {
-                    const realTable = data.LOOT_SOURCE_TABLES[loot["LootSource"]];
-                    if (realTable) {
-                        realTable.forEach((row2) => {
-                            if (Number(row2["WeightPercent"]) / 100 >= rangeValue) {
-                                values.push(row2["ObjectName"])
-                                const item = data.ITEMS[row2["ObjectName"]]
-                                if (item) {
-                                    values.push(item["DisplayName"])
-                                }
-                            }
-                        });
-                    }
-                    if (Number(loot["WeightPercent"]) / 100 >= rangeValue) {
-                        values.push(loot["ObjectName"])
-                        const item = data.ITEMS[loot["ObjectName"]]
-                        if (item) {
-                            values.push(item["DisplayName"])
-                        }
-                    }
-                })
-            }
-            if (marker.row?.CsvJson?.health) {
-                values.push(marker.row.CsvJson.health)
-            }
-            if (marker.row?.CsvJson?.keyed) {
-                values.push(marker.row.CsvJson.keyed)
-            }
-            if (marker.row?.CsvJson?.instruction) {
-                values.push(marker.row.CsvJson.instruction)
-            }
-            if (marker.row?.CsvJson?.grant_items) {
-                Object.keys(marker.row.CsvJson.grant_items).forEach(item_id => {
-                    values.push(item_id)
-                    const item = data.ITEMS[item_id]
-                    if (item) {
-                        values.push(item["DisplayName"])
-                    }
-                })
-            }
-            const lootValues = controls.includeChanceItems.checked
-                ? marker.searchableLootValues(controls.chanceRange.value)
-                : [];
-            const match = matchesSearch(values, lootValues, query, controls.includeChanceItems.checked)
+            const match = matchesQuery
                 && meetsMinimumValue(marker.estValue, controls.minimumValue.value, controls.filterMinimumValue.checked);
 
             if (match) {
@@ -347,18 +381,18 @@ import {
         pixi.sortSprites();
     }
 
-    controls.searchBox.addEventListener("input", applySearch);
-    controls.includeChanceItems.addEventListener("change", applySearch);
-    controls.filterChanceItems.addEventListener("change", applySearch);
+    controls.searchBox.addEventListener("input", scheduleSearch);
+    controls.includeChanceItems.addEventListener("change", applySearchImmediately);
+    controls.filterChanceItems.addEventListener("change", applySearchImmediately);
     controls.chanceRange.addEventListener("input", () => {
         updateChanceText();
-        applySearch();
+        applySearchImmediately();
     });
     const chanceText = ["Common ≥ 1/32", "Uncommon ≥ 1/128", "Rare ≥ 1/1,024", "Very Rare ≥ 1/8,192", "Everything"]
     const updateChanceText = () => elements.divChanceRange.innerHTML = chanceText[controls.chanceRange.value]
     updateChanceText()
-    controls.enableHeightFilter.addEventListener("change", applySearch);
-    controls.sliderHeight.addEventListener("input", applySearch);
+    controls.enableHeightFilter.addEventListener("change", applySearchImmediately);
+    controls.sliderHeight.addEventListener("input", applySearchImmediately);
     [controls.inputScale, controls.inputOffsetX, controls.inputOffsetY, controls.inputRotation].forEach(control => {
         control.addEventListener("input", () => pixi.markerSprites()
             .forEach(markerSprite => markerSprite._marker.reposition()))

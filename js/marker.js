@@ -194,7 +194,7 @@ class Marker {
         };
 
         tableData.forEach(row => {
-            addSearchValues(row, this.#tableSource);
+            if (!this.#row.AISpawner) addSearchValues(row, this.#tableSource);
             const subTable = data.LOOT_SOURCE_TABLES[row["LootSource"]];
             subTable?.forEach(subRow => addSearchValues(subRow, row["LootSource"]));
         });
