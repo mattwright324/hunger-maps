@@ -102,12 +102,18 @@ body {
     padding: 8px;
     border-radius: 4px;
     font-size: 12px;
-    pointer-events: auto;
+    pointer-events: none;
     display: none;
     z-index: 9999;
     max-width: min(420px, calc(100vw - 16px));
     overflow-y: auto;
     max-height: calc(100vh - 16px);
+}
+
+#tooltip.pinned {
+    pointer-events: auto;
+    touch-action: pan-y;
+    overscroll-behavior: contain;
 }
 
 #map-banner {

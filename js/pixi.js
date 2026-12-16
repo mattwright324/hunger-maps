@@ -1,4 +1,7 @@
 import {onTextureLoaded} from "textures";
+import {markerGesture, registerMarkerGesturePointerUp} from "./marker-gesture.mjs";
+
+registerMarkerGesturePointerUp(window, markerGesture);
 
 let closeTooltip = () => {};
 import('marker').then(m => { closeTooltip = m.closeTooltip; });
@@ -161,6 +164,17 @@ function setupPanZoom() {
     const touches = new Map();
     let lastDistance = null;
     let panAnchor = null;
+
+    document.addEventListener("pointerdown", e => {
+        const trackOnMap = e.target === app.canvas && !(e.pointerType === 'mouse' && e.button !== 0);
+        markerGesture.pointerDown(e, trackOnMap);
+        if (trackOnMap) {
+            closeTooltip();
+            app.canvas.setPointerCapture(e.pointerId);
+        }
+    }, true);
+    document.addEventListener("pointermove", e => markerGesture.pointerMove(e), true);
+    document.addEventListener("pointercancel", e => markerGesture.pointerCancel(e), true);
 
     app.canvas.addEventListener("pointerdown", e => {
         if (e.pointerType === 'mouse' && e.button !== 0) return;

@@ -3,6 +3,7 @@ import * as data from "data";
 import {controls} from "dom";
 import {chanceIsAllowed} from "./filter-state.mjs";
 import {visibleLootItems} from "./loot-preview.mjs";
+import {markerGesture} from "./marker-gesture.mjs";
 
 const debug = new URLSearchParams(window.location.search).has("debug");
 
@@ -14,7 +15,9 @@ const reducedAiTables = {};
 
 export function closeTooltip() {
     stickyMarker = null;
-    document.getElementById('tooltip').style.display = 'none';
+    const tooltipEl = document.getElementById('tooltip');
+    tooltipEl.classList.remove('pinned');
+    tooltipEl.style.display = 'none';
 }
 
 function isSidebarOpen() {
@@ -37,7 +40,7 @@ function isPointerOverTooltip(event, tooltipEl) {
 document.addEventListener("pointermove", event => {
     if (event.pointerType !== "mouse" || stickyMarker) return;
     const tooltipEl = document.getElementById("tooltip");
-    if ((!isPointerOverCanvas(event) || isSidebarOpen()) && !isPointerOverTooltip(event, tooltipEl)) {
+    if ((Boolean(event.buttons) || !isPointerOverCanvas(event) || isSidebarOpen()) && !isPointerOverTooltip(event, tooltipEl)) {
         tooltipEl.style.display = "none";
     }
 });
@@ -66,8 +69,7 @@ document.addEventListener('pointerup', e => {
     if (!justTapped && stickyMarker) {
         const tooltipEl = document.getElementById('tooltip');
         if (!tooltipEl.contains(e.target)) {
-            stickyMarker = null;
-            tooltipEl.style.display = 'none';
+            closeTooltip();
         }
     }
     justTapped = false;
@@ -434,6 +436,10 @@ class Marker {
 
         sprite.on("pointerover", e => {
             if (e.pointerType !== 'mouse' || stickyMarker) return;
+            if (Boolean(e.buttons) || markerGesture.isSuppressingHover()) {
+                tooltipEl.style.display = 'none';
+                return;
+            }
             if (isSidebarOpen() || !isPointerOverCanvas(e)) {
                 if (!isPointerOverTooltip(e, tooltipEl)) tooltipEl.style.display = 'none';
                 return;
@@ -444,6 +450,10 @@ class Marker {
         });
         sprite.on("pointermove", e => {
             if (e.pointerType !== 'mouse' || stickyMarker) return;
+            if (Boolean(e.buttons) || markerGesture.isSuppressingHover()) {
+                tooltipEl.style.display = 'none';
+                return;
+            }
             if (isSidebarOpen() || !isPointerOverCanvas(e)) {
                 if (!isPointerOverTooltip(e, tooltipEl)) tooltipEl.style.display = 'none';
                 return;
@@ -458,19 +468,23 @@ class Marker {
         let lastTapTime = 0;
         const doubleTapDelay = 300;
         sprite.on("pointertap", e => {
+            if (!markerGesture.consumeTap(e.pointerId)) {
+                lastTapTime = 0;
+                return;
+            }
             justTapped = true;
             const now = performance.now();
             if (now - lastTapTime <= doubleTapDelay) {
                 navigator.clipboard.writeText(copyDetails);
                 lastTapTime = 0;
-                return;
+            } else {
+                lastTapTime = now;
             }
-            lastTapTime = now;
             if (stickyMarker === this) {
-                stickyMarker = null;
-                tooltipEl.style.display = 'none';
+                closeTooltip();
             } else {
                 stickyMarker = this;
+                tooltipEl.classList.add('pinned');
                 tooltipEl.innerHTML = this.#tooltipText();
                 this.tooltipFilter()
                 positionTooltip(tooltipEl, e.clientX, e.clientY);
