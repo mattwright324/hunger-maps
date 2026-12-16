@@ -8,6 +8,8 @@ import json
 import csv
 import re
 import math
+import subprocess
+import sys
 from collections import Counter, defaultdict, deque
 
 import loot_tables_uasset
@@ -39,19 +41,19 @@ BP_FOLDERS = [
 OUTPUT_FOLDER = r"output/"
 PARSE_MAP = [
     {
-        "folder": content_path("Levels", "Map01", "map01_p_WP"),
+        "folder": content_path("Levels", "Map01"),
         "output": "map01_components.csv"
     },
     {
-        "folder": content_path("Levels", "Map02", "map02_p_WP"),
+        "folder": content_path("Levels", "Map02"),
         "output": "map02_components.csv"
     },
     {
-        "folder": content_path("Levels", "Map03", "map03_p_WP"),
+        "folder": content_path("Levels", "Map03"),
         "output": "map03_components.csv"
     },
     {
-        "folder": content_path("Levels", "Chateau", "Chateau_p_WP"),
+        "folder": content_path("Levels", "Chateau"),
         "output": "map00_components.csv",
         "skip_actor_types": ["StaticMeshActor", "Actor"],
     },
@@ -940,6 +942,21 @@ def export_map_data(bp_index):
 def get_bp_index():
     return ExportIndex().load(BP_FOLDERS, "Blueprints")
 
+def generate_difficulty_reports():
+    script_folder = os.path.dirname(os.path.abspath(__file__))
+    subprocess.run([
+        sys.executable,
+        os.path.join(script_folder, "item_difficulty.py"),
+        "--data-dir", OUTPUT_FOLDER,
+        "--output", os.path.join(OUTPUT_FOLDER, "item_difficulty.csv"),
+    ], check=True)
+    subprocess.run([
+        sys.executable,
+        os.path.join(script_folder, "recipe_difficulty.py"),
+        "--data-dir", OUTPUT_FOLDER,
+        "--output-dir", OUTPUT_FOLDER,
+    ], check=True)
+
 def main():
     os.makedirs(OUTPUT_FOLDER, exist_ok=True)
 
@@ -953,6 +970,7 @@ def main():
     bp_index = get_bp_index()
     export_vendor_tables(bp_index)
     export_map_data(bp_index)
+    generate_difficulty_reports()
 
     print("Done")
 

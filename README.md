@@ -27,3 +27,9 @@ A map tool focused on fast map knowledge ideal for use while live in a match.
 - Hand drawn Chateau map
 - Secondary icons indicating what doors and containers are locked
 - As well as additional filters for loot rarity, average value, height, and more
+
+Run `python fmodel_json2.py` after exporting the FModel source data to generate the map and
+vendor CSVs plus `output/item_difficulty.csv` and `output/recipe_difficulty.csv`. To run either
+report separately, use `python item_difficulty.py --data-dir <csv-directory> --output <csv-path>` or
+`python recipe_difficulty.py --data-dir <csv-directory> --output-dir <report-directory>`; both
+default to the existing `data/` and `output/` folders.

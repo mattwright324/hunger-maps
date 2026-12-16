@@ -16,13 +16,19 @@ value per unlocked search times SEARCHES_PER_MATCH.
 Vendors are only used for materials that can't be looted or crafted: stock is random and
 limited, and at the gold conversion rate nearly every buyable material would look free.
 """
+import argparse
 import csv
 import json
 import math
 import os
 
-DATA_FOLDER = "data/"
-OUTPUT_FOLDER = "output/"
+ARGUMENT_PARSER = argparse.ArgumentParser(description=__doc__)
+ARGUMENT_PARSER.add_argument("--data-dir", default="data/", help="directory containing source CSVs")
+ARGUMENT_PARSER.add_argument("--output-dir", default="output/", help="directory for the report CSV")
+ARGUMENTS, _ = ARGUMENT_PARSER.parse_known_args()
+
+DATA_FOLDER = os.path.join(ARGUMENTS.data_dir, "")
+OUTPUT_FOLDER = os.path.join(ARGUMENTS.output_dir, "")
 MAPS = ["map01", "map02", "map03"]
 
 MINUTES_PER_MATCH = 30
@@ -370,6 +376,7 @@ def hours(matches):
     return matches * (MINUTES_PER_MATCH + CHATEAU_MINUTES) / 60
 
 def main():
+    ARGUMENT_PARSER.parse_args()
     os.makedirs(OUTPUT_FOLDER, exist_ok=True)
     rows = []
     for row in read_csv("recipe_items.csv"):

@@ -366,7 +366,7 @@ InventoryDefinition_DataItem,ID_Herb_02_Rosemary,Resource.Herb.Rosemary,T_UI_Ite
 InventoryDefinition_DataItem,ID_Herb_02_DriedRosemary,Resource.Herb.DriedRosemary,T_UI_Item_DriedRosemary,Smart Brush,Dried Rosemary,28,Rarity.Uncommon,,30,,3
 InventoryDefinition_DataItem,ID_Herb_01_LavenderOil,Resource.Herb.LavenderOil,T_UI_Item_LavenderOil,Smart Brush,Lavender Oil,16,,,30,,3
 InventoryDefinition_DataItem,ID_Herb_01_Lavender,Resource.Herb.Lavender,T_UI_Item_Lavender,Smart Brush,Lavender,3,,,15,2,5
-InventoryDefinition_DataItem,ID_Fargoth,Money.Gold,T_UI_Icon_Currency_GoldCoin,Smart Brush,Gold Coin,1,Rarity.Epic,,99,30,30
+InventoryDefinition_DataItem,ID_Fargoth,Money.Gold,T_UI_Icon_Currency_GoldCoin,Smart Brush,Gold Coin,1,Rarity.Epic,,99,3,3
 InventoryDefinition_DataItem,ID_Epic_WoolBlanket,Resource.WoolBlanket,T_UI_Item_WoolBlanket,Smart Brush,Wool Blanket,342,Rarity.Epic,,10,,
 InventoryDefinition_DataItem,ID_Epic_Wool,Resource.Wool,T_UI_Item_Wool,Smart Brush,Wool,159,Rarity.Epic,,10,4,8
 InventoryDefinition_DataItem,ID_Epic_WhitePearl,Resource.WhitePearl,T_UI_Item_WhitePearl,Smart Brush,White Pearl,423,Rarity.Epic,,20,,
