@@ -104,7 +104,7 @@ export function fitMapSpriteToCanvas() {
 
 function zoomAt(px, py, factor) {
     const oldScale = world.scale.x || 1;
-    const newScale = Math.min(4, Math.max(0.02, oldScale * factor));
+    const newScale = Math.min(32, Math.max(0.1, oldScale * factor));
     if (newScale === oldScale) return;
 
     const worldX = (px - world.x) / oldScale;
