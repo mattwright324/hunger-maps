@@ -23,7 +23,7 @@ Profession.Physician,75,ID_Med_Ampoule_Uncommon,Basic Ampoule,158,111,47
 Profession.Physician,50,ID_Med_Common03,Crude Bloodbag,130,57,73
 Profession.Physician,0,ID_Med_Ampoule_Common,Crude Ampoule ,32,22,10
 Profession.Outfitter,370,ID_WeaponBag_Legendary01,Apollo Holster,44000,35259,8741
-Profession.Outfitter,370,ID_Lockbox_Legendary01,Charon's Oyster,450000,360267,89733
+Profession.Outfitter,370,ID_Lockbox_Legendary01,Charon's Oyster,75000,360267,-285267
 Profession.Outfitter,360,ID_BackBag_Legendary03,Sheath of the Four Winds,42000,33535,8465
 Profession.Outfitter,350,ID_Armor_Leg_Legendary01,Old Guard Greaves,27800,22228,5572
 Profession.Outfitter,345,ID_BackBag_Legendary02,Zealot's Tower,37000,29580,7420

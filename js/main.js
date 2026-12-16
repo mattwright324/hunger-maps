@@ -4,11 +4,19 @@ import * as pixi from "pixi";
 import {app, mapOverlaySprite, mapSprite, markerSprites, world} from "pixi";
 import {controls, dom_ready, elements, refreshLabels} from "dom";
 import {loadTexture} from "textures";
+import {
+    createSelectionMemory,
+    matchesSearch,
+    meetsMinimumValue,
+    rememberSelection,
+    restoreSelection
+} from "./filter-state.mjs";
 
 (async function () {
     'use strict';
 
     const debug = new URLSearchParams(window.location.search).has("debug");
+    const filterSelections = createSelectionMemory();
 
     try {
         await dom_ready();
@@ -18,6 +26,38 @@ import {loadTexture} from "textures";
     }
 
     controls.mapSelect.addEventListener("change", () => loadMapAndPreset(controls.mapSelect.value));
+
+    const filterSelects = [
+        ["npc", controls.npcSelect],
+        ["lootSource", controls.lootSourceSelect],
+        ["loose", controls.looseSelect],
+        ["environment", controls.envSelect],
+        ["creature", controls.creatureSelect],
+        ["quest", controls.questSelect],
+        ["spawns", controls.spawnsSelect],
+        ["other", controls.otherSelect]
+    ];
+    filterSelects.forEach(([key, select]) => select.on("change", () => {
+        rememberSelection(filterSelections, key, select.getValue(), Object.keys(select.options));
+        applySearch();
+    }));
+
+    controls.zoomIn.addEventListener("click", pixi.zoomIn);
+    controls.zoomOut.addEventListener("click", pixi.zoomOut);
+    controls.resetMapView.addEventListener("click", pixi.fitMapSpriteToCanvas);
+    controls.sidebarToggle.addEventListener("click", () => {
+        const collapsed = document.getElementById("appLayout").classList.toggle("sidebar-collapsed");
+        const label = collapsed ? "Show filters sidebar" : "Hide filters sidebar";
+        controls.sidebarToggle.setAttribute("aria-label", label);
+        controls.sidebarToggle.setAttribute("title", label);
+        controls.sidebarToggle.setAttribute("aria-expanded", String(!collapsed));
+    });
+    controls.filterMinimumValue.addEventListener("change", () => {
+        controls.minimumValue.disabled = !controls.filterMinimumValue.checked;
+        applySearch();
+    });
+    controls.minimumValue.addEventListener("input", applySearch);
+
     controls.mapSelect.dispatchEvent(new Event('change'));
 
     controls.showOverlay.addEventListener("change", () => {
@@ -63,7 +103,13 @@ import {loadTexture} from "textures";
         controls.sliderHeight.min = minZ.toFixed(2);
         controls.sliderHeight.max = maxZ.toFixed(2) - 300;
 
-        function loadMultiselectF(ts, keyFunc, textFunc) {
+        function applySavedSelection(ts, selectionKey, options) {
+            const selection = restoreSelection(filterSelections, selectionKey, options);
+            ts.setValue(selection, true);
+            rememberSelection(filterSelections, selectionKey, selection, options);
+        }
+
+        function loadMultiselectF(ts, selectionKey, keyFunc, textFunc) {
             const options = [];
             markers.forEach(marker => {
                 const key = keyFunc(marker);
@@ -75,9 +121,10 @@ import {loadTexture} from "textures";
                 value: opt,
                 text: textFunc ? textFunc(opt) : opt
             }));
+            applySavedSelection(ts, selectionKey, options);
         }
 
-        function loadMultiselectClass(ts, classType, textFunc) {
+        function loadMultiselectClass(ts, selectionKey, classType, textFunc) {
             const options = [];
             markers.forEach(marker => {
                 const displayName = marker.readable.displayName;
@@ -91,9 +138,10 @@ import {loadTexture} from "textures";
                 value: opt,
                 text: textFunc ? textFunc(opt) : opt
             }));
+            applySavedSelection(ts, selectionKey, options);
         }
 
-        loadMultiselectF(controls.lootSourceSelect, marker => {
+        loadMultiselectF(controls.lootSourceSelect, "lootSource", marker => {
             if (!(marker.row.LootSource || "container" === marker.class)) return;
             if ("loose" === marker.class) return;
             return marker.row.LootSource
@@ -108,7 +156,7 @@ import {loadTexture} from "textures";
             }
         });
 
-        loadMultiselectClass(controls.npcSelect, "npc");
+        loadMultiselectClass(controls.npcSelect, "npc", "npc");
         //loadMultiselectClass(controls.lootSelect, "container");
         const displayNameAvgText = displayName => {
             const largest = markers
@@ -120,17 +168,14 @@ import {loadTexture} from "textures";
                 return displayName;
             }
         };
-        loadMultiselectClass(controls.looseSelect, "loose", displayNameAvgText);
-        loadMultiselectClass(controls.creatureSelect, "creature", displayNameAvgText);
-        loadMultiselectClass(controls.envSelect, "environment");
-        loadMultiselectClass(controls.questSelect, "quest");
-        loadMultiselectClass(controls.spawnsSelect, "spawns");
-        loadMultiselectClass(controls.otherSelect, "other");
+        loadMultiselectClass(controls.looseSelect, "loose", "loose", displayNameAvgText);
+        loadMultiselectClass(controls.creatureSelect, "creature", "creature", displayNameAvgText);
+        loadMultiselectClass(controls.envSelect, "environment", "environment");
+        loadMultiselectClass(controls.questSelect, "quest", "quest");
+        loadMultiselectClass(controls.spawnsSelect, "spawns", "spawns");
+        loadMultiselectClass(controls.otherSelect, "other", "other");
 
         //controls.creatureSelect.setValue(['Miniboss', 'Miniboss 01b', "Bloats", "Dreg Horde"], true);
-        [controls.npcSelect, controls.lootSourceSelect,
-            controls.looseSelect, controls.envSelect,
-            controls.questSelect, controls.spawnsSelect, controls.creatureSelect].forEach(ts => ts.setValue(Object.keys(ts.options), true));
         refreshLabels();
 
         [controls.npcSelect, controls.lootSourceSelect, controls.looseSelect, controls.envSelect,
@@ -144,7 +189,7 @@ import {loadTexture} from "textures";
 
     async function applySearch() {
         const sprites = markerSprites();
-        const query = document.getElementById("searchBox").value.toLowerCase();
+        const query = controls.searchBox.value;
 
         sprites.forEach(sprite => {
             const marker = sprite._marker;
@@ -220,7 +265,11 @@ import {loadTexture} from "textures";
                     }
                 })
             }
-            const match = values.some(v => v.toLowerCase().includes(query));
+            const lootValues = controls.includeChanceItems.checked
+                ? marker.searchableLootValues(controls.chanceRange.value)
+                : [];
+            const match = matchesSearch(values, lootValues, query, controls.includeChanceItems.checked)
+                && meetsMinimumValue(marker.estValue, controls.minimumValue.value, controls.filterMinimumValue.checked);
 
             if (match) {
                 sprite.tint = marker.originalTint;
@@ -300,7 +349,8 @@ import {loadTexture} from "textures";
 
     controls.searchBox.addEventListener("input", applySearch);
     controls.includeChanceItems.addEventListener("change", applySearch);
-    controls.chanceRange.addEventListener("change", () => {
+    controls.filterChanceItems.addEventListener("change", applySearch);
+    controls.chanceRange.addEventListener("input", () => {
         updateChanceText();
         applySearch();
     });
@@ -309,9 +359,6 @@ import {loadTexture} from "textures";
     updateChanceText()
     controls.enableHeightFilter.addEventListener("change", applySearch);
     controls.sliderHeight.addEventListener("input", applySearch);
-    [controls.npcSelect, controls.lootSourceSelect, controls.looseSelect, controls.creatureSelect, controls.envSelect, controls.questSelect,
-        controls.spawnsSelect, controls.otherSelect].forEach(ts => ts.on('change', applySearch));
-
     [controls.inputScale, controls.inputOffsetX, controls.inputOffsetY, controls.inputRotation].forEach(control => {
         control.addEventListener("input", () => pixi.markerSprites()
             .forEach(markerSprite => markerSprite._marker.reposition()))

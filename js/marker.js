@@ -1,6 +1,8 @@
 import {textures} from "textures";
 import * as data from "data";
 import {controls} from "dom";
+import {chanceIsAllowed} from "./filter-state.mjs";
+import {visibleLootItems} from "./loot-preview.mjs";
 
 const debug = new URLSearchParams(window.location.search).has("debug");
 
@@ -18,6 +20,27 @@ export function closeTooltip() {
 function isSidebarOpen() {
     return document.getElementById('sidebar')?.classList.contains('show') ?? false;
 }
+
+function pointerTarget(event) {
+    return document.elementFromPoint(event.clientX, event.clientY);
+}
+
+function isPointerOverCanvas(event) {
+    const canvas = document.querySelector("#view-container > canvas");
+    return Boolean(canvas && pointerTarget(event) === canvas);
+}
+
+function isPointerOverTooltip(event, tooltipEl) {
+    return tooltipEl.contains(pointerTarget(event));
+}
+
+document.addEventListener("pointermove", event => {
+    if (event.pointerType !== "mouse" || stickyMarker) return;
+    const tooltipEl = document.getElementById("tooltip");
+    if ((!isPointerOverCanvas(event) || isSidebarOpen()) && !isPointerOverTooltip(event, tooltipEl)) {
+        tooltipEl.style.display = "none";
+    }
+});
 
 let tooltipRect = null;
 
@@ -48,6 +71,59 @@ document.addEventListener('pointerup', e => {
         }
     }
     justTapped = false;
+});
+
+function refreshMonsterLootSubtable(subtable) {
+    const button = subtable.querySelector("[data-toggle-loot]");
+    const expanded = button?.getAttribute("aria-expanded") === "true";
+    const items = [...subtable.querySelectorAll(".loot-subtable-item")];
+    const matchesSearch = items.map(item => item.querySelector("[data-item]")?.style.display !== "none");
+    const visibleItems = visibleLootItems(matchesSearch, expanded);
+    items.forEach((item, index) => item.hidden = !visibleItems[index]);
+
+    if (button) {
+        const hiddenCount = Math.max(0, matchesSearch.filter(Boolean).length - 3);
+        button.closest(".loot-subtable-control").hidden = hiddenCount === 0;
+        button.textContent = expanded ? "Hide extra loot" : `Show ${hiddenCount} more`;
+    }
+}
+
+function refreshMonsterLootControls(tooltipEl) {
+    const subtables = [...tooltipEl.querySelectorAll(".loot-subtable-row")];
+    subtables.forEach(refreshMonsterLootSubtable);
+
+    const allExpanded = subtables.every(subtable => {
+        const button = subtable.querySelector("[data-toggle-loot]");
+        return !button || button.getAttribute("aria-expanded") === "true";
+    });
+    const allButton = tooltipEl.querySelector("[data-toggle-all-loot]");
+    if (allButton) {
+        const hasOverflow = subtables.some(subtable => {
+            const button = subtable.querySelector("[data-toggle-loot]");
+            return button && !button.closest(".loot-subtable-control").hidden;
+        });
+        allButton.closest(".loot-subtable-all-control").hidden = !hasOverflow;
+        allButton.setAttribute("aria-expanded", String(allExpanded));
+        allButton.textContent = allExpanded ? "Hide all monster loot" : "Show all monster loot";
+    }
+}
+
+document.addEventListener("click", event => {
+    const tooltipEl = document.getElementById("tooltip");
+    const toggleAll = event.target.closest("[data-toggle-all-loot]");
+    const toggle = event.target.closest("[data-toggle-loot]");
+    if (!tooltipEl.contains(event.target) || (!toggleAll && !toggle)) return;
+
+    if (toggleAll) {
+        const buttons = [...tooltipEl.querySelectorAll("[data-toggle-loot]")];
+        const expand = buttons.some(button => button.getAttribute("aria-expanded") !== "true");
+        buttons.forEach(button => button.setAttribute("aria-expanded", String(expand)));
+    } else {
+        const subtable = toggle.closest(".loot-subtable-row");
+        if (!subtable) return;
+        toggle.setAttribute("aria-expanded", String(toggle.getAttribute("aria-expanded") !== "true"));
+    }
+    refreshMonsterLootControls(tooltipEl);
 });
 
 function encodeHTML(str) {
@@ -101,6 +177,26 @@ class Marker {
     get tableData() {
         this.#lookupTable();
         return this.#table;
+    }
+
+    searchableLootValues(rangeIndex) {
+        const tableData = this.tableData;
+        if (!tableData) return [];
+
+        const values = [];
+        const addSearchValues = (row, sourceName) => {
+            if (!chanceIsAllowed(this.#containerPercent(sourceName, row), rangeIndex)) return;
+            values.push(row["ObjectName"]);
+            const item = data.ITEMS[row["ObjectName"]];
+            if (item) values.push(item["DisplayName"], item["ItemName"]);
+        };
+
+        tableData.forEach(row => {
+            addSearchValues(row, this.#tableSource);
+            const subTable = data.LOOT_SOURCE_TABLES[row["LootSource"]];
+            subTable?.forEach(subRow => addSearchValues(subRow, row["LootSource"]));
+        });
+        return values;
     }
 
     // Loot source the table data was built from, if it came from one (for roll counts)
@@ -190,20 +286,20 @@ class Marker {
     }
 
     tooltipFilter() {
-        if (controls.includeChanceItems.checked && controls.filterChanceItems.checked) {
-            let hidden = 0;
-            const query = controls.searchBox.value.toLowerCase();
-            const rangeValue = [1/32, 1/128, 1/1024, 1/8192, 1/Infinity][controls.chanceRange.value];
-            document.querySelectorAll("#tooltip .filterable[data-item]").forEach(el => {
+        const query = controls.searchBox.value.trim().toLowerCase();
+        const tooltipEl = document.getElementById("tooltip");
+        if (controls.filterChanceItems.checked && query) {
+            const rangeIndex = controls.chanceRange.value;
+            tooltipEl.querySelectorAll(".filterable[data-item]").forEach(el => {
                 const item = data.ITEMS[el.dataset.item];
-                if ((item?.DisplayName?.toLowerCase()?.includes(query) || item?.ItemName?.toLowerCase()?.includes(query))
-                     && Number(el.dataset.percent) / 100 >= rangeValue) {
-                } else {
+                const itemName = item?.DisplayName || item?.ItemName || el.dataset.item;
+                if (!String(itemName).toLowerCase().includes(query)
+                    || !chanceIsAllowed(el.dataset.percent, rangeIndex)) {
                     el.style.display = "none";
-                    hidden++;
                 }
             });
         }
+        refreshMonsterLootControls(tooltipEl);
     }
 
     #makeReadable(text) {
@@ -297,6 +393,11 @@ class Marker {
                 this.#row.ChanceType = "Resource"
             }
         }
+
+        if (this.#row.OuterType.includes("Unlocked")) {
+            this.#row.DisplayName += " (Unlocked)";
+        }
+
         this.#readable.displayName = this.#row.DisplayName || this.#row.AISpawner2 || this.#makeReadable(this.#row.LootSource) || this.#makeReadable(this.#row.OuterType)
         if (["StaticMesh"].includes(this.#row.OuterType)) {
             this.#readable.displayName = this.#row.OuterName;
@@ -332,17 +433,25 @@ class Marker {
         sprite.cursor = "pointer";
 
         sprite.on("pointerover", e => {
-            if (e.pointerType !== 'mouse' || stickyMarker || isSidebarOpen()) return;
+            if (e.pointerType !== 'mouse' || stickyMarker) return;
+            if (isSidebarOpen() || !isPointerOverCanvas(e)) {
+                if (!isPointerOverTooltip(e, tooltipEl)) tooltipEl.style.display = 'none';
+                return;
+            }
             tooltipEl.innerHTML = this.#tooltipText();
             this.tooltipFilter()
             positionTooltip(tooltipEl, e.clientX, e.clientY);
         });
         sprite.on("pointermove", e => {
             if (e.pointerType !== 'mouse' || stickyMarker) return;
+            if (isSidebarOpen() || !isPointerOverCanvas(e)) {
+                if (!isPointerOverTooltip(e, tooltipEl)) tooltipEl.style.display = 'none';
+                return;
+            }
             if (tooltipEl.style.display === 'block') positionTooltip(tooltipEl, e.clientX, e.clientY, false);
         });
         sprite.on("pointerout", e => {
-            if (e.pointerType !== 'mouse' || stickyMarker) return;
+            if (e.pointerType !== 'mouse' || stickyMarker || isPointerOverTooltip(e, tooltipEl)) return;
             tooltipEl.style.display = 'none';
         });
 
@@ -524,19 +633,25 @@ class Marker {
         return this.#itemLine(percent, `${name}${this.#formatNotes([row["LootSource"] || tableName].filter(Boolean))}`, null);
     }
 
-   #tableRows(tableData) {
+    #tableRows(tableData) {
         let cached = tableRowsCache.get(tableData);
         if (!cached) tableRowsCache.set(tableData, cached = {});
         const key = this.#class === "npc" ? "npc" : "other";
         const tableSource = this.#tableSource;
         return cached[key] ??= tableData.map(row => {
+            const subTableData = data.LOOT_SOURCE_TABLES[row["LootSource"]];
+            const hasSubTable = Boolean(subTableData);
+            const isMonsterSubtable = this.#row.AISpawner && hasSubTable;
             let html = `<tr><td colspan="2" class="${data.AI_TABLES[row["TableName"]] ? "" : "filterable"}" data-item="${row["ObjectName"]}" data-percent="${this.#containerPercent(tableSource, row)}">${this.#formatLootEntry(row, tableSource)}</td></tr>`;
 
-            const subTableData = data.LOOT_SOURCE_TABLES[row["LootSource"]];
             if (subTableData) {
-                const subrows = subTableData.map(row2 =>
-                    `<tr><td colspan="2" class="filterable" data-item="${row2["ObjectName"]}" data-percent="${this.#containerPercent(row["LootSource"], row2)}">${this.#formatLootEntry(row2, row["LootSource"])}</td></tr>`);
-                html += `<tr><td colspan="2" class="loot-subtable"><table class="marker-info-table table table-sm table-striped mb-0">${subrows.join("")}</table></td></tr>`;
+                const subrows = subTableData.map((row2, index) =>
+                    `<tr${isMonsterSubtable ? ' class="loot-subtable-item"' : ""}${isMonsterSubtable && index >= 3 ? " hidden" : ""}><td colspan="2" class="filterable" data-item="${row2["ObjectName"]}" data-percent="${this.#containerPercent(row["LootSource"], row2)}">${this.#formatLootEntry(row2, row["LootSource"])}</td></tr>`);
+                const toggle = isMonsterSubtable && subTableData.length > 3
+                    ? `<tr class="loot-subtable-control"><td colspan="2"><button type="button" class="loot-toggle-link" data-toggle-loot aria-expanded="false">Show ${subTableData.length - 3} more</button></td></tr>`
+                    : "";
+                const subtableClass = isMonsterSubtable ? ' class="loot-subtable-row"' : "";
+                html += `<tr${subtableClass}><td colspan="2" class="loot-subtable"><table class="marker-info-table table table-sm table-striped mb-0">${subrows.join("")}${toggle}</table></td></tr>`;
             }
             return html;
         }).join("");
@@ -616,6 +731,9 @@ class Marker {
             if (this.#class === "npc") {
                 rows.push(`<tr><td style="text-wrap:nowrap"><strong>Est. Markup</strong></td><td>x4.2</td></tr>`)
             }
+            if (this.#row.AISpawner && tableData.some(row => data.LOOT_SOURCE_TABLES[row["LootSource"]]?.length > 3)) {
+                rows.push('<tr class="loot-subtable-all-control"><td colspan="2"><button type="button" class="loot-toggle-link" data-toggle-all-loot aria-expanded="false">Show all monster loot</button></td></tr>');
+            }
             rows.push(this.#tableRows(tableData));
         }
         if (this.estValue) {
@@ -623,7 +741,7 @@ class Marker {
         }
         const hasItems = rows.some(row => row.includes('class="loot-row"'));
         const longList = hasItems && (tableData?.length || 0) > 20;
-        return `<div class="marker-tooltip${hasItems ? " has-items" : ""}${longList ? " long-list" : ""}"><h5>${this.#readable.displayName}</h5><div class="table-responsive" style="max-height: 200px"><table class="marker-info-table table table-sm table-striped mb-0">${rows.join("")}</table></div></div>`
+        return `<div class="marker-tooltip${hasItems ? " has-items" : ""}${longList ? " long-list" : ""}"><h5>${this.#readable.displayName}</h5><div class="table-responsive" style="max-height: 300px"><table class="marker-info-table table table-sm table-striped mb-0">${rows.join("")}</table></div></div>`
     }
 
     #classify() {
@@ -813,7 +931,10 @@ class Marker {
                 sprite.texture = textures.monster;
                 this.#tint = 0xFFA2A2
                 this.#zIndex = 50;
-                if (display_lower.includes("boss")) this.#tint = 0xffa500
+                if (display_lower.includes("boss")) this.#tint = 0xFF0000
+                if (display_lower.includes("farmer") ||
+                    display_lower.includes("physician") ||
+                    display_lower.includes("high class")) this.#tint = 0xD67FFF
                 if (display_lower.includes("bloat") && !display_lower.includes("no bloat")) this.#tint = 0x00ff00
                 return;
             }

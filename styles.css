@@ -26,6 +26,12 @@ body {
 
 #appLayout {
     min-height: 0;
+    position: relative;
+}
+
+#view-container {
+    min-width: 0;
+    min-height: 0;
 }
 
 @media (min-width: 768px) {
@@ -36,6 +42,18 @@ body {
         display: flex !important;
         flex-direction: column;
         overflow: hidden;
+        transition: width 180ms ease, min-width 180ms ease, flex-basis 180ms ease;
+    }
+
+    #appLayout.sidebar-collapsed #sidebar {
+        width: 0 !important;
+        min-width: 0 !important;
+        flex-basis: 0 !important;
+        border-right-width: 0 !important;
+    }
+
+    #appLayout.sidebar-collapsed #sidebar .offcanvas-body {
+        visibility: hidden;
     }
 
     #sidebar .offcanvas-body {
@@ -54,6 +72,27 @@ body {
     height: 100%;
     overflow: hidden;
     min-width: 0;
+}
+
+#view-container > canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    touch-action: none;
+}
+
+#mapControls {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    z-index: 20;
+    pointer-events: none;
+}
+
+#mapControls > button {
+    min-width: 2.75rem;
+    pointer-events: auto;
+    box-shadow: 0 0.125rem 0.35rem rgba(0, 0, 0, 0.45);
 }
 
 #tooltip {
@@ -173,6 +212,27 @@ body {
 .marker-info-table td.loot-subtable {
     padding: 0 0 0 20px;
 }
+.loot-subtable-control td {
+    padding-top: 0;
+    padding-bottom: 0.35rem;
+}
+.loot-toggle-link {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--bs-link-color);
+    font: inherit;
+    /*text-decoration: underline;*/
+    cursor: pointer;
+    width: 100%;
+}
+.loot-toggle-link:hover {
+    color: var(--bs-link-hover-color);
+}
+.loot-toggle-link:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
 
 .marker-tooltip.has-items {
     width: min(404px, calc(100vw - 32px));
@@ -237,6 +297,7 @@ body {
     border-style: solid;
     padding: 2px;
     filter: saturate(1.5);
+    min-width: 30px;
 }
 .item .name {
     font-weight: bold;

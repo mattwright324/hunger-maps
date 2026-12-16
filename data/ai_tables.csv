@@ -49,7 +49,7 @@ DA_AISpawner_Shambler,30.0,90.0,33.3333,BP_Shambler_03a_C,Shambler,Hunger_Shambl
 DA_AISpawner_Shambler,30.0,90.0,33.3333,BP_Shambler_02a_C,Shambler,Hunger_Shambler
 DA_AISpawner_Shambler,30.0,90.0,33.3333,BP_Shambler_01a_C,Shambler,Hunger_Shambler
 DA_AISpawner_RareFarmer,95.0,100.0,95.0000,Nothing,,
-DA_AISpawner_RareFarmer,5.0,100.0,5.0000,BP_Dreg_UniqueFarmer_C,Farmhand,Hunger_DregFarmerUnique
+DA_AISpawner_RareFarmer,5.0,100.0,5.0000,BP_Dreg_UniqueFarmer_C,Dreg,Hunger_DregFarmerUnique
 DA_AISpawner_Prison,50.0,110.0,45.4545,Nothing,,
 DA_AISpawner_Prison,20.0,110.0,18.1818,BP_Dreg_Parent_C,Dreg,Hunger_Dreg
 DA_AISpawner_Prison,15.0,110.0,13.6364,BP_Waif_Peasant_01a_C,Waif,Hunger_Waif
@@ -209,7 +209,7 @@ DA_AISpawner_Dregs,25.0,190.0054,13.1575,BP_Dreg_Military_01a_C,Dreg,Hunger_Dreg
 DA_AISpawner_Dregs,15.0,190.0054,7.8945,BP_Dreg_Peasant_01b_C,Dreg,Hunger_Dreg
 DA_AISpawner_Dregs,15.0,190.0054,7.8945,BP_Dreg_Military_01b_C,Dreg,Hunger_Dreg_Military
 DA_AISpawner_Dregs,5.0,190.0054,2.6315,BP_Dreg_Noble_01a_C,Dreg,HighClassCiv_Small
-DA_AISpawner_Dregs,0.0054,190.0054,0.0028,BP_Dreg_Mime_C,Mime,Hunger_MimeUnique
+DA_AISpawner_Dregs,0.0054,190.0054,0.0028,BP_Dreg_Mime_C,Dreg,Hunger_MimeUnique
 DA_AISpawner_DregPhysician,90.0,100.0,90.0000,Nothing,,
 DA_AISpawner_DregPhysician,10.0,100.0,10.0000,BP_Dreg_Noble_01c_C,Dreg,MedicalPhysicianDreg
 DA_AISpawner_DregHorde,100.0,231.0,43.2900,Nothing,,
@@ -262,7 +262,7 @@ DA_AISpawner_Civilian,3.5,176.505,1.9829,BP_Shambler_03a_C,Shambler,Hunger_Shamb
 DA_AISpawner_Civilian,3.5,176.505,1.9829,BP_Shambler_02a_C,Shambler,Hunger_Shambler
 DA_AISpawner_Civilian,3.5,176.505,1.9829,BP_Shambler_01a_C,Shambler,Hunger_Shambler
 DA_AISpawner_Civilian,1.0,176.505,0.5666,BP_Dreg_Noble_01c_C,Dreg,MedicalPhysicianDreg
-DA_AISpawner_Civilian,0.005,176.505,0.0028,BP_Dreg_Mime_C,Mime,Hunger_MimeUnique
+DA_AISpawner_Civilian,0.005,176.505,0.0028,BP_Dreg_Mime_C,Dreg,Hunger_MimeUnique
 DA_AISpawner_Brute,98.0,100.0,98.0000,BP_Brute_Parent_C,Brute,Hunger_Brute
 DA_AISpawner_Brute,2.0,100.0,2.0000,BP_Brute_Elite_01a_C,Pitchskin,Hunger_Brute_Elite
 DA_AISpawner_Boss_M01_01a,100.0,100.0,100.0000,BP_Brute_Parent_C,Brute,Hunger_Brute

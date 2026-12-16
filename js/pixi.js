@@ -4,10 +4,12 @@ let closeTooltip = () => {};
 import('marker').then(m => { closeTooltip = m.closeTooltip; });
 
 export const app = new PIXI.Application();
+const viewContainer = document.getElementById("view-container");
 
 await app.init({
     preference: "webgl",
-    resizeTo: document.getElementById("view-container"),
+    width: viewContainer.clientWidth,
+    height: viewContainer.clientHeight,
     backgroundColor: 0x000000,
     antialias: false,
     autoDensity: true,
@@ -30,7 +32,7 @@ export function render() {
     });
 }
 
-document.getElementById("view-container").appendChild(app.canvas);
+viewContainer.appendChild(app.canvas);
 
 export const world = new PIXI.Container();
 
@@ -88,13 +90,34 @@ export function clearMarkers() {
 }
 
 export function fitMapSpriteToCanvas() {
-    const canvasHeight = app.renderer.height;   // internal resolution
+    const canvasHeight = app.screen.height;
     const imageHeight = mapSprite.height;
     const scale = canvasHeight / imageHeight;
     world.scale.set(scale);
-    world.x = (app.renderer.width - mapSprite.width * scale) / 2;
+    world.x = (app.screen.width - mapSprite.width * scale) / 2;
     world.y = 0;
-    render();
+    scaleMarkersToZoom();
+}
+
+function zoomAt(px, py, factor) {
+    const oldScale = world.scale.x || 1;
+    const newScale = Math.min(4, Math.max(0.02, oldScale * factor));
+    if (newScale === oldScale) return;
+
+    const worldX = (px - world.x) / oldScale;
+    const worldY = (py - world.y) / oldScale;
+    world.scale.set(newScale);
+    world.x = px - worldX * newScale;
+    world.y = py - worldY * newScale;
+    scaleMarkersToZoom();
+}
+
+export function zoomIn() {
+    zoomAt(app.screen.width / 2, app.screen.height / 2, 1.2);
+}
+
+export function zoomOut() {
+    zoomAt(app.screen.width / 2, app.screen.height / 2, 1 / 1.2);
 }
 
 function applyMarkerScale(worldScale, multiplier = 1, sprites = markerSprites()) {
@@ -109,6 +132,23 @@ export function scaleMarkersToZoom() {
     applyMarkerScale(world.scale.x);
     render();
 }
+
+let lastViewWidth = app.screen.width;
+let lastViewHeight = app.screen.height;
+new ResizeObserver(entries => {
+    const {width, height} = entries[0].contentRect;
+    if (!width || !height || (width === lastViewWidth && height === lastViewHeight)) return;
+
+    const scale = world.scale.x || 1;
+    const centerWorldX = (lastViewWidth / 2 - world.x) / scale;
+    const centerWorldY = (lastViewHeight / 2 - world.y) / scale;
+    app.renderer.resize(width, height);
+    lastViewWidth = app.screen.width;
+    lastViewHeight = app.screen.height;
+    world.x = lastViewWidth / 2 - centerWorldX * scale;
+    world.y = lastViewHeight / 2 - centerWorldY * scale;
+    app.render();
+}).observe(viewContainer);
 
 onTextureLoaded((key, texture) => {
     const sprites = markerSprites().filter(sprite => sprite.texture === texture);
@@ -159,8 +199,6 @@ function setupPanZoom() {
 
             if (lastDistance !== null) {
                 const scaleFactor = distance / lastDistance;
-                const oldScale = world.scale.x;
-                const newScale = oldScale * scaleFactor;
 
                 const midX = (p1.x + p2.x) / 2;
                 const midY = (p1.y + p2.y) / 2;
@@ -169,14 +207,7 @@ function setupPanZoom() {
                 const px = midX - rect.left;
                 const py = midY - rect.top;
 
-                const wx = (px - world.x) / oldScale;
-                const wy = (py - world.y) / oldScale;
-
-                world.scale.set(newScale);
-                world.x = px - wx * newScale;
-                world.y = py - wy * newScale;
-
-                scaleMarkersToZoom();
+                zoomAt(px, py, scaleFactor);
             }
 
             lastDistance = distance;
@@ -235,21 +266,10 @@ function setupPanZoom() {
     app.canvas.addEventListener("wheel", e => {
         e.preventDefault();
         const scaleBy = 1.2;
-        const oldScale = world.scale.x || 1;
-        const newScale = e.deltaY > 0 ? oldScale / scaleBy : oldScale * scaleBy;
-
         const rect = app.canvas.getBoundingClientRect();
         const px = e.clientX - rect.left;
         const py = e.clientY - rect.top;
-
-        const wx = (px - world.x) / oldScale;
-        const wy = (py - world.y) / oldScale;
-
-        world.scale.set(newScale);
-        world.x = px - wx * newScale;
-        world.y = py - wy * newScale;
-
-        scaleMarkersToZoom();
+        zoomAt(px, py, e.deltaY > 0 ? 1 / scaleBy : scaleBy);
     }, {passive: false});
 }
 

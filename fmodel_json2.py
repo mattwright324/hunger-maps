@@ -874,6 +874,8 @@ def export_map_data(bp_index):
             found = {"root": root, "display_name": None, "loot_source": None, "chance": None, "loot_chance": None, "ai_spawn": None, "json": {}}
             for obj, props, sources in map_index.walk(start, links, exclude=exclude):
                 read_map_fields(map_index, found, obj, props, sources, locations)
+            if outer_type and "Unlocked" in outer_type:
+                found["json"].pop("keyed", None)
             # Loot with no spawn chance of its own (a barrel mesh in a packed group) always spawns
             chance, chance_type = (found["loot_chance"] if found["loot_source"] else found["chance"]) or (None, None)
             counts = contained(map_index, actor) if actor else {}
@@ -950,7 +952,7 @@ def main():
 
     bp_index = get_bp_index()
     export_vendor_tables(bp_index)
-    # export_map_data(bp_index)
+    export_map_data(bp_index)
 
     print("Done")
 

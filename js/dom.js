@@ -89,6 +89,12 @@ const dom_load = async () => {
     controls.includeChanceItems = document.getElementById("includeChanceItems");
     controls.chanceRange = document.getElementById("table-chance-range");
     controls.filterChanceItems = document.getElementById("filterChanceItems");
+    controls.filterMinimumValue = document.getElementById("filterMinimumValue");
+    controls.minimumValue = document.getElementById("minimumValue");
+    controls.zoomIn = document.getElementById("zoomIn");
+    controls.zoomOut = document.getElementById("zoomOut");
+    controls.resetMapView = document.getElementById("resetMapView");
+    controls.sidebarToggle = document.getElementById("sidebarToggle");
     elements.divChanceRange = document.getElementById("rangeValue");
     controls.enableHeightFilter = document.getElementById("filterZrange");
     controls.sliderHeight = document.getElementById("zRange");
@@ -201,4 +207,3 @@ export function refreshLabels() {
         ts._label.classList.toggle('text-muted', n === 0);
     });
 }
-

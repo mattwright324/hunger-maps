@@ -17,8 +17,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IM+Fell+DW+Pica:ital@0;1&family=IM+Fell+Double+Pica:ital@0;1&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
     <link href="https://cdn.jsdelivr.net/npm/tom-select@2.4.3/dist/css/tom-select.bootstrap5.min.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/tom-select@2.4.3/dist/js/tom-select.complete.min.js"></script>
     <script src="https://pixijs.download/release/pixi.min.js"></script>
@@ -65,7 +65,7 @@
 <nav class="navbar d-md-none bg-body-tertiary border-bottom" id="mobileNav">
     <div class="container-fluid">
         <button type="button" class="btn btn-link text-body p-1"
-                data-bs-toggle="offcanvas" data-bs-target="#sidebar" aria-controls="sidebar">
+                data-bs-toggle="offcanvas" data-bs-target="#sidebar" aria-controls="sidebar" aria-label="Open map filters">
             <i class="bi bi-list fs-3"></i>
         </button>
         <a class="navbar-brand" href="#">
@@ -124,19 +124,38 @@
                         <i class="bi bi-info-circle" data-bs-toggle="tooltip" data-bs-placement="right" data-bs-html="true"
                            title="<strong>Special Keywords</strong>: breakable, good, great, location, locked, profession, quest"></i>
                     </h6>
-                    <input class="form-control mb-1 mt-1" type="text" id="searchBox" placeholder="Type to filter...">
+                    <label class="visually-hidden" for="searchBox">Search map markers</label>
+                    <input class="form-control mb-1 mt-1" type="text" id="searchBox" placeholder="Search marker names and details...">
+                    <div class="form-text mb-2">Searches marker names, types, descriptions, and special keywords.</div>
                     <div class="form-check">
                         <input class="form-check-input" type="checkbox" value="" id="includeChanceItems" checked>
-                        <label class="form-check-label" for="includeChanceItems" >
-                            Include chance table items (<span id="rangeValue"></span>)
+                        <label class="form-check-label" for="includeChanceItems">
+                            Also search possible loot
                         </label>
                     </div>
-                    <input type="range" class="form-range" min="0" max="4" value="3" step="1" id="table-chance-range">
                     <div class="form-check">
                         <input class="form-check-input" type="checkbox" value="" id="filterChanceItems" checked>
                         <label class="form-check-label" for="filterChanceItems">
-                            Filter chance table items
+                            Filter tooltip loot to match search
                         </label>
+                    </div>
+                    <label class="form-label small mb-0" for="table-chance-range">Loot chance: <span id="rangeValue"></span></label>
+                    <input type="range" class="form-range" min="0" max="4" value="3" step="1" id="table-chance-range">
+                    <div class="form-text">Applies when searching possible loot or filtering tooltip loot.</div>
+                </div>
+
+                <div class="mb-3">
+                    <h6>Value Filter</h6>
+                    <div class="form-check mt-2">
+                        <input class="form-check-input" type="checkbox" value="" id="filterMinimumValue">
+                        <label class="form-check-label" for="filterMinimumValue">
+                            Minimum average value
+                        </label>
+                    </div>
+                    <div class="input-group input-group-sm mt-1">
+                        <input class="form-control" type="number" id="minimumValue" value="500" min="0" step="100"
+                               aria-label="Minimum average value in copper" aria-describedby="minimumValueHelp" disabled>
+                        <span class="input-group-text">copper</span>
                     </div>
                 </div>
 
@@ -246,7 +265,7 @@
                     <a target="_blank" href="https://discord.gg/r8uJF33gwA">Join the Discord</a>
                     <br>
                     <small><small class="text-muted">
-                        Build #51318 "Open Beta"
+                        Build EA-1.0 Hotfix 2 #51930
                         <br>
                         Fan resource not affiliated with Good Fun Corporation (GFC).
                     </small></small>
@@ -256,6 +275,21 @@
     </div>
 
     <div id="view-container" class="flex-grow-1"></div>
+    <div id="mapControls" class="btn-group-vertical" role="group" aria-label="Map controls">
+        <button type="button" class="btn btn-dark" id="zoomIn" aria-label="Zoom in" title="Zoom in">
+            <i class="bi bi-plus-lg" aria-hidden="true"></i>
+        </button>
+        <button type="button" class="btn btn-dark" id="zoomOut" aria-label="Zoom out" title="Zoom out">
+            <i class="bi bi-dash-lg" aria-hidden="true"></i>
+        </button>
+        <button type="button" class="btn btn-dark" id="resetMapView" aria-label="Reset map view" title="Reset map view">
+            <i class="bi bi-arrows-fullscreen" aria-hidden="true"></i>
+        </button>
+        <button type="button" class="btn btn-dark d-none d-md-block mt-2" id="sidebarToggle"
+                aria-label="Hide filters sidebar" aria-expanded="true" title="Hide filters sidebar">
+            <i class="bi bi-layout-sidebar-inset" aria-hidden="true"></i>
+        </button>
+    </div>
 </div>
 
 <div id="tooltip"></div>
